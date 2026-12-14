@@ -1,6 +1,6 @@
-# DGML case study: Letters of the Masters of the Order
+# DGML case study: Vatican AI hackathon
 
-A case study of DGML on 98 letters of six Masters of the Order of Preachers. The README is the case study. `docs/evaluation.md` holds the evidence, and `docs/working-log.md` is the log the figures come from.
+A case study of DGML on 98 letters of six Masters of the Order of Preachers. The project won the hackathon at the Builders AI Forum in Rome on 7 November 2026. The GitHub repository is `DGML-case-study-Vatican-AI-hackathon`. The README is the case study. `docs/evaluation.md` holds the evidence, and `docs/working-log.md` is the log the figures come from.
 
 ## Rules
 

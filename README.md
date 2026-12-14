@@ -1,8 +1,10 @@
-# Letters of the Masters of the Order: a DGML case study
+# DGML case study: Vatican AI hackathon
+
+**The letters of the Masters of the Order of Preachers, made answerable by AI. Winner of the hackathon at the Builders AI Forum, Rome, 7 November 2026.**
 
 Can an AI assistant answer from an institution's own documents, quote them exactly, say who is speaking, and show the page? This case study tests that on 98 letters of six Masters of the Order of Preachers, written from 1975 to 2026.
 
-The letters went through [DGML](https://github.com/dgml-io/dgml-spec), the Document Graph Markup Language. DGML turns each document into XML in which every element says what it is and where it sits on the page. A Dominican friar asked for the pilot, and the Order provided the letters. Most of the work was done in one day, at the Builders AI Forum hackathon in Rome on 7 November 2026.
+The letters went through [DGML](https://github.com/dgml-io/dgml-spec), the Document Graph Markup Language. DGML turns each document into XML in which every element says what it is and where it sits on the page. A Dominican friar asked for the pilot, and the Order provided the letters. Most of the work was done in one day, at the CDCF + EvLab Hackathon of the Builders AI Forum, held at the Pontifical University of the Holy Cross in Rome on 7 November 2026. The project won the hackathon.
 
 Everything needed to check the claims is in this repository: the output, the code, the tests, and the working log.
 
