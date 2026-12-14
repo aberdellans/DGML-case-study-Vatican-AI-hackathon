@@ -1,0 +1,282 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dg:chunk xmlns:dg="http://dgml.io/ns/dg#" xmlns:docset="http://dgml.io/catholic-digital-commons/LettersOfTheMastersOfTheOrder" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" dg:origin="1 330 523 2235 2943; 2 329 443 2235 3010; 3 331 443 2234 1097; 4 346 558 2187 3027; 5 350 447 2172 1532">
+  <dg:chunk dg:structure="p" dg:origin="1 503 523 1038 578" dg:style="font-size: 1.25em; text-transform: uppercase; color: darkgray">ORDO PRIEDICATORUM</dg:chunk>
+  <dg:chunk dg:structure="p" dg:origin="1 1583 676 2235 721">
+    <docset:PlaceOfWriting dg:origin="1 1583 676 1707 721">Rome</docset:PlaceOfWriting>, the <docset:LetterDate xsi:type="date" dg:value="2015-09-01" dg:origin="1 1793 676 2235 721">21 1h of September 2015</docset:LetterDate>
+  </dg:chunk>
+  <docset:LetterTitle dg:structure="section" dg:origin="1 330 891 2235 2943; 2 329 443 2235 3010; 3 331 443 2234 1097; 4 1032 558 1608 610">
+    <dg:chunk dg:structure="header" dg:origin="1 333 891 2075 936" dg:style="text-transform: uppercase">EIGHT HUNDREDTH ANNIVERSARY OF THE CONFIRMATION OF THE ORDER</dg:chunk>
+    <docset:ThematicSection dg:structure="p" dg:origin="1 334 975 821 1021" dg:style="font-style: italic">Sent to preach the gospel</docset:ThematicSection>
+    <docset:DominicanSourceQuotation dg:structure="p" dg:origin="1 1721 1116 2234 1158; 1 1689 1170 2235 1200; 1 1649 1212 2232 1242; 1 1704 1256 2235 1286; 1 1654 1299 2233 1329; 1 1843 1343 2234 1373; 1 2018 1410 2232 1442" dg:style="font-style: italic; font-size: 0.75em; color: darkslategray">If ou r Ju bilee invites us to re/um to the orig ins of the O rder, paradoxically it is so that we will remem ber how St. Domin ic sen t out his first fr iars f rom their house, thei r famil y, and their nation so as to discover the joy and f reedom of itinerancy . <docset:GeneralChapterReference dg:origin="1 2018 1410 2232 1442" dg:style="font-style: normal">ACP T rog ir, 40</docset:GeneralChapterReference>
+    </docset:DominicanSourceQuotation>
+    <docset:ProtocolNumber dg:structure="p" dg:origin="1 1801 1561 2233 1599" dg:style="font-style: italic; font-size: 0.75em; color: darkslategray">Prot. 501151680 Jubilee_2016</docset:ProtocolNumber>
+    <docset:Salutation dg:structure="p" dg:origin="1 333 1635 832 1680">Dear brothers and sisters,</docset:Salutation>
+    <docset:Introduction dg:structure="p" dg:origin="1 478 1718 2232 1763; 1 330 1777 2232 1822; 1 332 1837 2207 1882; 1 331 1897 2232 1942; 1 330 1956 1496 2001">It is with great joy that I write this letter to announce the opening and the program of the Jubilee of the eight-hundred years of the confirmation of the Order of Preachers that we will be celebrating from the 71 h of November 2015 until the 21 51 of January 2017 (cf. <docset:GeneralChapterReference dg:origin="1 1859 1837 2207 1882">ACG Trogir 58, 3</docset:GeneralChapterReference>). This celebration of 800 years of the confirmation of our Order will coincide with that of the extraordinary Jubilee of Mercy announced by <docset:PersonReference dg:origin="1 1235 1956 1496 2001">Pope Francis</docset:PersonReference>.</docset:Introduction>
+    <docset:ThematicSection dg:structure="section" dg:origin="1 330 2119 2233 2943; 2 329 443 2235 3010; 3 331 443 2234 1097; 4 1032 558 1608 610">
+      <dg:chunk dg:structure="header" dg:origin="1 333 2119 687 2162">Preachers of Mercy</dg:chunk>
+      <docset:Reflection dg:structure="p" dg:origin="1 446 2200 2233 2245; 1 331 2259 2229 2304; 1 331 2319 2231 2364; 1 331 2379 2100 2424">The happy coincidence of these two Jubilees so dear to om history, our life and Dominican mission, to us this means a special call to renew om ministry of the Word, during the celebration of our eight-hundredth anniversary, around the specific mission of the Chmch: <docset:MagisterialQuotation dg:origin="1 1941 2319 2231 2364; 1 331 2379 2077 2424">«announce the mercy of God, which in its own way must penetrate the heart and mind of every person»</docset:MagisterialQuotation>1.</docset:Reflection>
+      <docset:Reflection dg:structure="p" dg:origin="1 446 2461 2232 2506; 1 332 2521 2230 2566; 1 332 2580 2232 2625; 1 330 2639 2233 2684; 1 333 2698 2231 2744">The general chapter of Trogir have chosen as the theme of the Jubilee year of the Order "Sent to preach the Gospel" (<docset:GeneralChapterReference dg:origin="1 935 2521 1358 2566">ACG Trogir 2013, 50</docset:GeneralChapterReference>) and invite us to reflect on the following questions: For whom are we sent? To whom are we sent? With whom? What do we bring by being sent? This same chapter has given an answer to this last question: we are sent to preach the good news of the resurrection of Christ. We believe that his Resurrection is the definitive</docset:Reflection>
+      <docset:Footnote dg:structure="p" dg:origin="1 330 2911 2056 2943" dg:style="font-style: italic; font-size: 0.75em; color: darkslategray" xml:id="footnote">•S.S . Francisco, Misrricordiu VuU2is . Papal bull of indict ion of the exlraordinary Jubilee of Mercy . Rom e, 11 April 2015, n. 12.</docset:Footnote>
+      <docset:Reflection dg:structure="p" dg:origin="2 331 443 2233 490; 2 332 502 2234 549; 2 330 563 2235 610; 2 330 623 2235 669; 2 329 683 2235 729; 2 332 742 1733 789">revelation of the Father's love for Jesus and for the world. The resurrection of Christ is the clearest revelation of "the mercy of God for the poor''. Preach the resurrection is to preach a new path of friendship with God. It is this grace that made <docset:SaintOrBlessed dg:origin="2 1532 563 1826 610">Saint Dominic</docset:SaintOrBlessed> into an exemplary preacher, "the p reacher of grace". This happy coincidence therefore allows us to unite our Jubilee year with the Jubilee of the Church -the preachers of the Gospel are the preachers of grace, and the preachers of grace are the preachers of the mercy of God.</docset:Reflection>
+      <docset:HistoricalNarrative dg:structure="p" dg:origin="2 444 824 2234 870; 2 331 883 2234 930; 2 331 943 2234 990; 2 332 1003 2233 1049; 2 329 1062 2231 1109; 2 330 1122 2233 1168; 2 330 1181 2234 1227; 2 332 1239 2233 1286; 2 332 1300 2235 1346; 2 332 1360 511 1406" xml:id="historicalnarrative" dg:itemprop="references" dg:href="#footnote">In the papal Bull of indiction of the extraordinary Jubilee of Mercy, <docset:PersonReference dg:origin="2 1770 824 2025 870" dg:style="color: darkslategray">Pope Francis</docset:PersonReference> expressed his intention to send missionaries of mercy during lent of the holy year 2016. As brothers and sisters of the Order, we feel particularly challenged, because from the first day of our entry in the Order, and before doing our religious profession, we ask for «the mercy of God and brothers». On his path of evangelical life, Dominic tried continuously to testify of Jesus, of the presence of the mercy of God among us, and it is for this reason that his life of preacher was his path of sanctity: since he decided, by a generous gesture of mercy to sell his books in order not to «<docset:DominicanSourceQuotation>Study on dead skin when there were men who were dying of hunger</docset:DominicanSourceQuotation>», he was convinced that the evangelization of the Word of God must be done through the testimony of the charity of the truth.</docset:HistoricalNarrative>
+      <docset:Exhortation dg:structure="p" dg:origin="2 445 1442 2234 1489; 2 331 1502 2231 1548; 2 330 1560 2231 1606; 2 331 1620 2232 1667; 2 330 1680 2233 1726; 2 331 1740 2230 1786; 2 330 1800 598 1846" dg:style="color: darkslategray">The solemn opening of the Jubilee of the Order will be held on <docset:MentionedDate dg:origin="2 1763 1442 2058 1489">November 7fH</docset:MentionedDate> in each community of the Order. The general curia of Santa Sabina will inaugurate also solemnly the eight-hundredth anniversary of the confirmation of the Order with the celebration of the Eucharist during the feast of All Saints. I invite all the Provinces, Vice-provinces, communities, entities, congregations, fraternities and other Dominican institutions to celebrate this day in their communities, as a sign of fraternal communion in the confirmation of the Order which falls upon us now.</docset:Exhortation>
+      <docset:Exhortation dg:structure="p" dg:origin="2 445 1883 2231 1930; 2 331 1941 2232 1987; 2 331 2000 2234 2047; 2 330 2060 2231 2106; 2 331 2119 2232 2166; 2 331 2179 2226 2226">During this Jubilee year of the Order, many international events will be held, including the calendar attached to this letter. Their purpose is to promote the participation of the entire Dominican family in these international meetings as well as those organized locally in each province, entity, congregation and community. I particularly urge the prior provincials to facilitate the participation of brothers to these Jubilee activities. Each event coordinator will inform you about the details regarding the registration and participation in each Jubilee activity.</docset:Exhortation>
+      <docset:Exhortation dg:structure="p" dg:origin="2 476 2262 2231 2309; 2 331 2321 2233 2368; 2 331 2381 2233 2427; 2 332 2439 2231 2487; 2 331 2498 2231 2546; 2 331 2560 936 2606" dg:style="color: darkslategray">As "sent to preach the gospel", during the Jubilee year, we will follow the path of the Word thanks to the Lectio Divina "<docset:DominicanSourceQuotation>the .renewal of our Dominican life begins with the unification of our whole existence through attentive listening to the Word, a life of prayer and contemplation, in silence and study</docset:DominicanSourceQuotation>" (Cf. <docset:GeneralChapterReference dg:origin="2 1195 2440 1506 2486">ACG Trogir, 42</docset:GeneralChapterReference> ). It will have four sections: lectio, studio, meditatio et oratio. It will be published daily on the internet site of the Jubilee in the three official languages of the Order.</docset:Exhortation>
+      <docset:Exhortation dg:structure="p" dg:origin="2 477 2641 2231 2687; 2 332 2700 2232 2747; 2 332 2760 1547 2807" dg:style="color: darkslategray">For more information on the activities and the dates of celebration of the Jubilee of the confirmation of the Order, I invite you to visit our web site : <docset:WebReference dg:origin="2 1656 2700 2232 2747">http:Uwww.op.org/es/jubilee</docset:WebReference> (http://www.op.orglen/jubilee - http://www.op.orglfr/jubilee).</docset:Exhortation>
+      <docset:HistoricalNarrative dg:structure="p" dg:origin="2 476 2844 2232 2890; 2 331 2903 2235 2950; 2 332 2963 2231 3010">Our Holy Father Dominic wanted to guide the Order under the patronage of Mary, Mother of Mercy; that is the reason for which, until recently, we celebrated the anniversary of the confirmation of the Order on the <docset:MentionedDate dg:origin="2 1115 2963 1468 3010" xml:id="mentioneddate">22nd of December</docset:MentionedDate> at the same time as the feast of the</docset:HistoricalNarrative>
+      <docset:Prayer dg:structure="p" dg:origin="3 331 443 2233 490; 3 331 503 2234 550; 3 332 562 2231 609; 3 332 622 969 669">Patronage of Mary throughout the Order. That Mary, Mother of Preachers intercedes for his Order so that God the Father of Mercy grants the sons and daughters of Dominic the grace of the Spirit, so they can announce, through their lives and their words in the world of today and tomorrow, the coming of mercy.</docset:Prayer>
+      <docset:Valediction dg:structure="p" dg:origin="3 476 788 1209 835">Fraternally in our Father St. Dominic,</docset:Valediction>
+      <dg:chunk dg:structure="p" dg:origin="3 1791 920 2034 982; 3 1491 991 1939 1035; 3 1524 1050 1917 1097" dg:style="font-size: 1.25em; color: darkslateblue">f ~ .... Co..~-...., '1' fr. <docset:Signatory dg:origin="3 1546 991 1939 1035" dg:style="font-weight: bold; font-size: 1em">Bruno Cadore, O.P.</docset:Signatory>
+        <docset:SignatoryOffice dg:origin="3 1524 1050 1917 1097" dg:style="font-size: 1em">Master of the Order</docset:SignatoryOffice>
+      </dg:chunk>
+      <dg:chunk dg:structure="p" dg:origin="4 1032 558 1608 610" dg:style="font-size: 1.25em; color: darkgray">t/ORDO PRA:DICATORUM</dg:chunk>
+    </docset:ThematicSection>
+  </docset:LetterTitle>
+  <docset:ThematicSection dg:structure="section" dg:origin="4 346 644 2187 3027; 5 350 447 2172 1532">
+    <dg:chunk dg:structure="header" dg:origin="4 950 644 1603 691" dg:style="font-size: 1.25em">Calendar of international events</dg:chunk>
+    <dg:chunk dg:structure="table" dg:origin="4 346 767 2187 3027; 5 350 447 2172 1532">
+      <dg:chunk dg:structure="tr" dg:origin="4 409 767 2043 821">
+        <dg:chunk dg:structure="td" dg:origin="4 409 767 513 819" dg:style="font-weight: bold; font-style: italic; font-size: 1.25em">Date</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 798 769 924 818" dg:style="font-weight: bold; font-style: italic; font-size: 1.25em">Event</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1301 768 1420 820" dg:style="font-weight: bold; font-style: italic; font-size: 1.25em">Place</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1773 769 2043 821" dg:style="font-weight: bold; font-style: italic; font-size: 1.25em">Coordinator</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 351 833 2128 931">
+        <dg:chunk dg:structure="td" xsi:type="date" dg:value="2015-11-07" dg:origin="4 351 836 524 867" dg:style="font-style: italic; font-size: 0.75em">2015 Nov.7 -</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 611 833 1098 873">Pilgrimage of the Holy Rosary Monasteries of the</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1613 838 2128 878">fr. Louis-Marie ARINO, O.P.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 353 880 495 911" dg:style="font-style: italic; font-size: 0.75em; color: darkslategray">21 Janua ry</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 611 880 966 920">for all OP monasteries</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1153 891 1261 931">Order</dg:chunk>
+        <dg:chunk dg:structure="td" dg:value="[email removed]" dg:origin="4 1612 891 2021 931">[email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 352 1055 424 1085">
+        <dg:chunk dg:structure="td" dg:origin="4 352 1055 424 1085" dg:style="font-size: 0.75em; color: darkslategray">2017.</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 351 965 1946 1061">
+        <dg:chunk dg:structure="td" xsi:type="date" dg:value="2015-11-07" dg:origin="4 351 966 524 997" dg:style="font-style: italic; font-size: 0.75em">2015 Nov.7 -</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 611 968 1036 1008">Lectio Divina every day</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1153 969 1379 1009">www.op.org</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1612 965 1904 1005; 4 1829 1017 1872 1057">fr. Dominic IZZO, O.P.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 352 1011 494 1042" dg:style="font-style: italic; font-size: 0.75em; color: darkslategray">21 January</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 612 1021 930 1061">during the Jubilee</dg:chunk>
+        <dg:chunk dg:structure="td" dg:value="[email removed]" dg:origin="4 1611 1017 1946 1057">[email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 352 922 421 952">
+        <dg:chunk dg:structure="td" dg:origin="4 352 922 421 952" dg:style="font-size: 0.75em; color: darkslategray">2017.</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 351 1097 2026 1193">
+        <dg:chunk dg:structure="td" xsi:type="date" dg:value="2015-09-28" dg:origin="4 351 1098 548 1129" dg:style="font-style: italic; font-size: 0.75em">2015 Sept. 28 -</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 611 1099 964 1139">Indigenous Pastoral</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1153 1100 1551 1140">VERAP AZ Guatemala</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1612 1097 2026 1137">fr. Christop GEMPP, O.P.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 352 1142 484 1173" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">October 2.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 610 1153 757 1193">Meeting</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1611 1145 1906 1185">[email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 351 1206 2082 1299">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2015" dg:origin="4 351 1208 414 1239" dg:style="font-style: italic; font-size: 0.75em; color: darkslateblue">2015</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 609 1209 866 1249">Jubilee in Asia</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1153 1210 1539 1250">MANILA Philippines</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1612 1206 2082 1246">fr. Vincent Ha Vien LU., O.P.</dg:chunk>
+        <dg:chunk dg:structure="td" xsi:type="date" dg:value="2015-10-12" dg:origin="4 352 1251 552 1282" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">October 12 -15</dg:chunk>
+        <dg:chunk dg:structure="td" dg:value="[email removed]-" dg:origin="4 1610 1259 2071 1299">[email removed]-</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 350 1311 2187 1354">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2015" dg:origin="4 350 1313 414 1344" dg:style="font-style: italic; font-size: 0.75em; color: darkslateblue">2015</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 610 1314 1061 1354">Opening ceremony of the</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1152 1314 1413 1354">- All Provinces</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1611 1311 2187 1351">-Provincial promotors of the Jubilee</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 352 1356 2150 1462">
+        <dg:chunk dg:structure="td" dg:origin="4 352 1356 509 1387" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">7 November</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 609 1368 961 1408">Jubilee of the Order</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1152 1368 1498 1408">- ROME. Basilica of</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1611 1360 2150 1400">- fr. Franklin BUITRAGO R., O.P.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1151 1422 1479 1462">Santa Sabina 18.30</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1609 1412 2054 1452">secretariu [email removed]:</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 350 1478 2059 1572">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2016" dg:origin="4 350 1478 414 1508" dg:style="font-size: 0.75em; color: indianred">2016</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 610 1478 1052 1518">International Conference</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1152 1479 1484 1519">ZAGREB (Croatia)</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1611 1479 2059 1519">fr. Srecko KORALIJA, op</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 351 1521 521 1552" dg:style="font-style: italic; font-size: 0.75em; color: darkslategray">8-10 January</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 609 1531 1077 1571">on Interreligious Dialogue</dg:chunk>
+        <dg:chunk dg:structure="td" dg:value="[email removed]" dg:origin="4 1610 1532 1986 1572">[email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 349 1609 1972 1707">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2016" dg:origin="4 349 1612 413 1643" dg:style="font-style: italic; font-size: 0.75em; color: indianred">2016</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 607 1609 1039 1649">Jubilee celebration in Latin</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1150 1614 1546 1654">BOGOTA (Colombia).</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1611 1614 1972 1654">fr. Javier POSE, O.P.</dg:chunk>
+        <dg:chunk dg:structure="td" xsi:type="date" dg:value="2030-01-25" dg:origin="4 351 1656 535 1687" dg:style="font-style: italic; font-size: 0.75em; color: darkslategray">25-30 January</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 610 1659 906 1699">America. CIDALC</dg:chunk>
+        <dg:chunk dg:structure="td" dg:value="[email removed]" dg:origin="4 1609 1667 1932 1707">[email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 348 1720 2025 1821">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2016" dg:origin="4 348 1726 413 1757" dg:style="font-style: italic; font-size: 0.75em; color: indianred">2016</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 608 1720 1088 1765">Symposium 800 °anniversary</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1151 1728 1470 1768">ROME University</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1612 1728 2025 1768">fr. Konstac ADAM, OP</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 609 1768 988 1813">25-2 7 February of the Order and 50 °of</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1151 1778 1417 1818">Pont. S. Thomas,</dg:chunk>
+        <dg:chunk dg:structure="td" dg:value="[email removed]" dg:origin="4 1611 1781 1853 1821">[email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 610 1824 1310 1866">
+        <dg:chunk dg:structure="td" dg:origin="4 610 1824 793 1859" dg:style="font-style: italic; color: darkslategray">Verbum Dei.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1150 1831 1310 1866" dg:style="font-style: italic">A nRelicum</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr">
+        <dg:chunk dg:structure="td">2016 22-26 Febru ary Dominican Fraternities</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 609 1877 1088 1917">International Meeting Priestly San Sisto Vecchio.</dg:chunk>
+        <dg:chunk dg:structure="td">ROME. Convent of fr. Florentino BOLO, OP [email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 349 1994 2099 2088">
+        <dg:chunk dg:structure="td" dg:origin="4 349 1994 414 2025; 4 350 2036 502 2067" dg:style="font-style: italic; font-size: 0.75em; color: darkslategray">2016 20-22April</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 609 1994 1061 2034; 4 609 2048 1040 2088">International Congress of the History of the Order</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1151 1995 1515 2035; 4 1149 2044 1369 2084">BOGOTA. University Santo Tomas.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1611 1994 2069 2036; 4 1610 2048 2099 2088">fr. C. Mario ALZATE, OP [email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 349 1880 2099 2199">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2016" dg:origin="4 349 1880 413 1911" dg:style="font-style: italic; font-size: 0.75em; color: indianred">2016</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 608 2103 1062 2143">Celebration of penance in</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 608 2158 932 2198">local communities</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1609 2104 2099 2144">Provincial promoters of the</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 350 2146 405 2177" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">Lent</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1150 2104 1474 2144">local communities</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1608 2159 1739 2199">Jubilee.</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 347 2103 2128 2308">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2016" dg:origin="4 347 2103 412 2134" dg:style="font-style: italic; font-size: 0.75em; color: indianred">2016</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 608 2214 1012 2254">General Assembly DSI</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1150 2214 1400 2254">ROME-Siena</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1608 2215 2122 2255">Sr.M.Therese CLEMENT,OP</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 350 2257 559 2288" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">28April -7May</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 609 2264 1029 2296" dg:style="font-size: 0.75em; color: darkslategray">Dominican Sisters International</dg:chunk>
+        <dg:chunk dg:structure="td" dg:value="[email removed]-" dg:origin="4 1610 2268 2128 2308">[email removed]-</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 349 2213 2115 2419">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2016" dg:origin="4 349 2213 413 2244" dg:style="font-style: italic; font-size: 0.75em; color: indianred">2016</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 608 2324 1109 2364">Congress « The dialogue of PARIS - Theologicum,</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1609 2325 2115 2365" dg:style="font-size: 0.75em">fr. Thierry~Marie COURAU,</dg:chunk>
+        <dg:chunk dg:structure="td" xsi:type="date" dg:value="2030-06-27" dg:origin="4 350 2367 489 2398" dg:style="font-size: 0.75em; color: dimgray">27-30 June</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 608 2379 761 2419">religious</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 831 2379 898 2419">and</dg:chunk>
+        <dg:chunk dg:structure="td">cultural Catholic Institu te of</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1609 2379 1984 2419">O.P. [email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 609 2432 1249 2473">
+        <dg:chunk dg:structure="td" dg:origin="4 609 2432 848 2472">rationalities »</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1150 2433 1249 2473">Paris.</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 348 2320 2047 2581">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2016" dg:origin="4 348 2320 413 2355" dg:style="font-size: 0.75em; color: indianred">2016</dg:chunk>
+        <dg:chunk dg:structure="td">International pilgrimage path From CALERUEGA to fr. Franklin BUITRAGO R. O.P.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 350 2531 486 2562" dg:style="font-style: italic; font-size: 0.75em; color: darkslategray">1-16July</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 608 2532 1104 2572">of Dominic. Student brothers BOLO NIA</dg:chunk>
+        <dg:chunk dg:structure="td" dg:value="[email removed]" dg:origin="4 1607 2541 2047 2581">[email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 607 2580 1064 2620">
+        <dg:chunk dg:structure="td" dg:origin="4 607 2580 1064 2620">with the master of the Order</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 346 2635 2155 2728">
+        <dg:chunk dg:structure="td" dg:origin="4 348 2635 1339 2676" dg:style="font-style: italic; font-size: 0.75em">2016 16 July - 4 General Chapter of Priors BOLO NIA</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1608 2636 2075 2676">fr. Roberto GIORGIS, O.P.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 346 2678 445 2709" dg:style="font-style: italic; font-size: 0.75em; color: darkslategray">August</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 608 2688 812 2728">Provincials.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1608 2684 2155 2724">[email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 347 2756 2130 2858">
+        <dg:chunk dg:structure="td" dg:origin="4 347 2764 411 2795; 4 349 2808 484 2839" dg:style="font-style: italic; font-size: 0.75em">2016 21-31 Jul y</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 607 2765 1105 2805; 4 608 2818 758 2858">Young Dominicans in WYD KRAKOW Krakow.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1607 2756 2130 2796; 4 1610 2804 1914 2844">J. Alberto de Blas Moncalvill o (MJD) [email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="4 347 2764 2184 2978">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2016" dg:origin="4 347 2764 411 2795" dg:style="font-style: italic; font-size: 0.75em; color: indianred">2016</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 607 2885 839 2925">Internationa l</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 940 2881 1400 2925">Congress SALAMANCA.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1608 2884 2184 2924">fr. Mike Deeb, O.P. [email removed]</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 349 2927 533 2958" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">2-7 September</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 607 2928 1537 2976">"Dominicans for the Defense of Faculty of Theology San</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1608 2938 2155 2978" dg:style="font-size: 0.75em">un.op.org fr. J. Man uel ALMARZA,</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr">
+        <dg:chunk dg:structure="td">H uman Rights" Prom oters of Esteban</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="4 1607 2987 2107 3027">O .P. [email removed]"</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 610 447 854 478">
+        <dg:chunk dg:structure="td" dg:origin="5 610 447 854 478" dg:style="font-size: 0.75em">Justice and Peace</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 351 567 2125 661">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2016" dg:origin="5 351 569 413 599" dg:style="font-style: italic; font-size: 0.75em; color: indianred">2016</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 613 568 817 608">Ecumenical</dg:chunk>
+        <dg:chunk dg:structure="td">Congress BARI Ecumenical</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1614 567 2125 608">fr. Emmanuel ALBANO, OP</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 354 613 427 641" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">15-18</dg:chunk>
+        <dg:chunk dg:structure="td">"Daminicans and Christian Centre "Salvatore</dg:chunk>
+        <dg:chunk dg:structure="td" dg:value="[email removed]" dg:origin="5 1612 621 1972 661">[email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 354 656 1340 712">
+        <dg:chunk dg:structure="td" dg:origin="5 354 656 487 686" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">Sep tem ber</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1153 672 1340 712">" Manna OP"</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 613 676 1088 715">
+        <dg:chunk dg:structure="td" dg:origin="5 613 676 1088 715" dg:style="font-style: italic">Unity: Reality and Challenge</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 350 727 2129 827">
+        <dg:chunk dg:structure="td" xsi:type="date" dg:value="2016-10-07" dg:origin="5 350 727 418 758; 5 354 771 479 802" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">2016 7 October</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 612 728 1017 768; 5 610 776 964 816">Feast of the Holy Rosary. Shrine of Our Lady of</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1153 732 1493 772; 5 1153 787 1368 827">YAMOUSOUKRO. Ivory Coast.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1613 731 2129 772; 5 1613 787 2022 827">fr. Louis-Marie ARINO, O.P. [email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 612 826 837 866">
+        <dg:chunk dg:structure="td" dg:origin="5 612 826 837 866">Yamousoukro</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr">
+        <dg:chunk dg:structure="td" xsi:type="date" dg:value="2016-10-11" dg:origin="5 350 875 418 906; 5 353 918 546 949" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">2016 11- 13 October</dg:chunk>
+        <dg:chunk dg:structure="td">Colloquium on the Dominican USA St Louis Missouri. Jubilee preaching 800°</dg:chunk>
+        <dg:chunk dg:structure="td">fr. Gregory HEILLE, O.P. Inst. PastHomil. Aquinas [email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 612 973 802 1013">
+        <dg:chunk dg:structure="td" dg:origin="5 612 973 802 1013">anniversary</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 350 1023 2095 1121">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2016" dg:origin="5 350 1023 417 1054" dg:style="font-style: italic; font-size: 0.75em; color: indianred">2016</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 611 1024 1014 1064">Dominicans exhibition in</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1153 1027 1494 1067">ROME. Convent of</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1614 1026 2078 1067">fr. Alain ARNOULD, O.P.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 352 1067 559 1098" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">22Nov - 23 Jan . dialogue with art</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1152 1081 1389 1121">Santa Sabina.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:value="[email removed]" dg:origin="5 1623 1080 2095 1120">[email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 352 1109 417 1140">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2017" dg:origin="5 352 1109 417 1140" dg:style="font-size: 0.75em; color: dimgray">2017</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 350 1150 2115 1413">
+        <dg:chunk dg:structure="td" xsi:type="date" dg:value="2016-12-22" dg:origin="5 350 1150 417 1181; 5 352 1195 519 1225" dg:style="font-style: italic; font-size: 0.75em; color: dimgray">2016 22 December</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 610 1155 1031 1195; 5 611 1208 1081 1248" xml:id="chunk" dg:itemprop="effectiveOn" dg:href="#mentioneddate">800° Anniversary of the Confirmation of the Order</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1153 1154 1374 1194; 5 1153 1208 1376 1248">ROME800 ° Anniversary</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1612 1317 2115 1358; 5 1613 1373 2062 1413">fr. Orlando RUEDA A., O.P. [email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 1153 1262 1340 1302">
+        <dg:chunk dg:structure="td" dg:origin="5 1153 1262 1340 1302">Ceremony</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 350 1154 2115 1413">
+        <dg:chunk dg:structure="td" xsi:type="gYear" dg:value="2017" dg:origin="5 350 1315 418 1346" dg:style="font-style: italic; font-size: 0.75em; color: darkslateblue">2017</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 611 1319 1063 1359">International Congress of</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1153 1319 1507 1359">ROME. Room John-</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1613 1154 2115 1195">fr. Orlando RUEDA A., O.P.</dg:chunk>
+        <dg:chunk dg:structure="td">16 - 21 Jan uary the Mission of the Order</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1153 1373 1400 1413">Paul II, PUST.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:value="[email removed]" dg:origin="5 1613 1208 2063 1248">[email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="5 351 1154 2172 1532">
+        <dg:chunk dg:structure="td" dg:origin="5 351 1432 418 1463; 5 352 1478 494 1508" dg:style="font-style: italic; font-size: 0.75em">2017 21 Januar y</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 610 1437 992 1477; 5 610 1492 962 1532">Solemn closure of the Jubilee of the Order</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1153 1437 1526 1477; 5 1151 1491 1390 1531">ROME. Basilica of St. John Lateran.</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="5 1613 1154 1638 1195; 5 1636 1435 2172 1476; 5 1611 1491 2049 1531">fr. Franklin BUITRAGO R.,O.P. [email removed]</dg:chunk>
+      </dg:chunk>
+    </dg:chunk>
+  </docset:ThematicSection>
+</dg:chunk>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Briefing: AI answers you can check</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<p class="kicker">A pilot with the letters of the Masters of the Order</p>
+<h1>AI answers you can check</h1>
+<p class="lead">Can an AI assistant answer from the Order's own letters, accurately, and show where each answer comes from? For $letters letters of six Masters of the Order, $first to $last, this pilot shows that it can.</p>
+
+<h2>The problem</h2>
+<p>The letters hold fifty years of counsel on preaching, study, community, and mission. To find what the Masters said on a theme, someone reads $pages pages. A usual "chat with your documents" tool cuts the pages into pieces by length and sends the few pieces that look closest to the question to the model. It can miss passages and confuse who said what. In a test over the plain text of the letters, the assistant listed three popes as quoted whom the letters only mention.</p>
+
+<h2>What DGML does</h2>
+<p>DGML, the Document Graph Markup Language, is an open format. It reads each page and writes the text as structured XML, and every passage keeps its page. A model then tags each passage from a vocabulary written for these letters: $tags tags, such as Exhortation, Anecdote, MagisterialQuotation, ScriptureReference, and SaintOrBlessed. A second pass checks who speaks in every quotation. The letters become $passages citable passages.</p>
+<p>The result is one folder beside the PDFs, and the PDFs do not change. An assistant reads the folder's guide, picks the tags a question needs, and reads only those entries, each with its citation and the PDF it came from.</p>
+
+<pre class="tree">Dominican Order Letters/
+├── six Master folders/   the original PDFs, untouched
+└── DGML/                 the guide, one file per tag, one per letter, the vocabulary, the review</pre>
+
+<h2>What it showed</h2>
+<table>
+<tr><th>Question</th><th>Result</th></tr>
+<tr><td>Which popes the Masters quote</td><td>Twelve popes quoted, each checked word for word, and eight correctly listed as only mentioned. Over plain text, the same question listed three mentioned popes as quoted and missed one.</td></tr>
+<tr><td>Every quotation of Simone Weil</td><td>Both found, with their pages and footnotes.</td></tr>
+<tr><td>A Master on artificial intelligence</td><td>One passage, correctly given to the Theological Commission's report that the Master sent, not to the Master.</td></tr>
+<tr><td>How much is read</td><td>The entries that answer the pope question come to about 10,000 tokens. All the letters come to about 470,000.</td></tr>
+<tr><td>Where the files live</td><td>The same answers came through Google Drive, in an ordinary Claude chat.</td></tr>
+</table>
+<p class="small">These are demonstration tests on a handful of questions, run on 7 November 2026, not a formal evaluation. The plain-text run also found two popes the tags had missed. A review pass then tagged Gregory the Great, and the method now checks the person tags as well, which finds John XXIII. Tags make lookups fast and exact, but on their own they are not a complete list.</p>
+
+<h2>What it took</h2>
+<ul>
+<li>$letters letters, $pages pages, $passages passages.</li>
+<li>The full run took under five minutes and about $$13 in model fees. Corrections and the first quotation review cost about $$7. A final review pass read about one million tokens.</li>
+<li>The vocabulary grew from a five-letter pilot through two rounds of review, from 27 tags to $tags.</li>
+</ul>
+
+<h2>Why it is viable</h2>
+<ul>
+<li><strong>It works where the files already are.</strong> The archive stays in Google Drive, OneDrive, or a shared folder. DGML adds one folder beside it.</li>
+<li><strong>The method and the data are separate.</strong> One skill teaches an assistant to read any collection prepared with DGML. New letters change only the folder, never the skill.</li>
+<li><strong>It is open.</strong> The format, the vocabulary, the grammar, and the quotation review are plain files anyone can inspect.</li>
+<li><strong>It is light.</strong> An answer reads the passages it needs, not the whole archive.</li>
+<li><strong>It is not tied to one assistant.</strong> The skill uses the open SKILL.md format, and the same method comes as plain instructions for any assistant. Only Claude was tested.</li>
+</ul>
+
+<h2>Care and limits</h2>
+<ul>
+<li><strong>A person stays accountable.</strong> Tags are a model's work: precise, not complete. Every answer cites the page, so a person can check it before relying on it.</li>
+<li><strong>The authority of the texts is kept.</strong> The guide tells the assistant that these letters are a religious superior's counsel, not magisterial teaching, and that a quoted pope's words carry the pope's authority.</li>
+<li><strong>Data goes to the AI provider.</strong> The Order provided these letters for this pilot. Another archive should decide first what may be sent to a model, and keep out anything touching confession, minors, or pastoral care.</li>
+</ul>
+
+<h2>To try it</h2>
+<p>The package holds the <code>DGML</code> folder, the skill, a version for assistants that take uploaded files, and a "Start here" guide with setup steps and five demonstration questions.</p>
+
+<footer>DGML: <span class="path">github.com/dgml-io/dgml-spec</span>. Pilot built at the Builders AI Forum, Rome, 7 November 2026. Package made $packaged.</footer>
+</body>
+</html>

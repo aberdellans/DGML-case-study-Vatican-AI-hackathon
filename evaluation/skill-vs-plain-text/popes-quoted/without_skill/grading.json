@@ -1,0 +1,25 @@
+{
+ "expectations": [
+  {
+   "text": "The answer names at least 7 of the 9 popes whose words the letters quote.",
+   "passed": true,
+   "evidence": "named 9: ['Paul VI', 'John Paul II', 'Benedict XVI', 'Francis', 'Honorius III', 'Gregory IX', 'Pius XI', 'Pius XII', 'Leo XIV']; missed []"
+  },
+  {
+   "text": "Every quotation given appears word for word in the letters.",
+   "passed": true,
+   "evidence": "all 3 found"
+  },
+  {
+   "text": "Every pope listed has a citation with a page number.",
+   "passed": true,
+   "evidence": "124 page citations, 9 popes"
+  }
+ ],
+ "summary": {
+  "passed": 3,
+  "failed": 0,
+  "total": 3,
+  "pass_rate": 1.0
+ }
+}

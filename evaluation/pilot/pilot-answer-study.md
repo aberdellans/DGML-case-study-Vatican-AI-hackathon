@@ -1,0 +1,14 @@
+The passages give a partial answer. Three Masters speak directly about why study matters for preaching, each with a different emphasis. The Masters from 1978 and 2024 do not address study, so they add nothing here.
+
+**Damian Byrne, "The Ministry of Preaching" (September 1989).** His emphasis is practical and missionary. He cites a Dominican source (Opera II, p. 41): study is not the Order's end, but it is essential to preaching and the salvation of souls, "for without study we can do neither" [q8uuphcycszm:0015, p. 2]. For Byrne, preachers must remain students, or they will cease to be effective. He also ties study to listening to the human family's joys, griefs, hopes and anxieties. This needs serious study and social analysis, learning new languages, and sensitivity to cultures, so that the Gospel can take shape in new places [q8uuphcycszm:0015, p. 2]. His concluding questions ask whether one's preaching is grounded in prayer and study [q8uuphcycszm:0039, p. 5].
+
+**Timothy Radcliffe, "The Wellspring of Hope - Study and the Annunciation" (21 November 1995).** His emphasis is on conversion and the spiritual side of study. He admits that for many Dominicans study has brought aridity, humiliation or despair rather than hope [jdklbjyqlbvx:0013, p. 3]. Yet he says the discipline of study aims at a moment of conversion, when false images of God are destroyed and we draw near to the mystery. He quotes Herbert McCabe on that moment [jdklbjyqlbvx:0020, p. 4]. Thinking alone is not enough: the theologian must be a "beggar" who receives the Lord's free gifts, in the intellectual poverty modeled by Thomas [jdklbjyqlbvx:0021, p. 4]. Here study is less a tool for preaching than a path of purification and receptivity.
+
+**Bruno Cadoré, "Mary: Contemplation and Preaching of the Word" (February 2013).** His emphasis is contemplative and tied to the new evangelization. He cites Benedict XVI's words "study and adoration" as the Order's contribution to it [ajwas6rrm2yn:0003, p. 1]. He also quotes Rowan Williams, who draws on Edith Stein: God is the "first theologian," and so also the "first contemplative." For Cadoré, study is one of the ways the Word of God is central to Dominican life, alongside hearing, celebrating and meditating on it. Following Thomas, the work of reason lets us give the Word to the "first theologian" and be taught by him [ajwas6rrm2yn:0007, pp. 2-3].
+
+**Comparison.**
+- Byrne (1989) treats study as a necessity for effective, culturally attentive preaching.
+- Radcliffe (1995) treats it as a discipline that breaks idols and produces humble receptivity, while acknowledging how painful it can be.
+- Cadoré (2013) places it within contemplation, as a way of listening to God who speaks first.
+
+All three link study to receiving the Word rather than merely mastering information. The passages given do not trace a fuller historical development.

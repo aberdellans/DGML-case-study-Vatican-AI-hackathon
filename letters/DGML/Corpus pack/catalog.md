@@ -1,0 +1,128 @@
+# Catalog: Letters of the Masters of the Order of Preachers
+
+98 letters. Dates are as printed or as stated in the text. Words counts every word of the text, in every language it is printed in.
+
+Original PDF is the source file's path from the archive's top folder.
+
+| Date | Author | Title | Pages | Words | Languages | Quotations | Document id | Original PDF |
+|---|---|---|---|---|---|---|---|---|
+| undated | Vincent de Couesnongle | Who are my Cumans | 2 | 1376 | en | 1 | ehapmv0ph9zy | Bro. Vincent de Couesnongle, OP (1974-1983)/Who are my  Cumans.pdf |
+| 1975 | Vincent de Couesnongle | Some Aspects of Dominican Life | 2 | 1478 | en | 0 | cvqae3azr1ll | Bro. Vincent de Couesnongle, OP (1974-1983)/Some Aspects of Dominican Life.pdf |
+| 6 January 1975 | Vincent de Couesnongle | Confidence in the Future | 6 | 5353 | en | 6 | qhzz85l7wi3j | Bro. Vincent de Couesnongle, OP (1974-1983)/Confidence in the Future.pdf |
+| September 1975 | Vincent de Couesnongle | The Social Message Of John Macias | 3 | 2078 | en | 6 | 1o7rye43kw4d | Bro. Vincent de Couesnongle, OP (1974-1983)/The Social Message Of John Macias.pdf |
+| 23 April 1976 | Vincent de Couesnongle | How Young People are to be Received and Trained in our Commun | 8 | 7203 | en | 12 | yr5dsssh7yk7 | Bro. Vincent de Couesnongle, OP (1974-1983)/How Young People are to be Received and Trained in our Commun.pdf |
+| May 1976 | Vincent de Couesnongle | The Rosary Apostolate | 2 | 1575 | en | 3 | 8pdc5sfncfcr | Bro. Vincent de Couesnongle, OP (1974-1983)/The Rosary Apostolate.pdf |
+| September 1978 | Vincent de Couesnongle | A plea for Itinerant Preaching | 3 | 2490 | en | 1 | pagmhb3bynr5 | Bro. Vincent de Couesnongle, OP (1974-1983)/A plea for Itinerant Preaching.pdf |
+| 1980 | Vincent de Couesnongle | Authority Promoting Fraternal Unity as the Universal Mission | 4 | 3577 | en | 7 | btaq3iwondn2 | Bro. Vincent de Couesnongle, OP (1974-1983)/Authority Promoting Fraternal Unity as the Universal Mission.pdf |
+| 30 June 1982 | Vincent de Couesnongle | The Contemplative Dimension of our Dominican Life | 8 | 7049 | en | 21 | j2eahncf7qer | Bro. Vincent de Couesnongle, OP (1974-1983)/The Contemplative Dimension of our Dominican Life.pdf |
+| September 1984 | Damian Byrne | On the 750th Anniversary of the Canonization of St. Dom | 3 | 1236 | en | 5 | cn87siaq4zjq | Bro. Damian Byrne, OP (1983-1992)/On the 750th Anniversary of the Canonization of St. Dom.pdf |
+| September 1985 | Damian Byrne | The Rosary | 4 | 2348 | en | 14 | a25e2ewmc5nx | Bro. Damian Byrne, OP (1983-1992)/The Rosary.pdf |
+| September 1987 | Damian Byrne | Pre-Novitiate Formation | 4 | 1961 | en | 11 | 436zjf2863az | Bro. Damian Byrne, OP (1983-1992)/Pre-Novitiate Formation.pdf |
+| November 1987 | Damian Byrne | The Laity and the Mission of the Order | 4 | 2443 | en | 3 | 3mw35j6l0iok | Bro. Damian Byrne, OP (1983-1992)/The Laity and the Mission of the Order.pdf |
+| October 1988 | Damian Byrne | The Challenge of Evangelization Today | 7 | 3714 | en | 17 | 40jos27rfva6 | Bro. Damian Byrne, OP (1983-1992)/The Challenge of Evangelization Today.pdf |
+| November 1988 | Damian Byrne | On Common Life | 6 | 3803 | en | 15 | rwon7eixwbf2 | Bro. Damian Byrne, OP (1983-1992)/On Common Life.pdf |
+| September 1989 | Damian Byrne | The Ministry of Preaching | 5 | 3240 | en | 14 | q8uuphcycszm | Bro. Damian Byrne, OP (1983-1992)/The Ministry of Preaching.pdf |
+| May 1990 | Damian Byrne | First Assignations | 4 | 2309 | en | 7 | bjj8ovqqptrb | Bro. Damian Byrne, OP (1983-1992)/First Assignations.pdf |
+| November 1990 | Damian Byrne | In Mission Together | 6 | 3374 | en | 15 | x9c39znmx5uu | Bro. Damian Byrne, OP (1983-1992)/In Mission Together.pdf |
+| May 1991 | Damian Byrne | Letter from The M.O. On Collaboration In The Dominican Family. May 1991 | 4 | 2039 | en | 15 | o8q3bpy6hwaa | Bro. Damian Byrne, OP (1983-1992)/In Collaboration Together.pdf |
+| 25 May 1991 | Damian Byrne | The Role of Study in the Order | 6 | 3022 | en | 20 | msdsheffb95z | Bro. Damian Byrne, OP (1983-1992)/The Role of Study in the Order.pdf |
+| May 1992 | Damian Byrne | Letter to the Order s Contemplative Nuns | 16 | 8849 | en | 22 | 052azooeyj03 | Bro. Damian Byrne, OP (1983-1992)/Letter to the Order_s Contemplative Nuns.pdf |
+| 4 December 1992 | Damian Byrne | Letter on Formation | 7 | 3579 | en | 20 | 45j1t3w87wkj | Bro. Damian Byrne, OP (1983-1992)/Letter on Formation.pdf |
+| June 1994 | Timothy Radcliffe | Jurassic Park and the Last Supper | 9 | 5374 | en | 14 | whilj0johwkv | Bro. Timothy Radcliffe, OP (1992-2001)/Jurassic Park and the Last Supper.pdf |
+| 21 November 1995 | Timothy Radcliffe | The Wellspring of Hope - Study and the Annunciation | 12 | 9525 | en | 53 | jdklbjyqlbvx | Bro. Timothy Radcliffe, OP (1992-2001)/The Wellspring of Hope - Study and the Annunciation.pdf |
+| 8 August 1996 | Timothy Radcliffe | The Identity of Religious Today | 9 | 6590 | en | 24 | ud6ntosten5n | Bro. Timothy Radcliffe, OP (1992-2001)/The Identity of Religious Today.pdf |
+| 25 February 1998 | Timothy Radcliffe | The Promise of Life | 18 | 13243 | en | 71 | lsdno9v8guzq | Bro. Timothy Radcliffe, OP (1992-2001)/The Promise of Life.pdf |
+| October 1998 | Timothy Radcliffe | The Bear and the Nun What is the Sense of Religious Life Today | 9 | 6981 | en | 4 | 6c18mvpmbvpv | Bro. Timothy Radcliffe, OP (1992-2001)/The Bear and the Nun   What is the Sense of Religious Life Today.pdf |
+| October 1998 | Timothy Radcliffe | The Rosary | 7 | 5010 | en | 13 | l9wjs49fzqil | Bro. Timothy Radcliffe, OP (1992-2001)/The Rosary.pdf |
+| 1999 | Timothy Radcliffe | Letter to our brothers and sisters in initial formation | 12 | 9745 | en | 33 | nb8628382469 | Bro. Timothy Radcliffe, OP (1992-2001)/Letter to our brothers and sisters in initial formation.pdf |
+| 2000 | Timothy Radcliffe | St Catherine of Siena (1347-1380) Patroness of Europe | 3 | 1516 | en | 3 | jfffn2wr4s33 | Bro. Timothy Radcliffe, OP (1992-2001)/St Catherine of Siena (1347-1380) Patroness of Europe.pdf |
+| 2000 | Timothy Radcliffe | The Mission of the Dominican Family | 9 | 7295 | en | 19 | 8rvh8qewcu0f | Bro. Timothy Radcliffe, OP (1992-2001)/The Mission of the Dominican Family.pdf |
+| September 2000 | Timothy Radcliffe | The throne of God | 8 | 6143 | en | 11 | 8ny57z1lkj9c | Bro. Timothy Radcliffe, OP (1992-2001)/The throne of God.pdf |
+| 2001 | Timothy Radcliffe | A Contemplative Life | 13 | 9879 | en | 64 | 3lb1xsow1uof | Bro. Timothy Radcliffe, OP (1992-2001)/A Contemplative Life.pdf |
+| 30 June 2001 | Timothy Radcliffe | The Parable of the Good Samaritan | 5 | 3803 | en | 14 | dm2ie9ro6lvj | Bro. Timothy Radcliffe, OP (1992-2001)/The Parable of the Good Samaritan.pdf |
+| 2002 | Timothy Radcliffe | Mission to a Runaway World Future Citizens of the Kingdom | 9 | 6694 | en | 21 | qn3mei55a3kl | Bro. Timothy Radcliffe, OP (1992-2001)/Mission to a Runaway World Future Citizens of the Kingdom.pdf |
+| 7 November 2002 | Carlos A. Azpiroz Costa | Proclaiming the Gospel in the Order of Preachers | 6 | 2799 | en | 4 | vpxaazdbykrx | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Proclaiming the Gospel in the Order of Preachers.pdf |
+| 24 May 2003 | Carlos A. Azpiroz Costa | Letter on Itinerancy | 26 | 14662 | en | 16 | 2y7s6yr6b2vz | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Letter on Itinerancy.pdf |
+| 2006 | Carlos A. Azpiroz Costa | Sainte-Marie de Prouilhe, 800y of Dom Hist | 2 | 673 | en | 0 | oxvk2womc2pl | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Sainte-Marie de Prouilhe, 800y of Dom Hist.pdf |
+| 29 April 2006 | Carlos A. Azpiroz Costa | Let us walk faithful to the love we had at first | 3 | 902 | en | 4 | i098vor32ki1 | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Let us walk faithful to the love we had at first .pdf |
+| 2008 | Carlos A. Azpiroz Costa | Message of the Master (Advent 2008) | 3 | 1188 | en | 0 | o9gmw2x91usy | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Message of the Master (Advent 2008).pdf |
+| 1 January 2008 | Carlos A. Azpiroz Costa | Letter on the Rosary (Jan. 2008) | 5 | 2432 | en | 3 | fj1h4wkqzoxx | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Letter on the Rosary (Jan. 2008).pdf |
+| 7 October 2008 | Carlos A. Azpiroz Costa | Synod of Bishops: Intervention of 3rd General Congregation, 7‐X‐2008 | 1 | 411 | en | 1 | dhg0qarfmt92 | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Intervention Synod of Bishops 2008.pdf |
+| 25 February 2009 | Carlos A. Azpiroz Costa | Letter of the Master to Pope Benedict XVI | 1 | 421 | en | 2 | gliktuhedw0o | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Letter of the Master to Pope Benedict XVI.pdf |
+| 24 May 2009 | Carlos A. Azpiroz Costa | Decree of Erection of the Vice-Prov. of St.Aug. in W Afr | 3 | 1287 | en | 0 | m40isron8waw | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Decree of Erection of the Vice-Prov. of St.Aug. in W Afr.pdf |
+| 8 August 2009 | Carlos A. Azpiroz Costa | Letter to the brothers of the Order of Preachers | 15 | 9449 | en | 18 | you-are-all-brothers | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/You are all brothers.pdf |
+| 4 November 2009 | Carlos A. Azpiroz Costa | Letter of the Master 50y of Dom presence in India | 3 | 1217 | en | 0 | btlhr2mxx1u4 | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Letter of the Master 50y of Dom presence in India.pdf |
+| 29 November 2009 | Carlos A. Azpiroz Costa | A message for Christmas and the New Year 2010 | 8 | 4368 | en | 9 | wohrwju0dhfd | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/A message for Christmas and the New Year 2010.pdf |
+| undated | Bruno Cadoré | The Master’s address on the opening of a museum in Santa Sabina | 1 | 711 | en | 0 | j0kxxc7n4w4z | Bro. Bruno Cadoré O.P. (2010 - 2019)/The Master’s address on the opening of a museum in Santa Sabina .pdf |
+| 11 February 2010 | Carlos A. Azpiroz Costa | Evangelization of those close to us a Grace, Rosary Teams | 4 | 2029 | en | 2 | 0qxdp31ozzgj | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Evangelization of those close to us a Grace, Rosary Teams.pdf |
+| 28 August 2010 | Carlos A. Azpiroz Costa | Intent upon God in oneness of mind and heart | 5 | 2311 | en | 6 | pk60vwqfbc0z | Bro. Carlos A. Azpiroz Costa, O.P. (2001- 2010)/Intent upon God in oneness of mind and heart.pdf |
+| 25 November 2010 | Bruno Cadoré | FRATRES ORDINIS PREDICATORUM CURIA GENERALITIA | 1 | 328 | en | 0 | 2acpngeepzzj | Bro. Bruno Cadoré O.P. (2010 - 2019)/2010.11.25 Message of the Master of the Order for Advent 2010.pdf |
+| 24 December 2010 | Bruno Cadoré | The Master of the Order’s homily on Christmas Eve - 2010 | 2 | 1317 | en | 2 | qzt4tog9hxst | Bro. Bruno Cadoré O.P. (2010 - 2019)/2010.12.24 The Master of the Order’s homily on Christmas Eve - 2010.pdf |
+| 12 January 2011 | Bruno Cadoré | Homily on the occasion of the Master’s visit to Soriano Calabro | 2 | 1341 | en | 1 | mhvm35cnmbce | Bro. Bruno Cadoré O.P. (2010 - 2019)/2011.01.12 Homily on the occasion of the Master’s visit to Soriano Calabro.pdf |
+| 20 April 2011 | Bruno Cadoré | An Easter meditation | 2 | 1131 | en | 2 | 2qzme7k4hjul | Bro. Bruno Cadoré O.P. (2010 - 2019)/2011.04.20 An Easter meditation.pdf |
+| 13 January 2012 | Bruno Cadoré | Dominican women and evangelisation | 4 | 2564 | en | 0 | 30i65zxcti0a | Bro. Bruno Cadoré O.P. (2010 - 2019)/2012.01.13 Dominican women and evangelisation.pdf |
+| 31 May 2012 | Bruno Cadoré | MO Letter on the Liturgical Celebration of the Hours | 5 | 3473 | en | 4 | xhasduel7j1l | Bro. Bruno Cadoré O.P. (2010 - 2019)/2012.05.31 MO Letter on the Liturgical Celebration of the Hours EN.pdf |
+| 7 November 2012 | Bruno Cadoré | Dominican Family Day - 7 November | 1 | 516 | en | 0 | k4xbwjc88ags | Bro. Bruno Cadoré O.P. (2010 - 2019)/2012.11.07 Dominican Family Day - 7 November.pdf |
+| February 2013 | Bruno Cadoré | Mary Contemplation and Preaching of the Word | 3 | 2124 | en | 8 | ajwas6rrm2yn | Bro. Bruno Cadoré O.P. (2010 - 2019)/2013.02 Mary Contemplation and Preaching of the Word.pdf |
+| 22 February 2013 | Bruno Cadoré | The Dominican Laity and Preaching | 7 | 5337 | en | 7 | nzjcv9i6v43g | Bro. Bruno Cadoré O.P. (2010 - 2019)/2013.02.22 The Dominican Laity and Preaching.pdf |
+| 24 May 2014 | Bruno Cadoré | Mendicants and being in solidarity with others | 8 | 4987 | en | 3 | k402ny03c975 | Bro. Bruno Cadoré O.P. (2010 - 2019)/2014.05.24 Mendicants and being in solidarity with others.pdf |
+| 23 February 2015 | Bruno Cadoré | Dominic Government, Spirituality and Freedom | 7 | 4623 | en | 6 | wnq2t5tx0v5x | Bro. Bruno Cadoré O.P. (2010 - 2019)/2015.02.23 Dominic Government, Spirituality and Freedom.pdf |
+| 31 May 2015 | Bruno Cadoré | Letter on the Liturgical Celebration of the Hours | 5 | 3461 | en | 3 | kduv13aeoz7w | Bro. Bruno Cadoré O.P. (2010 - 2019)/2015.05.31 Letter on the Liturgical Celebration of the Hours.pdf |
+| 21 September 2015 | Bruno Cadoré | From the Propositum conventual project of apostolic life | 12 | 8864 | en | 24 | qoildfyra1jq | Bro. Bruno Cadoré O.P. (2010 - 2019)/2015.09.21 From the Propositum conventual project of apostolic life.pdf |
+| 21 September 2015 | Bruno Cadoré | On the Opening of the Jubilee | 5 | 1561 | en | 4 | o8xpyphjg6we | Bro. Bruno Cadoré O.P. (2010 - 2019)/2015.09.21 On the Opening of the Jubilee .pdf |
+| 1 January 2016 | Bruno Cadoré | Letter for the Jubilee year of the Order of Preachers | 4 | 3333 | en | 7 | d9aufa1roxw3 | Bro. Bruno Cadoré O.P. (2010 - 2019)/2016.01.01 Letter for the Jubilee year of the Order of Preachers.pdf |
+| 25 March 2017 | Bruno Cadoré | Sent to preach the gospel after the Congress for the mission | 9 | 6098 | en | 6 | howlkuu8vefl | Bro. Bruno Cadoré O.P. (2010 - 2019)/2017.03.25 Sent to preach the gospel  after the Congress for the mission.pdf |
+| 20 June 2017 | Bruno Cadoré | Letter of invitation to engage in the preparatory dynamic of the Synod convened by Pope Francis on the theme «young people,the faith and vocational discernments | 4 | 2251 | en | 1 | 7auywvhmkbcv | Bro. Bruno Cadoré O.P. (2010 - 2019)/2017.06.20 Letter on the Synod of Bishops on Youth, Faith and Voc. Disc..pdf |
+| 6 August 2018 | Bruno Cadoré | The holiness of Dominic, a light for the Order of Preachers | 9 | 6013 | en | 33 | sbbrj12u4wdh | Bro. Bruno Cadoré O.P. (2010 - 2019)/2018.08.06 The holiness of Dominic, a light for the Order of Preachers.pdf |
+| 9 November 2018 | Bruno Cadoré | Litterae Convocationis Ad Capitulum Generale Bien Hoa | 3 | 923 | la | 1 | 1wegdnz6uko5 | Bro. Bruno Cadoré O.P. (2010 - 2019)/2018.11.09 Litterae Convocationis Ad Capitulum Generale Bien Hoa.pdf |
+| 26 March 2019 | Bruno Cadoré | Letter to the Dominican Family Fr Bruno Cadoré | 7 | 2006 | en | 5 | 32teuz8e1p5k | Bro. Bruno Cadoré O.P. (2010 - 2019)/2019.03.26 Letter to the Dominican Family Fr Bruno Cadoré.pdf |
+| 22 December 2019 | Gerard Francisco Timoner III | Christmas Message 2019 | 2 | 863 | en | 3 | 7l2w1km24vbn | Bro. Gerard Francisco Timoner III (2019 - )/2019.12.22 Christmas Message 2019_ENG.pdf |
+| 2020 | Gerard Francisco Timoner III | EASTER Master of the Order | 20 | 8860 | es, fr, en | 17 | uumzolggee1d | Bro. Gerard Francisco Timoner III (2019 - )/2020 EASTER Master of the Order EN ES FR.pdf |
+| 15 March 2020 | Gerard Francisco Timoner III | Letter to the Dominican Family - Communion and COVID 19 | 2 | 797 | en | 2 | dn8ob9y1lfp1 | Bro. Gerard Francisco Timoner III (2019 - )/2020.03.15 Letter to the Dominican Family - Communion and COVID 19.pdf |
+| 8 August 2020 | Gerard Francisco Timoner III | SOLLEMNITAS S.P. DOMINICI | 6 | 3762 | es, fr, en | 11 | 1svnm1c8kzpx | Bro. Gerard Francisco Timoner III (2019 - )/2020.08.08 SOLLEMNITAS S.P. DOMINICI.pdf |
+| 21 December 2020 | Gerard Francisco Timoner III | CHRISTMAS LETTER Master of the Order | 7 | 3818 | fr, en, es | 13 | i4t4spxr0p2y | Bro. Gerard Francisco Timoner III (2019 - )/2020.12.21 CHRISTMAS LETTER Master of the Order EN ES FR.pdf |
+| 24 April 2021 | Gerard Francisco Timoner III | LETTER MO Margaret of Città di Castello with Biography | 10 | 5020 | en, it, es, fr | 11 | b9p2ojsset6r | Bro. Gerard Francisco Timoner III (2019 - )/2021.04.24 LETTER MO Margaret of Città di Castello with Biography EN ES FR IT.pdf |
+| 13 May 2021 | Gerard Francisco Timoner III | In Commemoration of the 8th Centenary of the First General Chapters of the Order | 12 | 7313 | en | 26 | jidjnxhc8ul7 | Bro. Gerard Francisco Timoner III (2019 - )/2021.05.13 In Commemoration of the 8th Centenary of the First General Chapters of the Order.pdf |
+| 3 November 2021 | Gerard Francisco Timoner III | LITTERAE CONVOCATIONIS AD PROXIMUM CAPITULUM GENERALE (Tultenango) | 2 | 1064 | en, la | 2 | ik6yrc7m564z | Bro. Gerard Francisco Timoner III (2019 - )/2021.11.03 LITTERAE CONVOCATIONIS AD PROXIMUM CAPITULUM GENERALE (Tultenango).pdf |
+| 2 March 2022 | Gerard Francisco Timoner III | MO Call to Prayer for Peace | 1 | 453 | en | 1 | drdf51zirz69 | Bro. Gerard Francisco Timoner III (2019 - )/2022.03.02 MO Call to Prayer for Peace.EN.pdf |
+| 25 January 2023 | Gerard Francisco Timoner III | Jubilee St. Thomas Aquinas | 1 | 482 | en | 6 | mx7e9lri4h4p | Bro. Gerard Francisco Timoner III (2019 - )/2023.01.25 MO to the Dominican Family on the Jubilee Celebrations of St. Thomas Aquinas.EN.pdf |
+| 25 February 2023 | Gerard Francisco Timoner III | Letter MO IDYM 2023 | 2 | 572 | en | 0 | ps7ue41h3n5p | Bro. Gerard Francisco Timoner III (2019 - )/2023.02.25 Letter_MO_IDYM_2023.pdf |
+| 1 September 2023 | Gerard Francisco Timoner III | Letter on the Dominican Month of Peace 2023 | 2 | 850 | en, es | 1 | rquz0rjzz9u8 | Bro. Gerard Francisco Timoner III (2019 - )/2023.09.01 Letter on the Dominican Month of Peace 2023.pdf |
+| 2024 | Gerard Francisco Timoner III | Christmas Card from the MO to the whole Order | 1 | 107 | fr, es, en | 4 | 8w63qxniensn | Bro. Gerard Francisco Timoner III (2019 - )/2024 Christmas Card from the MO to the whole Order.pdf |
+| 13 June 2024 | Gerard Francisco Timoner III | Message to Vocation Promoters | 2 | 664 | fr, es, en | 0 | oejpze324v0u | Bro. Gerard Francisco Timoner III (2019 - )/2024.06.13 Message to Vocation Promoters.pdf |
+| 1 September 2024 | Gerard Francisco Timoner III | Publication-Letter-Dominican-Month-for-Peace.Haiti | 2 | 685 | en | 0 | 4k89a0mkdnnt | Bro. Gerard Francisco Timoner III (2019 - )/2024.09.01_Publication-Letter-Dominican-Month-for-Peace.Haiti-EN.pdf |
+| 8 October 2024 | Gerard Francisco Timoner III | MO Letter to the Order Eucharist Source and Paradigm of Synodality | 9 | 3781 | en | 21 | uaxkj9yr7bqk | Bro. Gerard Francisco Timoner III (2019 - )/2024.10.08 MO Letter to the Order Eucharist Source and Paradigm of Synodality_EN.pdf |
+| 23 October 2024 | Gerard Francisco Timoner III | MO Letter Prayer for Vocations | 1 | 439 | en | 2 | 2gfly1yt44a2 | Bro. Gerard Francisco Timoner III (2019 - )/2024.10.23 MO Letter Prayer for Vocations EN.pdf |
+| 8 November 2024 | Gerard Francisco Timoner III | Litteræ convocationis Capitulum Generale Krakow 2025 | 2 | 409 | la | 7 | cf4ethp32ll8 | Bro. Gerard Francisco Timoner III (2019 - )/2024.11.08 Litteræ convocationis Capitulum Generale Krakow 2025.pdf |
+| 21 November 2024 | Gerard Francisco Timoner III | Letter-to-the-Order-on-the-Canonization-of- Pier-Giorgio-Frassati | 1 | 509 | en | 5 | lt77kgxui2z7 | Bro. Gerard Francisco Timoner III (2019 - )/2024.11.21 Letter-to-the-Order-on-the-Canonization-of- Pier-Giorgio-Frassati_EN.pdf |
+| 21 November 2024 | Gerard Francisco Timoner III | Lettera-del-Maestro-dell-Ordine-sulla-canonizzazione-di-Pier-Giorgio-Frassati | 1 | 476 | it | 5 | sy9g86pjfn4n | Bro. Gerard Francisco Timoner III (2019 - )/2024.11.21 Lettera-del-Maestro-dell-Ordine-sulla-canonizzazione-di-Pier-Giorgio-Frassati.pdf |
+| 8 May 2025 | Gerard Francisco Timoner III | Relatio MO Krakow 2025 | 27 | 13819 | en | 40 | yu82jusre56b | Bro. Gerard Francisco Timoner III (2019 - )/2025.05.08 Relatio MO Krakow 2025 EN.pdf |
+| 20 May 2025 | Gerard Francisco Timoner III | Invitation to Preach the Gospel in the Amazon | 7 | 2066 | en | 2 | wldv50pv9vax | Bro. Gerard Francisco Timoner III (2019 - )/2025.05.20 Invitation to Preach the Gospel in the Amazon EN.pdf |
+| 24 May 2025 | Gerard Francisco Timoner III | Letter to the Order Propositum Ordinis and the Publics of our Preaching | 10 | 5582 | en | 33 | k0qtl962wupo | Bro. Gerard Francisco Timoner III (2019 - )/2025.05.24 Letter to the Order Propositum Ordinis and the Publics of our Preaching_EN.pdf |
+| 2 August 2025 | Gerard Francisco Timoner III | Letter to the Dominican Family endorsing the study on Cooperator Brother | 25 | 13082 | en | 17 | k9l7qs803okw | Bro. Gerard Francisco Timoner III (2019 - )/2025.08.02 Letter to the Dominican Family endorsing the study on Cooperator Brother.pdf |
+| 1 September 2025 | Gerard Francisco Timoner III | Dominican Month for Peace Letter of the MO | 2 | 713 | en | 1 | i8iymuzcold4 | Bro. Gerard Francisco Timoner III (2019 - )/2025.09.01_Dominican Month for Peace_Letter of the MO_EN.pdf |
+| 19 October 2025 | Gerard Francisco Timoner III | Letters to the Order | 1 | 487 | en | 4 | 9z1d5ifd5cpw | Bro. Gerard Francisco Timoner III (2019 - )/2025.10.19 Letter to the Order on the Canonization of Bartolo Longo EN.pdf |
+| 4 November 2025 | Gerard Francisco Timoner III | MO s letter In memoriam Card. Duka s death | 2 | 681 | en | 0 | eb9zaoi9sff8 | Bro. Gerard Francisco Timoner III (2019 - )/2025.11.04 MO_s letter In memoriam Card. Duka_s death_ENG.pdf |
+| 24 May 2026 | Gerard Francisco Timoner III | EN Letter to the Order As Fishers and Shepherds Dominican Journey to Pentecost 2033 | 21 | 10752 | en | 43 | fjtnz4ag5gb7 | Bro. Gerard Francisco Timoner III (2019 - )/EN_Letter_to_the_Order_As_Fishers_and_Shepherds_Dominican_Journey_to_Pentecost_2033.pdf |
+
+## Notes on particular letters
+
+Allow for these letters when you count or compare by author: they hold others' words, repeat text, are printed in several languages, or are dated outside their author's term.
+
+- **2002, Radcliffe, Mission to a Runaway World Future Citizens of the Kingdom** (qn3mei55a3kl): Dated after the end of its author's term as Master, 1992-2001.
+- **24 May 2003, Azpiroz Costa, Letter on Itinerancy** (2y7s6yr6b2vz): Parts I to IV are syntheses that four brothers wrote at the Master's request: Roger Houngbedji (Itinerancy in the Bible), Manuel Merten (Itinerancy and Contemplative Life), Wojciech Giertych (the formative and intellectual journey), and Chrys McVey (Itinerancy and mission).
+- **31 May 2012, Cadoré, MO Letter on the Liturgical Celebration of the Hours** (xhasduel7j1l): Shares 14 passages word for word with Letter on the Liturgical Celebration of the Hours (31 May 2015, letter kduv13aeoz7w).
+- **31 May 2015, Cadoré, Letter on the Liturgical Celebration of the Hours** (kduv13aeoz7w): Shares 14 passages word for word with MO Letter on the Liturgical Celebration of the Hours (31 May 2012, letter xhasduel7j1l).
+- **2020, Timoner, EASTER Master of the Order** (uumzolggee1d): An Easter message from four Masters: Gerard Timoner with three former Masters, Timothy Radcliffe, Carlos Azpiroz Costa, and Bruno Cadoré, each in a section under that Master's name. Printed in Spanish, French, and English. The text in each language is tagged.
+- **8 August 2020, Timoner, SOLLEMNITAS S.P. DOMINICI** (1svnm1c8kzpx): Printed in Spanish, French, and English. The text in each language is tagged.
+- **21 December 2020, Timoner, CHRISTMAS LETTER Master of the Order** (i4t4spxr0p2y): Printed in French, English, and Spanish. The text in each language is tagged.
+- **24 April 2021, Timoner, LETTER MO Margaret of Città di Castello with Biography** (b9p2ojsset6r): Printed in English, Italian, Spanish, and French. The text in each language is tagged.
+- **13 May 2021, Timoner, In Commemoration of the 8th Centenary of the First General Chapters of the Order** (jidjnxhc8ul7): Holds sections under the names of four Masters: Timothy Radcliffe, Carlos Azpiroz Costa, Bruno Cadoré, and Gerard Timoner.
+- **3 November 2021, Timoner, LITTERAE CONVOCATIONIS AD PROXIMUM CAPITULUM GENERALE (Tultenango)** (ik6yrc7m564z): Printed in English and Latin. The text in each language is tagged.
+- **1 September 2023, Timoner, Letter on the Dominican Month of Peace 2023** (rquz0rjzz9u8): Printed in English and Spanish. The text in each language is tagged.
+- **2024, Timoner, Christmas Card from the MO to the whole Order** (8w63qxniensn): Printed in French, Spanish, and English. The text in each language is tagged.
+- **13 June 2024, Timoner, Message to Vocation Promoters** (oejpze324v0u): Printed in French, Spanish, and English. The text in each language is tagged.
+- **21 November 2024, Timoner, Lettera-del-Maestro-dell-Ordine-sulla-canonizzazione-di-Pier-Giorgio-Frassati** (sy9g86pjfn4n): The Italian text of the letter on the canonization of Pier Giorgio Frassati. The English text is letter lt77kgxui2z7, of the same date.
+- **8 May 2025, Timoner, Relatio MO Krakow 2025** (yu82jusre56b): Shares 13 passages word for word with Letter to the Order Propositum Ordinis and the Publics of our Preaching (24 May 2025, letter k0qtl962wupo).
+- **24 May 2025, Timoner, Letter to the Order Propositum Ordinis and the Publics of our Preaching** (k0qtl962wupo): Shares 13 passages word for word with Relatio MO Krakow 2025 (8 May 2025, letter yu82jusre56b).
+- **2 August 2025, Timoner, Letter to the Dominican Family endorsing the study on Cooperator Brother** (k9l7qs803okw): Most of the document is the report of the theological commission on the vocation of the cooperator brother, chaired by Vivian Boland, which the Master endorses and sends with the letter.

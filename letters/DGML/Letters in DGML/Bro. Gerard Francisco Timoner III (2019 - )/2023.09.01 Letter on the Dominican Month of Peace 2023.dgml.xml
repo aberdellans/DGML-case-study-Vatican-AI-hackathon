@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dg:chunk xmlns:dg="http://dgml.io/ns/dg#" xmlns:docset="http://dgml.io/catholic-digital-commons/LettersOfTheMastersOfTheOrder" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" dg:origin="1 300 270 2181 3295; 2 245 350 2235 3410">
+  <docset:LetterTitle dg:structure="section" dg:origin="1 300 270 2181 3295; 2 245 350 2235 3410">
+    <dg:chunk dg:structure="header" dg:origin="1 792 270 2139 378" dg:style="font-weight: bold; font-size: 2em">Dominican Month for Peace</dg:chunk>
+    <dg:chunk dg:structure="p" dg:origin="1 1669 382 2181 428">
+      <docset:PlaceOfWriting dg:origin="1 1669 382 1795 428">Rome</docset:PlaceOfWriting>, <docset:LetterDate xsi:type="date" dg:value="2023-09-01" dg:origin="1 1806 382 2181 428">1 September 2023</docset:LetterDate>
+    </dg:chunk>
+    <docset:Addressees dg:structure="p" dg:origin="1 1065 495 1865 541">To all members of the Dominican Family</docset:Addressees>
+    <docset:ThematicSection dg:structure="section" dg:origin="1 300 601 2181 3295; 2 300 350 2180 623">
+      <dg:chunk dg:structure="header" dg:origin="1 1510 601 2180 647" dg:style="font-weight: bold">Dominican Month of Peace 2023</dg:chunk>
+      <docset:Salutation dg:structure="p" dg:origin="1 300 837 1285 883">Dear brothers and sisters of the Dominican Family,</docset:Salutation>
+      <docset:Introduction dg:structure="p" dg:origin="1 300 928 2180 974; 1 314 986 2180 1032; 1 300 1044 2180 1090; 1 300 1102 2180 1148; 1 300 1160 2180 1206; 1 300 1218 2180 1264; 1 300 1276 2180 1322; 1 300 1334 2180 1380; 1 300 1392 1167 1438">The year 2023 has witnessed unusual weather conditions around the world. Extreme heat waves, floods and landslides and unusually dry weather conditions have left many families victims of changing weather patterns. In addition, we have the devastating wildfires of which Canada and Maui in Hawaii are the most pronounced. In the São Paulo region of Brazil, for example, it rained more than 600 mm in February, the highest cumulative total ever recorded in the country, causing landslides and flooding in coastal communities. Some countries witnessed unusually strong hurricanes. And the list goes on. The overall effect of these catastrophes is the loss of lives, homes, places of worship, property and sources of livelihood. Behind these disasters are human faces, including members of the Dominican Family.</docset:Introduction>
+      <docset:Reflection dg:structure="p" dg:origin="1 300 1484 2180 1529; 1 300 1542 2180 1587; 1 300 1600 2180 1645; 1 300 1658 1550 1703">This year's month of peace will take into account these climate problems related to the Amazon, but especially the injustices and human rights violations linked to climate injustice perpetuated in particular in the Southeastern Peruvian jungle which is the part of the Amazon entrusted to the Order by the Church through the Vicariate of <docset:DominicanHouseOrEntity dg:origin="1 1179 1658 1550 1703">Puerto Maldonado</docset:DominicanHouseOrEntity>.</docset:Reflection>
+      <docset:HistoricalNarrative dg:structure="p" dg:origin="1 300 1749 2180 1795; 1 300 1807 2180 1853; 1 300 1865 2180 1911; 1 300 1923 2180 1969; 1 300 1981 2180 2027; 1 300 2039 2180 2085; 1 300 2097 2180 2143; 1 300 2155 896 2201">We Dominicans have been uninterruptedly defending the land, life and dignity of the native peoples in this part of the Amazon for 123 years. Looking at this mission from the perspective of the last General Chapter has been the fundamental criterion for organizing this month of Peace. We want to assume the Amazon as a joint mission, to configure our presence with a common horizon. To unite efforts, wills and vocations to respond generously to this mission that the Church has entrusted to us, because it brings together many things that we consider important as Order <docset:DominicanSourceQuotation dg:origin="1 300 2097 2180 2143; 1 300 2155 534 2201" xml:id="dominicansourcequotation">"involves the care of creation, the struggle for justice and peace, and the preaching of the Gospel to the poor"</docset:DominicanSourceQuotation> (<docset:GeneralChapterReference dg:origin="1 562 2155 869 2201" xml:id="generalchapterreference" dg:itemprop="attestsTo" dg:href="#dominicansourcequotation">Tultenango 141</docset:GeneralChapterReference>).</docset:HistoricalNarrative>
+      <docset:Exhortation dg:structure="p" dg:origin="1 300 2246 2180 2292; 1 300 2304 2180 2350; 1 300 2362 2180 2408; 1 300 2420 2180 2466; 1 300 2478 2017 2524">Please spread the word about Peace Month within your entity and among your friends through webinars, in-person meetings and prayer sessions, to mark our solidarity with our Dominican Family in the Amazon Region. Use the means at your disposal: schools, parishes, other institutions and friends. We ask you to also remember our brothers and sisters in <docset:PlaceMentioned dg:origin="1 1651 2420 1838 2466">Myanmar</docset:PlaceMentioned> and <docset:PlaceMentioned dg:origin="1 1931 2420 2086 2466">Ukraine</docset:PlaceMentioned> who continue to face situations that threaten their lives and the destruction of their property.</docset:Exhortation>
+      <docset:Reflection dg:structure="p" dg:origin="1 300 2570 2180 2615; 1 300 2628 2181 2673; 1 300 2686 1572 2731">The Dominican family in the Amazon Region has produced materials to help us make the effects known and invites us to live this month of peace based on four challenges proper to this mission that respond to the dream of Pope Francis (cf. <docset:ChurchDocumentReference dg:origin="1 1198 2686 1542 2731">Dear Amazonia, 7</docset:ChurchDocumentReference>):</docset:Reflection>
+      <dg:chunk dg:structure="ol" dg:origin="1 375 2777 1121 2997">
+        <docset:Reflection dg:structure="li" dg:origin="1 375 2777 1008 2823">
+          <dg:chunk dg:structure="lim" dg:origin="1 375 2777 410 2823">1.</dg:chunk> The cry of the earth: Ecology</docset:Reflection>
+        <docset:Reflection dg:structure="li" dg:origin="1 375 2835 1121 2881">
+          <dg:chunk dg:structure="lim" dg:origin="1 375 2835 410 2881">2.</dg:chunk> The cry of the poor: Human Rights</docset:Reflection>
+        <docset:Reflection dg:structure="li" dg:origin="1 375 2893 997 2939">
+          <dg:chunk dg:structure="lim" dg:origin="1 375 2893 410 2939">3.</dg:chunk> A cultural dream: Education</docset:Reflection>
+        <docset:Reflection dg:structure="li" dg:origin="1 375 2951 1099 2997">
+          <dg:chunk dg:structure="lim" dg:origin="1 375 2951 410 2997">4.</dg:chunk> An ecclesial dream: Volunteerism</docset:Reflection>
+      </dg:chunk>
+      <docset:Exhortation dg:structure="p" dg:origin="1 300 3042 2180 3088; 1 300 3100 2180 3146; 1 300 3158 1418 3204">Reflections on the Advent readings for each week will be available at a later date. You can access them in the language of your choice at: <docset:WebReference dg:origin="1 1065 3100 2003 3146" dg:style="color: darkcyan">Dominican Month for Peace 2023 - Google Drive</docset:WebReference> Feel free to adapt them to your context and audience as you see fit.</docset:Exhortation>
+      <docset:Exhortation dg:structure="p" dg:origin="1 300 3249 1504 3295">To ensure the coordination and smooth running of the events:</docset:Exhortation>
+      <dg:chunk dg:structure="ol" dg:origin="2 300 350 2180 623">
+        <docset:Exhortation dg:structure="li" dg:origin="2 300 350 2180 396; 2 300 404 2180 450; 2 300 458 794 504">
+          <dg:chunk dg:structure="lim" dg:origin="2 300 350 315 396">-</dg:chunk> If you have produced any material on the Peace Month, please share it with the General Promoter for Justice and Peace, fr Aniedi Okure [email removed], and the DSI Coordinator, Sr Durstyne Farnan [email removed].</docset:Exhortation>
+        <docset:Exhortation dg:structure="li" dg:origin="2 300 512 2180 557; 2 300 565 1317 623">
+          <dg:chunk dg:structure="lim" dg:origin="2 300 512 315 557">-</dg:chunk> We ask that the Peace of Month Coordinator in your entity inform the General Promoter and the DSIC Coordinator of the activities within your entity.</docset:Exhortation>
+      </dg:chunk>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="2 245 565 2235 3410">
+      <dg:chunk dg:structure="header" dg:origin="2 677 565 1803 623; 2 584 639 1897 697" dg:style="font-weight: bold; font-size: 1.25em">How to send your Financial Contributions: Banking Information for Dominican Peace Month</dg:chunk>
+      <dg:chunk dg:structure="ul" dg:origin="2 300 762 2171 961">
+        <dg:chunk dg:structure="li" dg:origin="2 300 762 2171 961">
+          <dg:chunk dg:structure="header" dg:origin="2 300 762 794 808; 2 300 816 654 862" dg:style="font-weight: bold">ORDO PRÆDICATORUM Syndicus Ordinis</dg:chunk>
+          <dg:chunk dg:structure="p" dg:origin="2 890 861 2171 961">
+            <docset:DominicanHouseOrEntity dg:origin="2 890 861 2171 907; 2 890 915 2163 961">Convento Santa Sabina, Piazza Pietro d’Illiria 1, 00153 Rome, Italy
++39 06 57 940 209 – 7 +39 06 57 940 611 – [email removed]</docset:DominicanHouseOrEntity>
+          </dg:chunk>
+        </dg:chunk>
+      </dg:chunk>
+      <docset:Reflection dg:structure="p" dg:origin="2 300 1006 1984 1052; 2 300 1052 2075 1106">Donations will be used to finance the PROJECT: "AMAZON UNIVERSITY PROGRAMME".
+Objective: Implementation of a community learning centre and a propaedeutic programme.</docset:Reflection>
+      <docset:Exhortation dg:structure="p" dg:origin="2 300 1052 1218 1098" dg:style="font-weight: bold">Please remember to indicate in the purpose “AMAZON-MoP”</docset:Exhortation>
+      <dg:chunk dg:structure="p" dg:origin="2 245 1259 1590 1305; 2 245 1313 1702 1358; 2 245 1366 1292 1412">Datos para las transferencias. Utilícense el de EURO, principalmente.
+Données pour les transferts. S'il vous plaît utiliser l'EURO, essentiellement.
+Transfer information. Please use the EURO, primarily.</dg:chunk>
+      <dg:chunk dg:structure="table" dg:origin="2 245 1427 2235 2543">
+        <dg:chunk dg:structure="tr" dg:origin="2 245 1427 1964 1472">
+          <dg:chunk dg:structure="td" dg:origin="2 245 1427 798 1472">Moneda/Monnaie/Currency</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 843 1427 977 1472">Euro €</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 1548 1427 1964 1472" dg:style="text-transform: uppercase">$ DOLLAR USA / USD</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="2 245 1485 2235 1638">
+          <dg:chunk dg:structure="td" dg:origin="2 245 1485 481 1531; 2 245 1539 479 1584; 2 245 1592 467 1638">Beneficiario
+Bénéficiaire
+Beneficiary</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 843 1485 1503 1531; 2 843 1539 1156 1584">Curia Generalizia dell'Ordine dei frati Predicatori</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 1548 1485 2235 1531; 2 1548 1539 1861 1584">Curia Generalizia dell'Ordine dei frati Predicatori</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="2 245 1655 1827 1701">
+          <dg:chunk dg:structure="td" dg:origin="2 245 1655 778 1701">Código Fiscale /Fiscal Code</dg:chunk>
+          <dg:chunk dg:structure="td" xsi:type="integer" dg:value="80121590584" dg:origin="2 843 1655 1122 1701">80121590584</dg:chunk>
+          <dg:chunk dg:structure="td" xsi:type="integer" dg:value="80121590584" dg:origin="2 1548 1655 1827 1701">80121590584</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="2 245 1711 1785 1757">
+          <dg:chunk dg:structure="td" dg:origin="2 245 1711 659 1757">Banco/Banque/Bank</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 843 1711 1081 1757">BPER Banca</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 1548 1711 1785 1757">BPER Banca</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="2 245 1769 2172 1922">
+          <dg:chunk dg:structure="td" dg:origin="2 245 1769 560 1815; 2 245 1823 558 1868; 2 245 1876 509 1922">Dirección banco
+Adresse banque
+Bank address</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 843 1769 1468 1815; 2 843 1823 1093 1868; 2 843 1876 1212 1922">Corso Vittorio Emanuele II, 299,
+00187 Roma
+(Italia/Italie/Italy)</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 1548 1769 2172 1815; 2 1548 1823 1798 1868; 2 1548 1876 1916 1922">Corso Vittorio Emanuele II, 299,
+00187 Roma
+(Italia/Italie/Italy)</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="2 245 1993 1873 2146">
+          <dg:chunk dg:structure="td" dg:origin="2 245 1993 495 2039; 2 245 2047 513 2093; 2 245 2101 570 2146">Nº de cuenta
+Nº du compte
+Account number</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 843 1993 1168 2039">0000 0000 1983</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 1548 1993 1873 2039">0000 880 72419</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="2 245 2163 2235 2263">
+          <dg:chunk dg:structure="td" dg:origin="2 245 2163 348 2209" dg:style="text-transform: uppercase">IBAN</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 843 2163 1503 2209; 2 843 2217 945 2263">IT05 L 0538 703 222 0000 0000 1983</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 1548 2163 2235 2209; 2 1548 2217 1649 2263">IT25 K 053 871 2916 0000 8807 2419</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="2 245 2331 1841 2377">
+          <dg:chunk dg:structure="td" dg:origin="2 245 2331 511 2377" dg:style="text-transform: uppercase">BIC — SWIFT</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 843 2331 1136 2377" dg:style="text-transform: uppercase">BPMOIT22XXX</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 1548 2331 1841 2377" dg:style="text-transform: uppercase">BPMOIT22XXX</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="2 245 2389 1962 2543">
+          <dg:chunk dg:structure="td" dg:origin="2 245 2389 648 2435; 2 245 2443 697 2489; 2 245 2497 660 2543">Referencia —Motivo
+Référence—Règlement
+Reference —Purpose</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 843 2389 1257 2435; 2 843 2443 1243 2489; 2 843 2497 1213 2543">Quién paga y por qué
+Qui paie et pourquoi
+Who pays and why</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="2 1548 2389 1962 2435; 2 1548 2443 1948 2489; 2 1548 2497 1918 2543">Quién paga y por qué
+Qui paie et pourquoi
+Who pays and why</dg:chunk>
+        </dg:chunk>
+      </dg:chunk>
+      <docset:Conclusion dg:structure="p" dg:origin="2 300 2643 2180 2689; 2 300 2701 2180 2747; 2 300 2759 444 2805">Thank you for your cooperation and support to our Dominican Family in the Amazon Region. May God bless and strengthen our efforts of solidarity with our sisters and brothers in the Amazon Region.</docset:Conclusion>
+      <docset:Valediction dg:structure="p" dg:origin="2 1074 2817 1407 2863">In Saint Dominic,</docset:Valediction>
+      <dg:chunk dg:structure="p" dg:origin="2 896 3060 1584 3167">
+        <docset:Signatory dg:origin="2 896 3060 1584 3106" xml:id="signatory" dg:itemprop="signatoryOf" dg:href="#signatoryoffice">fr. Gerard Francisco Timoner III, OP</docset:Signatory>
+        <docset:SignatoryOffice dg:origin="2 1049 3122 1431 3167" xml:id="signatoryoffice">Master of the Order</docset:SignatoryOffice>
+      </dg:chunk>
+      <docset:Signatory dg:structure="p" dg:origin="2 331 3302 789 3348; 2 331 3364 624 3410">sr. Durstyne Farnan, OP
+DSIC Promotor</docset:Signatory>
+      <docset:Signatory dg:structure="p" dg:origin="2 1318 3302 1698 3348; 2 1318 3364 2081 3410">fr. Aniedi Okure, OP
+General Promotor for Justice and Peace</docset:Signatory>
+    </docset:ThematicSection>
+  </docset:LetterTitle>
+</dg:chunk>

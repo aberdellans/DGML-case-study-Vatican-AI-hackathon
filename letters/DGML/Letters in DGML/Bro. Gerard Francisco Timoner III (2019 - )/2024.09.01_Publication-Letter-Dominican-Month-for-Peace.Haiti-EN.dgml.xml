@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dg:chunk xmlns:dg="http://dgml.io/ns/dg#" xmlns:docset="http://dgml.io/catholic-digital-commons/LettersOfTheMastersOfTheOrder" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" dg:origin="1 300 327 2181 3146; 2 300 251 2262 2870">
+  <docset:LetterTitle dg:structure="section" dg:origin="1 300 327 2181 3146; 2 300 251 2262 2870">
+    <dg:chunk dg:structure="header" dg:origin="1 823 327 2180 435" dg:style="font-weight: bold; font-size: 2em">Dominican Month for Peace</dg:chunk>
+    <dg:chunk dg:structure="p" dg:origin="1 1608 466 2180 516">
+      <docset:PlaceOfWriting dg:origin="1 1608 466 1746 516">Rome</docset:PlaceOfWriting>, <docset:LetterDate xsi:type="date" dg:value="2024-09-01" dg:origin="1 1759 466 2180 516">September 1, 2024</docset:LetterDate>
+    </dg:chunk>
+    <docset:Addressees dg:structure="p" dg:origin="1 879 592 2058 659" dg:style="font-size: 1.5em">To all members of the Dominican Family</docset:Addressees>
+    <docset:Salutation dg:structure="p" dg:origin="1 300 902 826 948">Dear Brothers and Sisters,</docset:Salutation>
+    <docset:Introduction dg:structure="p" dg:origin="1 300 1003 2181 1049; 1 300 1058 2181 1104; 1 300 1113 2180 1159; 1 300 1168 762 1214" xml:id="introduction">This year’s Dominican Month of Peace is focused on <docset:PlaceMentioned dg:origin="1 1391 1003 1497 1049" xml:id="placementioned">Haiti</docset:PlaceMentioned>, beginning on the First Sunday of Advent, <docset:MentionedDate xsi:type="date" dg:value="2024-12-01" dg:origin="1 469 1058 855 1104">December 1, 2024</docset:MentionedDate>, through end of December 2024. The Month of Peace provides us an opportunity to be in solidarity with our brothers and sisters in the Order who are subjected to different challenges.</docset:Introduction>
+    <docset:Reflection dg:structure="p" dg:origin="1 300 1269 2180 1315; 1 300 1332 2181 1378; 1 300 1395 2181 1441; 1 300 1459 2180 1505; 1 300 1522 1162 1568">For many years, the people in <docset:PlaceMentioned dg:origin="1 902 1269 998 1315">Haiti</docset:PlaceMentioned> have been subjected to violent atrocities and human rights violation, incessant killings, kidnappings, sexual assaults, human trafficking, and forced labour. These have greatly impacted members of the Dominican Family, including their ability to meet physically, while others had to leave the country for safety reasons. Details of the situation in Haiti will be provided in the coming weeks.</docset:Reflection>
+    <docset:Exhortation dg:structure="p" dg:origin="1 300 1623 2180 1669; 1 300 1687 2180 1733; 1 300 1750 2180 1796; 1 300 1813 2180 1859; 1 300 1876 1717 1922">We ask that you publish the Month of Peace for Dominican Family in Haiti and to encourage members of the Family within your entity, schools, parishes, and friends to participate in raising awareness. Please pray each week for our sisters and brothers in Haiti who continue to face threat to their lives. We ask too, that you also remember in your prayers, our sisters and brothers in <docset:PlaceMentioned dg:origin="1 531 1876 699 1922">Ukraine</docset:PlaceMentioned>, <docset:PlaceMentioned dg:origin="1 710 1876 902 1922">Myanmar</docset:PlaceMentioned> and others in life-threatening situations.</docset:Exhortation>
+    <docset:Exhortation dg:structure="p" dg:origin="1 300 1985 2181 2031; 1 300 2049 2180 2095; 1 300 2112 2180 2158; 1 300 2175 2180 2221; 1 300 2238 1566 2284">Webinars to raise awareness on the situation in Haiti are planned for November and December. The webinars will have simultaneous interpretations in English, Spanish and French. Details of the online seminar will be provided later. Please advertise the webinars and encourage participation of the Dominican Family and friends, once you receive the details. We encourage you to organize a public event to highlight the Month of Peace.</docset:Exhortation>
+    <docset:Exhortation dg:structure="p" dg:origin="1 300 2348 2180 2394; 1 300 2412 2181 2458; 1 300 2472 2181 2521; 1 300 2538 2180 2584; 1 300 2601 1062 2647">In the coming weeks, you will be able to access materials that include highlights of the current situation in Haiti and reflections on the Advent Sunday readings. These materials will be available in English, Spanish and French in: Dominican Month for Peace 2024 - Google Drive in the website of the Order (<docset:WebReference dg:origin="1 915 2538 1044 2584">op.org</docset:WebReference>). Feel free to adapt materials and reflections for your context and audience as you deem fit.</docset:Exhortation>
+    <docset:Exhortation dg:structure="p" dg:origin="1 300 2710 1571 2756">To guarantee coordination and a smooth running of the events:</docset:Exhortation>
+    <dg:chunk dg:structure="ul" dg:origin="1 450 2782 2181 3146">
+      <docset:Exhortation dg:structure="li" dg:origin="1 450 2782 2180 2828">• Please appoint a coordinator for your entity to direct the events of the Month of Peace.</docset:Exhortation>
+      <docset:Exhortation dg:structure="li" dg:origin="1 450 2846 2180 2892; 1 450 2909 2181 2955; 1 450 2973 1567 3019">• If you have produced some material on the Month for Peace, please share it with the General Promoter of Justice and Peace, fr. Aniedi Okure [email removed], and the DSI Coordinator, Sr. Durstyne Farnan [email removed].</docset:Exhortation>
+      <docset:Exhortation dg:structure="li" dg:origin="1 450 3037 2180 3083; 1 450 3100 1510 3146">• We ask that the Coordinator of the Month for Peace informs the General Promoter and DSIC Coordinator of the activities within your entity.</docset:Exhortation>
+    </dg:chunk>
+    <docset:ThematicSection dg:structure="section" dg:origin="2 300 251 2262 2870">
+      <dg:chunk dg:structure="header" dg:origin="2 675 251 1805 309" dg:style="font-weight: bold; font-size: 1.25em">How to send your Financial Contributions:</dg:chunk>
+      <docset:ThematicSection dg:structure="section" dg:origin="2 300 375 2262 2870">
+        <dg:chunk dg:structure="header" dg:origin="2 300 375 1595 433" dg:style="font-weight: bold; font-size: 1.25em">Bank Information for Dominican Month of Peace</dg:chunk>
+        <dg:chunk dg:structure="p" dg:origin="2 300 484 2103 533; 2 300 541 2016 587">ORDO PRÆDICATORUM Convento Santa Sabina, Piazza Pietro d’Illiria 1, 00153 Rome, Italy Syndicus Ordinis +39 06 57 940 209 – 7 +39 06 57 940 611 – [email removed]</dg:chunk>
+        <dg:chunk dg:structure="p" dg:origin="2 645 635 1835 685" dg:style="font-weight: bold; color: darkcyan" xml:id="chunk" dg:itemprop="references" dg:href="#placementioned">Please remember to indicate in the purpose “HAITI”</dg:chunk>
+        <dg:chunk dg:structure="table" dg:origin="2 324 739 2262 1923">
+          <dg:chunk dg:structure="tr" dg:origin="2 324 739 1670 785">
+            <dg:chunk dg:structure="td" dg:origin="2 324 739 1670 785">Datos para las transferencias. Utilícense el de EURO, principalmente.</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 324 792 1781 838">
+            <dg:chunk dg:structure="td" dg:origin="2 324 792 1781 838">Données pour les transferts. S'il vous plaît utiliser l'EURO, essentiellement.</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 324 846 1371 892">
+            <dg:chunk dg:structure="td" dg:origin="2 324 846 1371 892">Transfer information. Please use the EURO, primarily.</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 324 907 2042 953">
+            <dg:chunk dg:structure="td" dg:origin="2 324 907 1056 953">Moneda/Monnaie/Currency Euro €</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 1626 907 2042 953" dg:style="text-transform: uppercase">$ DOLLAR USA / USD</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr">
+            <dg:chunk dg:structure="td">Beneficiario Curia Generalizia dell'Ordine dei Curia Generalizia dell'Ordine dei</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 643 1018 1939 1064">
+            <dg:chunk dg:structure="td" dg:origin="2 643 1018 1235 1064">Bénéficiaire frati Predicatori</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 1626 1018 1939 1064">frati Predicatori</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 655 1072 877 1118">
+            <dg:chunk dg:structure="td" dg:origin="2 655 1072 877 1118">Beneficiary</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 345 1135 1201 1181">
+            <dg:chunk dg:structure="td" dg:origin="2 345 1135 877 1181">Código Fiscale /Fiscal Code 80121590584</dg:chunk>
+            <dg:chunk dg:structure="td" xsi:type="integer" dg:value="80121590584" dg:origin="2 922 1135 1201 1181">80121590584</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr">
+            <dg:chunk dg:structure="td">Banco/Banque/Bank BPER Banca</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 920 1191 1158 1237">BPER Banca</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 562 1249 1287 1297">
+            <dg:chunk dg:structure="td">Dirección banco Largo Arenula, 32,</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 920 1249 1287 1297">Largo Arenula, 32,</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 564 1303 1180 1352">
+            <dg:chunk dg:structure="td" dg:origin="2 564 1303 877 1349">Adresse banque 00186 Roma</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 920 1304 1180 1352">00186 Roma</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 613 1356 1268 1405">
+            <dg:chunk dg:structure="td" dg:origin="2 613 1356 877 1402">Bank address (Italia/Italie/Italy)</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 920 1359 1268 1405">(Italia/Italie/Italy)</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 627 1423 1947 1469">
+            <dg:chunk dg:structure="td" dg:origin="2 627 1423 877 1469">Nº de cuenta 0000 0000 1983</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 1622 1423 1947 1469">0000 880 72419</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 609 1477 877 1523">
+            <dg:chunk dg:structure="td" dg:origin="2 609 1477 877 1523">Nº du compte</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 552 1531 877 1577">
+            <dg:chunk dg:structure="td" dg:origin="2 552 1531 877 1577">Account number</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 774 1593 2262 1662">
+            <dg:chunk dg:structure="td" dg:origin="2 774 1593 877 1639" dg:style="text-transform: uppercase">IBAN</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 1622 1625 2262 1662" dg:style="font-size: 0.75em">IT82 J 053 870 5006 0000 8807 2419</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 920 1627 1568 1665">
+            <dg:chunk dg:structure="td" dg:origin="2 920 1627 1568 1665" dg:style="font-size: 0.75em">IT34 P 053 870 5006 0000 0000 1983</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 611 1712 1215 1758">
+            <dg:chunk dg:structure="td" dg:origin="2 611 1712 877 1758" dg:style="text-transform: uppercase">BIC — SWIFT BPMOIT22XXX</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 922 1712 1215 1758" dg:style="text-transform: uppercase">BPMOIT22XXX</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 475 1770 2040 1816">
+            <dg:chunk dg:structure="td" dg:origin="2 475 1770 1336 1816">Referencia —Motivo Quién paga y por qué</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 1626 1770 2040 1816">Quién paga y por qué</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 425 1823 2027 1869">
+            <dg:chunk dg:structure="td" dg:origin="2 425 1823 1323 1869">Référence—Règlement Qui paie et pourquoi</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 1626 1823 2027 1869">Qui paie et pourquoi</dg:chunk>
+          </dg:chunk>
+          <dg:chunk dg:structure="tr" dg:origin="2 463 1877 1996 1923">
+            <dg:chunk dg:structure="td" dg:origin="2 463 1877 1292 1923">Reference —Purpose Who pays and why</dg:chunk>
+            <dg:chunk dg:structure="td" dg:origin="2 1626 1877 1996 1923">Who pays and why</dg:chunk>
+          </dg:chunk>
+        </dg:chunk>
+        <docset:Conclusion dg:structure="p" dg:origin="2 300 1994 2180 2040; 2 300 2057 2181 2103; 2 300 2120 2120 2166" xml:id="conclusion" dg:itemprop="references" dg:href="#introduction">Thank you for your cooperation and support of our Dominican Family in Haiti. Remember that small deeds done with great love go a long way. God richly bless your efforts of solidarity with our sisters and brothers in Haiti, and the financial contributions you make to support them.</docset:Conclusion>
+        <docset:Valediction dg:structure="p" dg:origin="2 300 2247 592 2293">In St. Dominic,</docset:Valediction>
+        <dg:chunk dg:structure="p" dg:origin="2 883 2436 1598 2537">
+          <docset:Signatory dg:origin="2 883 2436 1598 2482" xml:id="signatory">fr. Gerard Francisco Timoner III, OP</docset:Signatory>
+          <docset:SignatoryOffice dg:origin="2 1037 2491 1443 2537" xml:id="signatoryoffice" dg:itemprop="describes" dg:href="#signatory">Master of the Order</docset:SignatoryOffice>
+        </dg:chunk>
+        <dg:chunk dg:structure="p" dg:origin="2 300 2769 1741 2815; 2 1332 2824 2115 2870">Sr. Durstyne Farnan, OP fr. Aniedi Okure, OP DSIC Promoter General Promoter of Justice and Peace</dg:chunk>
+      </docset:ThematicSection>
+    </docset:ThematicSection>
+  </docset:LetterTitle>
+</dg:chunk>

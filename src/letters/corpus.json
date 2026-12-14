@@ -1,0 +1,12 @@
+{
+ "id": "letters-of-the-masters",
+ "title": "Letters of the Masters of the Order of Preachers",
+ "about": "Letters by six Masters of the Order of Preachers (the Dominicans) to the Order and the Dominican Family: Vincent de Couesnongle, Damian Byrne, Timothy Radcliffe, Carlos Azpiroz Costa, Bruno Cadoré, and Gerard Francisco Timoner III. The Order provided them for this pilot.",
+ "document": "letter",
+ "notes": [
+  "These letters are the counsel of a religious superior to his Order. They are not magisterial teaching. When a Master quotes a pope or council, the quoted words carry that source's authority, not the Master's.",
+  "Some letters are not all their signing Master's own words: a message from several Masters, parts written by other brothers, a commission's report the Master sends on, or the same text in several languages or in two letters. The catalog lists them under its notes on particular letters, and each letter's file repeats its note. When you compare Masters or count by author, allow for them, and use the catalog's word counts for how much each Master wrote.",
+  "Some letters print no date. Say so rather than guessing one.",
+  "Every pope is named Pope in speaker and person values, even one quoted as a Church Father, so popes quoted as Fathers sit under OtherAuthorQuotation with the title Pope."
+ ]
+}

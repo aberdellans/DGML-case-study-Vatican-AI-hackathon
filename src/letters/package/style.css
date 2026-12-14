@@ -1,0 +1,152 @@
+/* Print style for the package's PDFs. Rendered by build_package.py with headless Chrome. */
+@page { size: A4; margin: 17mm 18mm 18mm 18mm; }
+
+:root {
+  --ink: #1d1b19;
+  --muted: #5d5853;
+  --rule: #d9d3cb;
+  --accent: #7a1f1f;
+  --wash: #f6f3ee;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 10.6pt;
+  line-height: 1.45;
+}
+
+h1, h2, h3, .kicker, th, .label {
+  font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.kicker {
+  color: var(--accent);
+  font-size: 8.5pt;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0 0 4pt;
+}
+
+h1 {
+  font-size: 22pt;
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0 0 6pt;
+}
+
+.lead {
+  font-size: 12pt;
+  color: var(--muted);
+  margin: 0 0 14pt;
+}
+
+h2 {
+  font-size: 12.5pt;
+  font-weight: 600;
+  color: var(--accent);
+  border-bottom: 0.75pt solid var(--rule);
+  padding-bottom: 2pt;
+  margin: 16pt 0 6pt;
+  break-after: avoid;
+}
+
+h3 {
+  font-size: 10.6pt;
+  font-weight: 600;
+  margin: 11pt 0 3pt;
+  break-after: avoid;
+}
+
+p { margin: 0 0 6pt; }
+
+ul, ol { margin: 0 0 7pt; padding-left: 15pt; }
+li { margin: 0 0 2.5pt; }
+
+code, .path {
+  font-family: "SF Mono", Menlo, Consolas, monospace;
+  font-size: 8.8pt;
+  background: var(--wash);
+  padding: 0 2pt;
+  border-radius: 2pt;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 4pt 0 9pt;
+  font-size: 9.6pt;
+  break-inside: avoid;
+}
+th {
+  text-align: left;
+  font-size: 8.5pt;
+  font-weight: 600;
+  color: var(--muted);
+  border-bottom: 1pt solid var(--ink);
+  padding: 3pt 6pt 3pt 0;
+}
+td {
+  vertical-align: top;
+  border-bottom: 0.5pt solid var(--rule);
+  padding: 4pt 8pt 4pt 0;
+}
+td:first-child { white-space: nowrap; font-weight: 600; }
+
+.box {
+  background: var(--wash);
+  border-left: 2.5pt solid var(--accent);
+  padding: 7pt 10pt;
+  margin: 6pt 0 10pt;
+  break-inside: avoid;
+}
+.box p:last-child { margin-bottom: 0; }
+
+.question {
+  break-inside: avoid;
+  margin: 0 0 9pt;
+}
+.question .ask {
+  font-weight: 600;
+  margin-bottom: 2pt;
+}
+.label {
+  color: var(--muted);
+  font-size: 8.5pt;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+pre.tree {
+  font-family: "SF Mono", Menlo, Consolas, monospace;
+  font-size: 8.4pt;
+  line-height: 1.4;
+  background: var(--wash);
+  padding: 7pt 10pt;
+  margin: 4pt 0 10pt;
+  white-space: pre;
+  break-inside: avoid;
+}
+
+.cols { display: flex; gap: 14pt; }
+.cols > div { flex: 1; }
+
+.small { font-size: 9pt; color: var(--muted); }
+
+footer {
+  margin-top: 16pt;
+  padding-top: 5pt;
+  border-top: 0.75pt solid var(--rule);
+  font-size: 8.5pt;
+  color: var(--muted);
+}
+
+.page-break { break-before: page; }

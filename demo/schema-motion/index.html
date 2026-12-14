@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letters to Schema</title>
+<style>
+:root{
+  --bg:#0a0a0a; --ink:#ece9e3; --hi:#ffffff; --muted:#a29f99; --dim:#6b6864; --line:#2a2927;
+  --gold:#ffffff; --red:#e0453f; --chat:#8b9198; --bad:#e0453f; --card:#131312;
+  --serif:"Hoefler Text","Baskerville","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Avenir Next","Avenir","Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --mono:"SF Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+html,body{margin:0;height:100%;background:#000;overflow:hidden;color:var(--ink);font-family:var(--sans)}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:50% 50%;
+  background:radial-gradient(ellipse at 50% 38%,#141413 0%,var(--bg) 68%);overflow:hidden;cursor:default}
+#root,.scene{position:absolute;inset:0}
+.abs{position:absolute}
+svg.abs{left:0;top:0}
+.kicker{left:120px;top:84px;font:600 22px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.headline{left:120px;top:118px;width:1680px;font:500 58px/1.12 var(--serif);color:var(--ink)}
+.caption{font:400 30px/1.35 var(--sans);color:var(--muted)}
+.lbl{font:400 22px/1.35 var(--sans);color:var(--muted)}
+.yr{font:400 16px/1 var(--sans);color:var(--dim);text-align:center}
+.mname{font:500 22px/1.1 var(--sans);color:var(--ink);text-align:center}
+.stat b{display:block;font:500 64px/1 var(--serif);color:var(--ink);font-variant-numeric:lining-nums tabular-nums}
+.stat span{display:block;margin-top:8px;font:400 22px/1 var(--sans);color:var(--muted)}
+.stat.sm b{font-size:52px}
+.ptitle{font:600 20px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.code{font:400 21px/1.25 var(--mono);color:var(--ink);white-space:pre}
+.code b{color:var(--gold);font-weight:400}.code i{color:#8fb3d9;font-style:normal}.code u{color:#e6e2da;text-decoration:none}
+.slab{font:500 18px/28px var(--mono);color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;box-sizing:border-box;font:500 17px/1 var(--mono);padding:8px 12px;border-radius:8px;
+  border:1.5px solid var(--c,#555);color:var(--muted);background:rgba(255,255,255,.015);white-space:nowrap;position:relative}
+.chip.abs{position:absolute}
+.chip.dash{border-style:dashed}
+.chip.on{color:var(--ink)}
+.chip .n{color:var(--muted);font-size:.88em}
+.chip.big{font-size:26px;padding:12px 16px;border-width:2px;color:var(--ink)}
+.chip .strike{position:absolute;left:-8px;right:-8px;top:50%;height:4px;margin-top:-2px;background:#e0453f;border-radius:2px;transform-origin:0 50%}
+.card{box-sizing:border-box;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:0 24px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.card .bar{display:block;height:10px;border-radius:5px;background:#3b3936}
+.card .chip{position:absolute;right:18px;top:50%;margin-top:-17px;background:var(--card)}
+.ev{font:500 42px/1.1 var(--serif);color:var(--ink)}
+.badlbl{font:500 20px/1 var(--sans);color:#e0453f}
+.newlbl{font:600 18px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.counter{font:500 280px/1 var(--serif);color:var(--gold);font-variant-numeric:lining-nums tabular-nums}
+.counterlbl{font:500 44px/1 var(--serif);color:var(--ink)}
+.groups{display:flex;flex-direction:column;gap:30px}
+.gtitle{font:600 19px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.gtext{font:400 26px/1.4 var(--sans);color:var(--ink);margin-bottom:14px;max-width:1050px}
+.pair{display:inline-flex;align-items:center;gap:10px}
+.pair .arrow{color:var(--dim);font:400 22px/1 var(--sans)}
+.loop{display:flex;align-items:center;gap:14px;font:400 22px/1 var(--sans);color:var(--muted)}
+.pill{padding:12px 20px;border-radius:30px;border:1.5px solid #393835;color:var(--muted);transition:all .35s}
+.pill.on{border-color:var(--gold);color:var(--ink);background:rgba(255,255,255,.08)}
+.loop .ar{color:var(--dim)}
+.famhd{font:600 22px/1.1 var(--sans)}
+.famsub{font:400 17px/1 var(--sans);color:var(--dim)}
+.trow{height:31px;box-sizing:border-box;padding:3px 6px 0;border-radius:6px}
+.trow .tn{font:400 15px/1 var(--mono);color:#d8d5ce}
+.trow .tc{float:right;font:400 15px/1 var(--mono);color:var(--muted)}
+.trow .tb{position:absolute;left:6px;bottom:4px;height:3px;transform-origin:0 50%;border-radius:2px;opacity:.85}
+.pcard{box-sizing:border-box;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:22px 40px}
+.pcard .blk{position:absolute;left:28px;top:-18px;background:var(--card)}
+.ptext{font:400 30px/80px var(--serif);color:var(--ink);margin-top:6px}
+.ptext .m{display:inline-block;height:12px;border-radius:6px;background:#393835;margin:0 7px 0 0;vertical-align:middle}
+.hl{position:relative;padding:2px 6px;border-radius:6px;margin-right:7px}
+.hl em{position:absolute;left:0;top:-27px;font:normal 500 15px/1 var(--mono);color:var(--c);white-space:nowrap}
+.pfoot{position:absolute;left:40px;bottom:18px;font:400 18px/1 var(--mono);color:var(--muted)}
+.qbox{box-sizing:border-box;padding:18px 24px;background:var(--card);border:1.5px solid #343230;border-radius:14px}
+.who{font:600 16px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.qtext{font:500 40px/1.15 var(--serif);min-height:46px}
+.qtext:after{content:"";display:inline-block;width:3px;height:36px;margin-left:4px;background:var(--gold);vertical-align:-4px}
+.spk{font:400 22px/1 var(--sans);color:#d8d5ce;text-align:right}
+.acard{box-sizing:border-box;padding:26px 30px;background:var(--card);border:1.5px solid #393835;border-radius:16px;display:flex;flex-direction:column;gap:18px}
+.acard .who{color:var(--gold);margin:0}
+.acard p{margin:0;font:400 26px/1.42 var(--sans);color:var(--ink)}
+.cite{align-self:flex-start;white-space:nowrap;font:400 15px/1 var(--mono);color:var(--ink);padding:9px 12px;border-radius:8px;border:1.5px solid #e0453f88;background:rgba(224,69,63,.08)}
+.finale{font:500 30px/1 var(--sans);color:var(--gold);text-align:center}
+#prog{position:absolute;left:120px;right:120px;bottom:28px;height:4px;display:flex;gap:8px}
+#prog .seg{flex:1;background:#262523;border-radius:2px;overflow:hidden}
+#prog .seg i{display:block;height:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
+#hint{position:absolute;right:120px;bottom:44px;font:400 16px/1 var(--sans);color:var(--dim);transition:opacity .8s}
+#paused{position:absolute;right:120px;top:84px;font:600 18px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:none}
+
+/* Cappa and rubric: Dominican black and white, with the red of a missal's rubrics. */
+#stage{background:radial-gradient(ellipse at 50% 36%,#151412 0%,#0a0a0a 72%)}
+.kicker{font:400 21px/1 var(--serif);letter-spacing:.32em;color:var(--red)}
+.headline{font-weight:400}
+.counter{color:var(--red);font-weight:400}
+.code b,.slab,.acard .who{color:var(--red)}
+.qtext:after{background:var(--red)}
+#prog{height:2px;gap:6px} #prog .seg{border-radius:0;background:#262523} #prog .seg i{background:var(--red)}
+.card,.qbox,.acard,.pcard,.stg,.lay,.cite,.ns,.teach,.chip,.pill,.trow,.hl{border-radius:2px}
+.pill.on{border-color:var(--hi);color:var(--hi)}
+.teach{border-left-color:var(--red)}
+.stg .n{border-color:var(--red);color:var(--red)}
+.finale{color:var(--red)}
+#mark{position:absolute;right:112px;top:56px;width:48px;height:48px;transition:opacity .6s}
+#paused{right:186px}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="root"></div>
+  <div id="prog"></div>
+  <div id="hint">Space or → next · ← back · R restart · P pause · F full screen</div>
+  <div id="paused">Paused</div>
+  <div id="mark"></div>
+</div>
+<script>
+"use strict";
+// The Dominican cross: a cross fleury, gyronny of eight, black and white.
+const ARM="M-14 -14 L-14 -48 C-26 -48 -42 -56 -44 -72 C-45 -86 -33 -94 -26 -86 C-21 -80 -26 -72 -33 -75 C-30 -66 -20 -64 -9 -68"+
+  " C-13 -78 -9 -90 0 -100 C9 -90 13 -78 9 -68 C20 -64 30 -66 33 -75 C26 -72 21 -80 26 -86 C33 -94 45 -86 44 -72 C42 -56 26 -48 14 -48 L14 -14 Z";
+function crossMark(size,ink,paper,id){
+  const arms=[0,90,180,270].map(r=>`<path d="${ARM}" transform="rotate(${r})"/>`).join("");
+  const sect=[0,90,180,270].map(r=>`<path d="M0 0 L0 -150 L106 -106 Z" transform="rotate(${r})"/>`).join("");
+  return `<svg width="${size}" height="${size}" viewBox="-106 -106 212 212" aria-hidden="true">
+    <defs><clipPath id="${id}">${arms}<rect x="-14" y="-14" width="28" height="28"/></clipPath></defs>
+    <g fill="none" stroke="${ink}" stroke-width="6" stroke-linejoin="round">${arms}</g>
+    <g clip-path="url(#${id})"><rect x="-106" y="-106" width="212" height="212" fill="${paper}"/><g fill="${ink}">${sect}</g></g></svg>`;
+}
+const ROM=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV"];
+
+/* All numbers come from the pipeline output on 7 November 2026:
+   data/index/letters.json, passages.jsonl, concepts.json, data/quote-review.json,
+   src/letters/letters-schema.json, data/pilot-v1/, and docs/log.md. */
+
+// [Master, year, pages] for each of the 98 letters. Year "" = no date printed.
+const LETTERS=[["Byrne","1984",3],["Byrne","1985",4],["Byrne","1987",4],["Byrne","1987",4],["Byrne","1988",6],["Byrne","1988",7],["Byrne","1989",5],["Byrne","1990",4],["Byrne","1990",6],["Byrne","1991",4],["Byrne","1991",6],["Byrne","1992",7],["Byrne","1992",16],["Cadoré","",1],["Cadoré","2010",1],["Cadoré","2010",2],["Cadoré","2011",2],["Cadoré","2011",2],["Cadoré","2012",1],["Cadoré","2012",4],["Cadoré","2012",5],["Cadoré","2013",3],["Cadoré","2013",7],["Cadoré","2014",8],["Cadoré","2015",5],["Cadoré","2015",5],["Cadoré","2015",7],["Cadoré","2015",12],["Cadoré","2016",4],["Cadoré","2017",4],["Cadoré","2017",9],["Cadoré","2018",3],["Cadoré","2018",9],["Cadoré","2019",7],["Costa","2002",6],["Costa","2003",26],["Costa","2006",2],["Costa","2006",3],["Costa","2008",1],["Costa","2008",3],["Costa","2008",5],["Costa","2009",1],["Costa","2009",3],["Costa","2009",3],["Costa","2009",8],["Costa","2009",15],["Costa","2010",4],["Costa","2010",5],["Couesnongle","",2],["Couesnongle","1975",2],["Couesnongle","1975",3],["Couesnongle","1975",6],["Couesnongle","1976",2],["Couesnongle","1976",8],["Couesnongle","1978",3],["Couesnongle","1980",4],["Couesnongle","1982",8],["Radcliffe","1994",9],["Radcliffe","1995",12],["Radcliffe","1996",9],["Radcliffe","1998",7],["Radcliffe","1998",9],["Radcliffe","1998",18],["Radcliffe","1999",12],["Radcliffe","2000",3],["Radcliffe","2000",8],["Radcliffe","2000",9],["Radcliffe","2001",5],["Radcliffe","2001",13],["Radcliffe","2002",9],["Timoner","2019",2],["Timoner","2020",2],["Timoner","2020",6],["Timoner","2020",7],["Timoner","2020",20],["Timoner","2021",2],["Timoner","2021",10],["Timoner","2021",12],["Timoner","2022",1],["Timoner","2023",1],["Timoner","2023",2],["Timoner","2023",2],["Timoner","2024",1],["Timoner","2024",1],["Timoner","2024",1],["Timoner","2024",1],["Timoner","2024",2],["Timoner","2024",2],["Timoner","2024",2],["Timoner","2024",9],["Timoner","2025",1],["Timoner","2025",2],["Timoner","2025",2],["Timoner","2025",7],["Timoner","2025",10],["Timoner","2025",25],["Timoner","2025",27],["Timoner","2026",21]];
+const MASTERS=[
+  {k:"Couesnongle",name:"Couesnongle",term:"1974–1983",from:1974,to:1983},
+  {k:"Byrne",name:"Byrne",term:"1983–1992",from:1983,to:1992},
+  {k:"Radcliffe",name:"Radcliffe",term:"1992–2001",from:1992,to:2001},
+  {k:"Costa",name:"Azpiroz Costa",term:"2001–2010",from:2001,to:2010},
+  {k:"Cadoré",name:"Cadoré",term:"2010–2019",from:2010,to:2019},
+  {k:"Timoner",name:"Timoner",term:"2019–",from:2019,to:2026.6}];
+const FAM={
+  frame:{name:"Letter frame",c:"#8fb3d9"},
+  arg:{name:"Argument",c:"#66b08a"},
+  src:{name:"Sources and quotations",c:"#e0453f"},
+  ppd:{name:"People, places, dates",c:"#d2ac57"},
+  notes:{name:"Notes",c:"#a493d6"}};
+// [family, tag, uses] from data/index/concepts.json
+const TAGS=[
+ ["frame","LetterTitle",8],["frame","LetterDate",86],["frame","PlaceOfWriting",52],["frame","ProtocolNumber",39],["frame","Addressees",33],["frame","Salutation",53],["frame","Signatory",92],["frame","SignatoryOffice",56],["frame","Valediction",35],
+ ["arg","ThematicSection",39],["arg","Introduction",176],["arg","Reflection",2004],["arg","Anecdote",178],["arg","HistoricalNarrative",277],["arg","Exhortation",300],["arg","ReflectionQuestion",82],["arg","Conclusion",130],["arg","Prayer",46],["arg","Blessing",23],
+ ["src","ScriptureQuotation",282],["src","ScriptureReference",422],["src","MagisterialQuotation",133],["src","ChurchDocumentReference",160],["src","DominicanSourceQuotation",421],["src","ConstitutionsReference",141],["src","GeneralChapterReference",179],["src","OtherAuthorQuotation",176],["src","UnattributedQuotation",26],
+ ["ppd","SaintOrBlessed",339],["ppd","PersonReference",483],["ppd","DominicanHouseOrEntity",62],["ppd","PlaceMentioned",331],["ppd","MentionedDate",257],["ppd","AnniversaryOrJubilee",31],
+ ["notes","Footnote",434],["notes","WebReference",34]];
+const ADDED=new Set(["ThematicSection","Reflection","Anecdote","HistoricalNarrative","ReflectionQuestion","OtherAuthorQuotation","PlaceMentioned","MentionedDate","UnattributedQuotation"]);
+const SEED=TAGS.filter(t=>!ADDED.has(t[1])).map(t=>t[1]);   // the 27 tags we wrote first
+const TAGFAM={}; TAGS.forEach(t=>TAGFAM[t[1]]=t[0]);
+// MagisterialQuotation speakers, grouped (data/index/concepts.json)
+const SPEAKERS=[["Paul VI",23],["John Paul II",19],["Francis",11],["Honorius III",10],["Benedict XVI",8],["Gregory IX",3],["Leo XIV",3],["Pius XI",2],["Pius XII",1],["Councils, Curia, bishops",53]];
+
+const C={gold:"#ffffff",ink:"#ece9e3",muted:"#a29f99",dim:"#6b6864",bad:"#e0453f"};
+const PAGE=["#efe6d0","#c9b48a"];
+const NS="http://www.w3.org/2000/svg";
+const EASE="cubic-bezier(.2,.7,.2,1)";
+const fmt=n=>Math.round(n).toLocaleString("en-US");
+
+const stage=document.getElementById("stage"), root=document.getElementById("root"), prog=document.getElementById("prog");
+const SEEK=(location.search.match(/[?&]t=(\d+)/)||[])[1];   // ?t=5000 freezes each scene at 5 s, for stills
+const HOLD=SEEK!=null||/[?&]hold/.test(location.search);
+let anims=[], paused=false, cur=0;
+
+// ---------- helpers ----------
+function h(tag,o,parent){o=o||{};const e=document.createElement(tag);
+  if(o.cls)e.className=o.cls; if(o.text!=null)e.textContent=o.text; if(o.html!=null)e.innerHTML=o.html;
+  if(o.style)Object.assign(e.style,o.style); (parent||root).appendChild(e); return e;}
+function s(tag,a,parent){const e=document.createElementNS(NS,tag);
+  for(const k in a)e.setAttribute(k,a[k]); parent.appendChild(e); return e;}
+function svg(parent){return s("svg",{viewBox:"0 0 1920 1080",width:1920,height:1080,class:"abs"},parent);}
+function T(parent,text,x,y,w,cls,st){return h("div",{cls:"abs "+(cls||""),text,style:Object.assign({left:x+"px",top:y+"px",width:w?w+"px":"auto"},st||{})},parent);}
+function track(a){anims.push(a); if(paused)a.pause(); return a;}
+function A(e,kf,o){return track(e.animate(kf,Object.assign({fill:"both",easing:EASE,duration:700},o||{})));}
+function fin(e,delay,dur,dy){if(dy==null)dy=18;return A(e,[{opacity:0,transform:`translateY(${dy}px)`},{opacity:1,transform:"none"}],{delay:delay||0,duration:dur||700});}
+function fade(e,delay,dur){return A(e,[{opacity:0},{opacity:1}],{delay:delay||0,duration:dur||500});}
+function at(ms,fn){const a=new Animation(new KeyframeEffect(null,[],{duration:Math.max(1,ms)}),document.timeline);
+  a.onfinish=fn; a.play(); return track(a);}
+const easeOut=p=>1-Math.pow(1-p,3), lin=p=>p;
+function tween(delay,dur,fn,ease){ease=ease||easeOut;
+  const a=new Animation(new KeyframeEffect(null,[],{delay,duration:dur,fill:"both"}),document.timeline); a.play(); track(a);
+  let last=-1; fn(0);
+  const tick=()=>{ if(a.playState==="idle")return;
+    const p=Math.min(1,Math.max(0,((a.currentTime||0)-delay)/dur));
+    if(p!==last){fn(ease(p)); last=p;}
+    if(p<1)requestAnimationFrame(tick); };
+  requestAnimationFrame(tick); return a;}
+function chip(parent,text,fam,cls){const c=h("div",{cls:"chip "+(cls||""),text},parent);
+  c.style.setProperty("--c",FAM[fam]?FAM[fam].c:fam); return c;}
+function arrow(g,x1,y1,x2,y2,delay,color){
+  const p=s("path",{d:`M${x1} ${y1} L${x2} ${y2}`,stroke:color||"#6b6864","stroke-width":2.5,fill:"none"},g);
+  const ang=Math.atan2(y2-y1,x2-x1), L=11;
+  const hd=s("path",{d:`M${x2-L*Math.cos(ang-.45)} ${y2-L*Math.sin(ang-.45)} L${x2} ${y2} L${x2-L*Math.cos(ang+.45)} ${y2-L*Math.sin(ang+.45)}`,stroke:color||"#6b6864","stroke-width":2.5,fill:"none","stroke-linecap":"round","stroke-linejoin":"round"},g);
+  fade(p,delay,400); fade(hd,delay+150,300);}
+
+// ---------- scene 0: title ----------
+function sTitle(b){
+  const tm=T(b,"",885,112,150,""); tm.innerHTML=crossMark(150,"#ece9e3","#0a0a0a","tm"); fin(tm,0,1200,0);
+  fin(T(b,"Builders AI Forum · Rome · 7 November 2026",0,330,1920,"kicker",{left:"0",textAlign:"center"}),200,800,0);
+  fin(T(b,"From letters to a schema",0,392,1920,"",{textAlign:"center",font:"500 108px/1.05 var(--serif)"}),500,1000,24);
+  const r=T(b,"",810,548,300,"",{height:"2px",background:"var(--red)"}); A(r,[{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{delay:1200,duration:900});
+  fin(T(b,"How 98 letters of the Masters of the Order of Preachers became something any model can search and cite",310,590,1300,"",{textAlign:"center",font:"400 36px/1.4 var(--sans)",color:C.muted}),1600,900,16);
+}
+
+// ---------- scene 1: the letters on a timeline ----------
+function sCorpus(b){
+  const g=svg(b), AX=790, X=y=>150+(y-1974)*31.5;
+  fade(s("line",{x1:130,x2:1812,y1:AX,y2:AX,stroke:"#4b4840","stroke-width":2},g),300,800);
+  for(let y=1975;y<=2025;y+=5){ s("line",{x1:X(y),x2:X(y),y1:AX,y2:AX+6,stroke:"#4b4840","stroke-width":2},g);
+    fade(T(b,String(y),X(y)-30,AX+14,60,"yr"),400,600); }
+  fade(T(b,"undated",1828,AX+14,76,"yr"),400,600);
+  MASTERS.forEach((m,i)=>{ const x1=X(m.from), x2=X(m.to);
+    const band=s("rect",{x:x1+3,y:AX+44,width:x2-x1-6,height:6,rx:3,fill:PAGE[i%2]},g); fade(band,500+i*120,500);
+    fin(T(b,m.name,x1,AX+62,x2-x1,"mname"),600+i*120,500,8);
+    fin(T(b,m.term,x1,AX+92,x2-x1,"yr"),700+i*120,500,8); });
+  const MI={}; MASTERS.forEach((m,i)=>MI[m.k]=i);
+  const groups={}; LETTERS.forEach(l=>{const k=l[1]||"u"; (groups[k]=groups[k]||[]).push(l);});
+  const keys=Object.keys(groups).filter(k=>k!=="u").sort(); keys.push("u");
+  const cum=[]; let n=0, letters=0, STEP=6, START=900;
+  keys.forEach(k=>{ const x=k==="u"?1866:X(+k); let y=AX-3;
+    groups[k].sort((a,c)=>MI[a[0]]-MI[c[0]]).forEach(l=>{ letters++;
+      for(let p=0;p<l[2];p++){ const r=s("rect",{x:x-11,y:y-5,width:22,height:5,rx:1,fill:PAGE[MI[l[0]]%2]},g);
+        A(r,[{opacity:0,transform:"translateY(-46px)"},{opacity:1,transform:"none"}],{delay:START+n*STEP,duration:420});
+        cum.push(letters); y-=6; n++; }
+      y-=3; }); });
+  const st=[["0","letters"],["0","pages"],["0","words"]].map((d,i)=>{const e=h("div",{cls:"abs stat",style:{left:(120+i*290)+"px",top:"232px"}},b);
+    const v=h("b",{text:d[0]},e); h("span",{text:d[1]},e); fin(e,600+i*120,600,10); return v;});
+  tween(START,n*STEP,p=>{ const k=Math.min(n-1,Math.floor(p*n));
+    st[0].textContent=p===0?"0":fmt(cum[k]); st[1].textContent=fmt(p*604); st[2].textContent=fmt(p*361111); },lin);
+  fin(T(b,"Sent by the Order as PDFs for this pilot. Five languages, mostly English.",120,952,1680,"caption"),5600,800,10);
+}
+
+// ---------- scene 2: reading structure ----------
+function sReading(b){
+  const g=svg(b), PX=180, PY=250, PW=480, PH=640;
+  const defs=s("defs",{},g), lg=s("linearGradient",{id:"beam",x1:0,y1:0,x2:0,y2:1},defs);
+  s("stop",{offset:0,"stop-color":C.gold,"stop-opacity":0},lg); s("stop",{offset:1,"stop-color":C.gold,"stop-opacity":.38},lg);
+  fin(s("rect",{x:PX,y:PY,width:PW,height:PH,rx:6,fill:"#f1e9d6"},g),200,700,20);
+  const R=[
+    {lab:"header",y:284,w:[220],hh:11,cx:1},
+    {lab:"section",y:322,w:[300],hh:20,dark:1},
+    {lab:"p",y:372,w:[400,404,396,408,386,230]},
+    {lab:"p",y:488,w:[402,398,406,390,260]},
+    {lab:"li × 3",y:588,w:[330,356,292],li:1},
+    {lab:"p",y:660,w:[404,396,410,250]},
+    {lab:"p · foot of page",y:814,w:[380,250],hh:7,step:13}];
+  const SW0=900, SWD=2400, tAt=y=>SW0+(y-PY)/PH*SWD;
+  R.forEach(r=>{ const step=r.step||17, hh=r.hh||10;
+    r.w.forEach((w,i)=>{ const yy=r.y+i*step;
+      if(r.li){ A(s("circle",{cx:PX+50,cy:yy+hh/2,r:4,fill:"#8c826e"},g),[{opacity:.1},{opacity:1}],{delay:tAt(yy),duration:300}); }
+      const x=r.cx?PX+(PW-w)/2:(r.li?PX+66:PX+40), ww=r.li?w-26:w;
+      A(s("rect",{x,y:yy,width:ww,height:hh,rx:hh/2,fill:r.dark?"#6f6656":"#a89c84"},g),[{opacity:.1},{opacity:1}],{delay:tAt(yy),duration:300}); });
+    r.bb={x:PX+26,y:r.y-9,w:PW-52,h:(r.w.length-1)*step+hh+18}; });
+  A(s("line",{x1:PX+40,x2:PX+200,y1:800,y2:800,stroke:"#a89c84","stroke-width":1.5},g),[{opacity:.1},{opacity:1}],{delay:tAt(800),duration:300});
+  const beam=s("g",{},g);
+  s("rect",{x:PX,y:PY-34,width:PW,height:34,fill:"url(#beam)"},beam);
+  s("rect",{x:PX-12,y:PY,width:PW+24,height:3,rx:1.5,fill:C.gold},beam);
+  A(beam,[{transform:"translateY(0px)",opacity:0,offset:0},{opacity:1,offset:.04},{opacity:1,offset:.94},{transform:`translateY(${PH}px)`,opacity:0,offset:1}],{delay:SW0,duration:SWD,easing:"linear"});
+  R.forEach((r,i)=>{ const d=3500+i*220;
+    fade(s("rect",{x:r.bb.x,y:r.bb.y,width:r.bb.w,height:r.bb.h,rx:4,fill:"none",stroke:C.gold,"stroke-width":2,"stroke-dasharray":"7 5"},g),d,400);
+    fin(T(b,r.lab,PX+PW+16,r.bb.y+r.bb.h/2-14,190,"slab"),d,400,0); });
+  const SN=[
+    `<b>&lt;dg:chunk</b> <i>dg:structure</i>=<u>"header"</u> <i>dg:origin</i>=<u>"1 300 311 1354 386"</u><b>&gt;</b>`,
+    `<b>&lt;dg:chunk</b> <i>dg:structure</i>=<u>"section"</u><b>&gt;</b>`,
+    `  <b>&lt;dg:chunk</b> <i>dg:structure</i>=<u>"p"</u> <i>dg:origin</i>=<u>"1 300 806 2134 847; …"</u><b>&gt;</b>`,
+    `  <b>&lt;dg:chunk</b> <i>dg:structure</i>=<u>"li"</u> <i>dg:origin</i>=<u>"1 298 2452 2198 2494"</u><b>&gt;</b>`];
+  SN.forEach((l,i)=>fin(h("div",{cls:"abs code",html:l,style:{left:"880px",top:(256+i*34)+"px"}},b),3500+i*300,450,0));
+  fin(T(b,"dg:origin records the page and the box of every line.",880,404,920,"lbl"),4800,500,6);
+  const ST=[[704,"sections"],[719,"headings"],[3874,"paragraphs"],[628,"list items"]];
+  ST.forEach((d,i)=>{ const e=h("div",{cls:"abs stat sm",style:{left:(880+i*235)+"px",top:"470px"}},b);
+    const v=h("b",{text:"0"},e); h("span",{text:d[1]},e); fin(e,5300+i*120,500,10);
+    tween(5400+i*120,1100,p=>v.textContent=fmt(p*d[0])); });
+  const pn=h("div",{cls:"abs stat",style:{left:"880px",top:"604px"}},b); const pv=h("b",{text:"0"},pn); fin(pn,6800,400,8);
+  fin(T(b,"passages, each tied to its pages",1110,632,620,"lbl",{fontSize:"26px"}),6900,500,8);
+  let d=""; for(let i=0;i<4470;i++){const c=i%160, r=Math.floor(i/160); d+=`M${(880+c*5.85).toFixed(1)} ${(706+r*5.85).toFixed(1)}h4.4v4.4h-4.4z`;}
+  const grid=s("path",{d,fill:"#efe6d0",opacity:.85},g);
+  A(grid,[{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)"}],{delay:6900,duration:1800,easing:"linear"});
+  tween(6900,1800,p=>pv.textContent=fmt(p*4470),lin);
+  fin(T(b,"Every passage keeps its page and position, so every citation can be checked.",120,952,1680,"caption"),8300,700,10);
+}
+
+// ---------- scene 3: labeling against the seed vocabulary ----------
+function sLabel(b){
+  fin(T(b,"Our seed vocabulary: 27 tags",900,262,900,"ptitle"),300,500,0);
+  const wrap=h("div",{cls:"abs chips",style:{left:"900px",top:"300px",width:"900px"}},b);
+  const chipEl={};
+  SEED.forEach((n,i)=>{ const c=chip(wrap,n,TAGFAM[n]); c.style.setProperty("--c",FAM[TAGFAM[n]].c+"80"); chipEl[n]=c; fade(c,500+i*35,350); });
+  const CARDS=[["Salutation","frame",[240]],["Introduction","arg",[360,320]],["ScriptureQuotation","src",[340,250]],["Exhortation","arg",[360,300]],["Footnote","notes",[320]],[null,null,[360,330]]];
+  CARDS.forEach(([tag,f,bars],i)=>{ const y=262+i*104;
+    const card=h("div",{cls:"abs card",style:{left:"120px",top:y+"px",width:"660px",height:"84px"}},b);
+    bars.forEach(w=>h("i",{cls:"bar",style:{width:w+"px",height:f==="notes"?"7px":"10px"}},card));
+    fin(card,300+i*110,500,12);
+    const d=1300+i*700;
+    if(tag){ const ch=chip(card,tag,f,"on"); A(ch,[{opacity:0,transform:"translateX(30px)"},{opacity:1,transform:"none"}],{delay:d,duration:450});
+      A(card,[{borderColor:"#2a2927"},{borderColor:FAM[f].c+"aa"}],{delay:d,duration:450});
+      A(chipEl[tag],[{backgroundColor:"rgba(0,0,0,0)",color:C.muted,borderColor:FAM[f].c+"80"},{backgroundColor:FAM[f].c+"30",color:C.ink,borderColor:FAM[f].c}],{delay:d,duration:450});
+    } else {
+      const q=chip(card,"no tag fits","#6b6864","dash"); A(q,[{opacity:0},{opacity:1,offset:.2},{opacity:1,offset:.8},{opacity:0}],{delay:d,duration:1300});
+      const nw=chip(card,"ReflectivePassage",C.gold,"dash on"); A(nw,[{opacity:0,transform:"scale(.85)"},{opacity:1,transform:"none"}],{delay:d+1200,duration:500});
+      A(card,[{borderColor:"#2a2927"},{borderColor:C.gold}],{delay:d+1200,duration:500}); }
+  });
+  fin(T(b,"Coined by DGML in the pilot, where no tag fit",900,700,900,"ptitle",{color:C.gold}),6600,500,0);
+  const cw=h("div",{cls:"abs chips",style:{left:"900px",top:"738px",width:"900px"}},b);
+  [["Thematic",29],["ReflectivePassage",119],["ReflectiveQuestion",12]].forEach((t,i)=>{
+    const c=h("div",{cls:"chip dash on",html:`${t[0]} <span class="n">${t[1]} uses</span>`},cw); c.style.setProperty("--c",C.gold);
+    A(c,[{opacity:0,transform:"translateY(10px)"},{opacity:1,transform:"none"}],{delay:6800+i*200,duration:450}); });
+  fin(T(b,"Pilot first: 5 letters, 32 pages, labeled against the tags we gave the model.",120,952,1680,"caption"),7400,700,10);
+}
+
+// ---------- scene 4: the nearest-tag problem ----------
+function sNearest(b){
+  const g=svg(b);
+  const ROWS=[
+    {ev:"Kafka, Augustine, Chenu",sub:"authors quoted in the pilot letters",bad:"MagisterialQuotation",bf:"src",good:"OtherAuthorQuotation",gf:"src"},
+    {ev:"Rwanda, Calcutta, Mount Fuji",sub:"places a 1995 letter talks about",bad:"PlaceOfWriting",bf:"frame",good:"PlaceMentioned",gf:"ppd"},
+    {ev:"3 December 1975",sub:"a date in the body of a 1978 letter",bad:"LetterDate",bf:"frame",good:"MentionedDate",gf:"ppd"}];
+  ROWS.forEach((r,i)=>{ const y=290+i*190;
+    fin(T(b,r.ev,120,y,620,"ev"),500+i*350,600,14);
+    fin(T(b,r.sub,120,y+60,620,"lbl"),650+i*350,600,10);
+    arrow(g,748,y+26,800,y+26,1700+i*350);
+    const bad=chip(b,r.bad,r.bf,"big abs"); bad.style.left="820px"; bad.style.top=(y-2)+"px";
+    fin(bad,1900+i*350,500,10);
+    const k=h("span",{cls:"strike"},bad); A(k,[{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{delay:3900+i*300,duration:450});
+    A(bad,[{opacity:1},{opacity:.55}],{delay:4100+i*300,duration:400,fill:"forwards"});
+    fin(T(b,"the nearest tag, and wrong",822,y+66,400,"badlbl"),4000+i*300,400,6);
+    arrow(g,1262,y+26,1314,y+26,5000+i*400,C.gold);
+    const gd=chip(b,r.good,r.gf,"big abs"); gd.style.left="1334px"; gd.style.top=(y-2)+"px";
+    A(gd,[{opacity:0,transform:"translateX(-16px)",boxShadow:"0 0 0 rgba(0,0,0,0)"},{opacity:1,transform:"none",boxShadow:`0 0 28px ${FAM[r.gf].c}55`}],{delay:5200+i*400,duration:600});
+    fin(T(b,"new tag",1336,y+66,300,"newlbl"),5400+i*400,400,6); });
+  fin(T(b,"People read the pilot output and named each gap. Each gap became a tag.",120,952,1680,"caption"),7300,700,10);
+}
+
+// ---------- scene 5: the schema grows ----------
+function sGrow(b){
+  const num=T(b,"27",110,268,560,"counter"); fin(num,200,700,10);
+  fin(T(b,"tags",124,560,400,"counterlbl"),300,700,10);
+  const stg=T(b,"our seed vocabulary",126,622,520,"lbl",{fontSize:"26px"}); fin(stg,400,700,10);
+  const G=h("div",{cls:"abs groups",style:{left:"720px",top:"262px",width:"1080px"}},b);
+  function group(title,delay){const e=h("div",{},G); h("div",{cls:"gtitle",text:title},e); fin(e,delay,500,10); return e;}
+  const g1=group("Gave the three coined tags proper names",900), r1=h("div",{cls:"chips"},g1);
+  [["Thematic","ThematicSection"],["ReflectivePassage","Reflection"],["ReflectiveQuestion","ReflectionQuestion"]].forEach((p,i)=>{
+    const pr=h("div",{cls:"pair"},r1); const o=chip(pr,p[0],C.gold,"dash"); h("span",{cls:"arrow",text:"→"},pr); const nw=chip(pr,p[1],"arg","on");
+    fade(pr,1100+i*250,400); A(o,[{opacity:1},{opacity:.5}],{delay:1700+i*250,duration:400,fill:"forwards"});
+    A(nw,[{backgroundColor:"rgba(0,0,0,0)"},{backgroundColor:FAM.arg.c+"26"}],{delay:1700+i*250,duration:400}); });
+  const g2=group("Split out stories and history",2900), r2=h("div",{cls:"chips"},g2);
+  ["Anecdote","HistoricalNarrative"].forEach((t,i)=>{const c=chip(r2,t,"arg","on"); A(c,[{opacity:0,transform:"scale(.85)",backgroundColor:"rgba(0,0,0,0)"},{opacity:1,transform:"none",backgroundColor:FAM.arg.c+"26"}],{delay:3100+i*200,duration:450});});
+  const g3=group("Filled the gaps the pilot showed",4100), r3=h("div",{cls:"chips"},g3);
+  [["OtherAuthorQuotation","src"],["PlaceMentioned","ppd"],["MentionedDate","ppd"]].forEach((t,i)=>{const c=chip(r3,t[0],t[1],"on"); A(c,[{opacity:0,transform:"scale(.85)",backgroundColor:"rgba(0,0,0,0)"},{opacity:1,transform:"none",backgroundColor:FAM[t[1]].c+"26"}],{delay:4300+i*200,duration:450});});
+  tween(5300,1100,p=>num.textContent=String(Math.round(27+8*p)),lin);
+  tween(5300,50,p=>{if(p>0)stg.textContent="after reviewing the pilot";},lin); A(stg,[{opacity:0},{opacity:1}],{delay:5300,duration:500,fill:"forwards"});
+  const g4=group("Then a quotation review",7200);
+  h("div",{cls:"gtext",text:"Claude rechecked all 277 quotations with their context and footnotes, and retagged 60."},g4);
+  const r4=h("div",{cls:"chips"},g4); const u=chip(r4,"UnattributedQuotation","src","on");
+  fin(h("div",{cls:"gtext",text:"A second pass looked for quotations with no tag. It found 724, and 641 are now tagged.",style:{marginTop:"22px",marginBottom:"0"}},g4),9800,600,8);
+  A(u,[{opacity:0,transform:"scale(.85)",backgroundColor:"rgba(0,0,0,0)"},{opacity:1,transform:"none",backgroundColor:FAM.src.c+"26"}],{delay:8400,duration:450});
+  tween(8700,50,p=>{if(p>0){num.textContent="36"; stg.textContent="after the quotation review";}},lin);
+  A(num,[{transform:"scale(1)"},{transform:"scale(1.08)",offset:.4},{transform:"scale(1)"}],{delay:8700,duration:700,composite:"add",fill:"forwards"});
+  A(stg,[{opacity:0},{opacity:1}],{delay:8700,duration:500,fill:"forwards"});
+  const loop=h("div",{cls:"abs loop",style:{left:"120px",top:"892px"}},b);
+  h("span",{text:"Bottom up, with people in the loop:",style:{color:C.ink,marginRight:"6px"}},loop);
+  const pills=["A model labels","People review the output","The vocabulary changes","Relabel ↺"].map((t,i)=>{ if(i)h("span",{cls:"ar",text:"→"},loop); return h("span",{cls:"pill",text:t},loop);});
+  fin(loop,600,600,10);
+  for(let k=0;k<14;k++) at(1000+k*800,()=>pills.forEach((p,i)=>p.classList.toggle("on",i===k%4)));
+}
+
+// ---------- scene 6: the result ----------
+function sResult(b){
+  const rowEl={};
+  ["frame","arg","src","ppd","notes"].forEach((f,ci)=>{ const x=120+ci*341, tags=TAGS.filter(t=>t[0]===f);
+    fin(T(b,FAM[f].name,x,226,316,"famhd",{color:FAM[f].c}),400+ci*110,500,8);
+    fin(T(b,tags.length+(tags.length>1?" tags":" tag"),x,256,316,"famsub"),450+ci*110,500,8);
+    tags.forEach((t,ri)=>{ const row=h("div",{cls:"abs trow",style:{left:(x-6)+"px",top:(288+ri*34)+"px",width:"328px"}},b);
+      h("span",{cls:"tn",text:t[1]},row); h("span",{cls:"tc",text:fmt(t[2])},row);
+      const bar=h("i",{cls:"tb",style:{width:Math.max(3,Math.sqrt(t[2]/2004)*314)+"px",background:FAM[f].c}},row);
+      const d=650+ci*110+ri*45; fin(row,d,400,6); A(bar,[{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{delay:d+150,duration:650});
+      rowEl[t[1]]=row; }); });
+  const card=h("div",{cls:"abs pcard",style:{left:"120px",top:"676px",width:"1680px",height:"330px"}},b); fin(card,5400,700,20);
+  const blk=chip(card,"Reflection","arg","on blk"); A(blk,[{opacity:0},{opacity:1}],{delay:6100,duration:400});
+  A(card,[{borderColor:"#2a2927"},{borderColor:FAM.arg.c+"aa"}],{delay:6100,duration:400});
+  A(rowEl.Reflection,[{backgroundColor:"rgba(0,0,0,0)"},{backgroundColor:FAM.arg.c+"2a"}],{delay:6100,duration:400});
+  const m=w=>`<i class="m" style="width:${w}px"></i>`;
+  const HL=[["ScriptureReference","1 Peter 4.10"],["PlaceMentioned","Vietnam, China and Japan"],["MentionedDate","seventeenth century"],["SaintOrBlessed","St Dominic Uy"],["PersonReference","Peter Ching"]];
+  const span=i=>`<span class="hl" data-i="${i}" style="--c:${FAM[TAGFAM[HL[i][0]]].c}"><em>${HL[i][0]}</em>${HL[i][1]}</span>`;
+  const body=h("div",{cls:"ptext"},card);
+  body.innerHTML=`We are all “good stewards of God’s varied grace” (${span(0)}) ${m(70)}${m(40)}${m(100)}${m(60)}${m(130)}${m(50)}${m(90)} ${m(80)}${m(60)}${m(50)} ${span(1)} ${m(30)} ${span(2)} ${m(90)}${m(60)}${m(120)}${m(40)}${m(70)} ${span(3)} ${m(110)}${m(50)}${m(90)}${m(60)}${m(140)} ${span(4)} ${m(70)}${m(90)}${m(60)}${m(120)}${m(80)}${m(50)}`;
+  body.querySelectorAll(".hl").forEach(e=>{ const i=+e.dataset.i, tag=HL[i][0], c=FAM[TAGFAM[tag]].c, d=6800+i*600;
+    A(e,[{backgroundColor:"rgba(0,0,0,0)"},{backgroundColor:c+"38"}],{delay:d,duration:400});
+    A(e.querySelector("em"),[{opacity:0,transform:"translateY(6px)"},{opacity:1,transform:"none"}],{delay:d,duration:400});
+    A(rowEl[tag],[{backgroundColor:"rgba(0,0,0,0)"},{backgroundColor:c+"30"}],{delay:d,duration:400}); });
+  h("div",{cls:"pfoot",text:"Timothy Radcliffe · The Mission of the Dominican Family · 2000 · pp. 5–6 · passage 8rvh8qewcu0f:0038"},card);
+}
+
+// ---------- scene 7: asking a question ----------
+function sAsk(b){
+  const g=svg(b);
+  const qb=h("div",{cls:"abs qbox",style:{left:"120px",top:"232px",width:"780px"}},b); fin(qb,300,500,10);
+  h("div",{cls:"who",text:"Question"},qb); const qt=h("div",{cls:"qtext"},qb);
+  const Q="What popes do the Masters quote?"; tween(800,1300,p=>qt.textContent=Q.slice(0,Math.round(p*Q.length)),lin);
+  arrow(g,160,352,160,394,2100,C.gold);
+  const mq=chip(b,"MagisterialQuotation","src","big abs on"); mq.style.left="120px"; mq.style.top="404px"; fin(mq,2300,500,8);
+  fin(T(b,"133 elements in 41 letters, each with its speaker and page",520,404,380,"lbl"),2500,500,8);
+  let k=0;
+  SPEAKERS.forEach((sp,i)=>{ const y=494+i*38, other=i===SPEAKERS.length-1;
+    fin(T(b,sp[0],100,y,310,"spk",{color:other?C.muted:"#d8d5ce"}),2800+i*90,400,0);
+    for(let j=0;j<sp[1];j++){ const q=s("rect",{x:430+(j%27)*18,y:y+1+Math.floor(j/27)*18,width:14,height:14,rx:3,fill:FAM.src.c,opacity:other?.45:1},g);
+      A(q,[{opacity:0,transform:"scale(.3)"},{opacity:other?.45:1,transform:"none"}],{delay:2900+k*34,duration:300}); q.style.transformBox="fill-box"; q.style.transformOrigin="center"; k++; } });
+  fin(T(b,"What it costs to answer",1000,240,800,"ptitle"),2400,500,0);
+  const CO=[["Read all 98 letters","about 470,000 tokens",800,"#5d5a54"],["One tag lookup, with all 133 quotations","about 16,000 tokens",Math.max(4,800*16000/470000),FAM.src.c]];
+  CO.forEach((c,i)=>{ const y=284+i*78;
+    fin(T(b,c[0],1000,y,520,"lbl",{color:C.ink}),2600+i*500,500,6);
+    fin(T(b,c[1],1400,y,400,"lbl",{textAlign:"right"}),2700+i*500,500,6);
+    const r=s("rect",{x:1000,y:y+34,width:c[2],height:18,rx:4,fill:c[3]},g); r.style.transformBox="fill-box"; r.style.transformOrigin="0 50%";
+    A(r,[{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{delay:2800+i*500,duration:i?500:1300}); });
+  const ac=h("div",{cls:"abs acard",style:{left:"1000px",top:"468px",width:"800px"}},b); fin(ac,5400,600,16);
+  h("div",{cls:"who",text:"℟ Claude, with the skill"},ac);
+  const p1=h("p",{text:"The tag holds nine popes. Paul VI is quoted most often, 23 times, then John Paul II 19 times and Francis 11 times. Gregory the Great and Leo the Great are quoted too, tagged as Church Fathers."},ac);
+  const p2=h("p",{text:"Damian Byrne quotes Paul VI on how Thomas Aquinas brought faith and reason together."},ac);
+  const ci=h("div",{cls:"cite",text:"The Role of Study in the Order · 25 May 1991 · p. 4 · msdsheffb95z:0037"},ac);
+  const p3=h("p",{text:"These are quotations inside the letters. They carry the popes’ authority, not the Master’s.",style:{color:C.muted}},ac);
+  fin(p1,6000,600,8); fin(p2,7400,600,8); fin(ci,8300,500,8); fin(p3,9300,600,8);
+  fin(T(b,"98 letters · 36 tags · 4,470 passages · searchable and citable by any model",0,966,1920,"finale"),11000,900,10);
+}
+
+const SC=[
+  {dur:5000,build:sTitle},
+  {dur:11000,kicker:"The letters",head:"98 letters from six Masters of the Order, 1975 to 2026",build:sCorpus},
+  {dur:11000,kicker:"Reading",head:"DGML reads every page and finds its structure",build:sReading},
+  {dur:10000,kicker:"Labeling",head:"Then each block gets a label for what it is",build:sLabel},
+  {dur:12000,kicker:"What the pilot showed",head:"With no proper tag, the model picks the nearest one",build:sNearest},
+  {dur:13000,kicker:"Growing the schema",head:"The schema grew from what the letters contain",build:sGrow},
+  {dur:13000,kicker:"The schema",head:"36 tags in five families, closed and counted",build:sResult},
+  {dur:15000,kicker:"Asking",head:"A question becomes one lookup, not a reading",build:sAsk}];
+
+function show(i){
+  anims.forEach(a=>{try{a.cancel();}catch(e){}}); anims=[]; root.innerHTML="";
+  cur=Math.max(0,Math.min(SC.length-1,i)); document.getElementById("mark").style.opacity=cur?"1":"0"; const sc=SC[cur];
+  const box=h("div",{cls:"scene"});
+  if(sc.kicker)fin(h("div",{cls:"abs kicker",text:ROM[cur]+" · "+sc.kicker},box),100,600,0);
+  if(sc.head)fin(h("div",{cls:"abs headline",text:sc.head},box),250,800,20);
+  sc.build(box);
+  prog.innerHTML="";
+  SC.forEach((_,j)=>{const seg=h("div",{cls:"seg"},prog), f=h("i",{},seg);
+    if(j<cur)f.style.transform="scaleX(1)";
+    if(j===cur)A(f,[{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{duration:sc.dur,easing:"linear"});});
+  if(!HOLD&&cur<SC.length-1)at(sc.dur,()=>show(cur+1));
+  if(SEEK!=null)anims.slice().forEach(a=>{a.pause(); a.currentTime=Math.min(+SEEK,sc.dur);});
+  try{history.replaceState(null,"","#"+(cur+1));}catch(e){}
+}
+function setPaused(v){ paused=v; anims.forEach(a=>{ if(v&&a.playState==="running")a.pause(); else if(!v&&a.playState==="paused")a.play(); });
+  document.getElementById("paused").style.display=v?"block":"none"; }
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080); stage.style.transform=`translate(-50%,-50%) scale(${k})`;}
+addEventListener("resize",fit);
+addEventListener("keydown",e=>{ const k=e.key;
+  if(k===" "||k==="ArrowRight"||k==="PageDown"||k==="ArrowDown"||k==="Enter"){e.preventDefault(); setPaused(false); show(Math.min(cur+1,SC.length-1));}
+  else if(k==="ArrowLeft"||k==="PageUp"||k==="ArrowUp"||k==="Backspace"){e.preventDefault(); setPaused(false); show(cur-1);}
+  else if(k==="r"||k==="R"||k==="Home"){setPaused(false); show(0);}
+  else if(k==="p"||k==="P"||k==="k"||k==="K"){setPaused(!paused);}
+  else if(k==="f"||k==="F"){ if(document.fullscreenElement)document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(()=>{}); }
+  else if(k==="h"||k==="H"||k==="?"){const hn=document.getElementById("hint"); hn.style.opacity=hn.style.opacity==="0"?"1":"0";}
+  else if(/^[1-8]$/.test(k)){setPaused(false); show(+k-1);} });
+stage.addEventListener("click",()=>{setPaused(false); show(Math.min(cur+1,SC.length-1));});
+fit();
+const start=parseInt(location.hash.slice(1),10);
+document.getElementById("mark").innerHTML=crossMark(48,"#ece9e3","#0a0a0a","cm");
+show(Number.isFinite(start)?start-1:0);
+if(SEEK!=null)document.getElementById("hint").style.display="none";
+setTimeout(()=>{document.getElementById("hint").style.opacity="0";},6000);
+</script>
+</body>
+</html>

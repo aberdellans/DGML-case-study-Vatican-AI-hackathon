@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dg:chunk xmlns:dg="http://dgml.io/ns/dg#" xmlns:docset="http://dgml.io/catholic-digital-commons/LettersOfTheMastersOfTheOrder" dg:origin="1 61 63 1585 1238">
+  <docset:ScriptureQuotation dg:structure="p" dg:origin="1 131 63 625 116; 1 167 119 1585 192">«Être à la maison pour Noël, "Est enim jubilaeus...unusquisque rediet c'est être avec l'Emmanuel, ad familiam pristinam" -<docset:ScriptureReference dg:origin="1 1367 125 1585 192">LEV. 25,10</docset:ScriptureReference>
+  </docset:ScriptureQuotation>
+  <docset:ScriptureQuotation dg:structure="p" dg:origin="1 105 171 648 221; 1 149 227 604 271; 1 285 286 462 333">le Dieu qui a habité parmi nous, plein de grâce et de vérité» <docset:ScriptureReference dg:origin="1 285 286 462 333" dg:style="text-transform: uppercase">JEAN 1,14</docset:ScriptureReference>
+  </docset:ScriptureQuotation>
+  <docset:ScriptureQuotation dg:structure="p" dg:origin="1 149 370 599 418; 1 160 422 593 469; 1 143 477 607 523; 1 248 539 505 577; 1 145 585 608 645; 1 282 655 465 698">"Estar en casa por Navidad es estar con el Emmanuel, el Dios que puso su morada entre nosotros, lleno de gracia y de verdadiại <docset:ScriptureReference dg:origin="1 282 655 465 698" dg:style="text-transform: uppercase">JUAN I,I4</docset:ScriptureReference>
+  </docset:ScriptureQuotation>
+  <docset:ScriptureQuotation dg:structure="p" dg:origin="1 146 737 604 779; 1 137 792 613 833; 1 61 838 689 889; 1 183 891 573 943; 1 280 954 470 1000">"To be home for Christmas is to be with the Emmanuel, the God who made his home with us, full of grace and truth" <docset:ScriptureReference dg:origin="1 280 954 470 1000" dg:style="text-transform: uppercase">JOHN I:14</docset:ScriptureReference>
+  </docset:ScriptureQuotation>
+  <docset:Blessing dg:structure="section" dg:origin="1 147 1046 1162 1178">
+    <dg:chunk dg:structure="header" dg:origin="1 796 1046 1162 1099" dg:style="text-transform: uppercase">BUON NATALE</dg:chunk>
+    <docset:Valediction dg:structure="p" dg:origin="1 147 1071 654 1178">Suaid Fense ,Il of JOYEUX NOEL At <docset:Signatory dg:origin="1 147 1101 654 1178">Gerard Francisco Timoner , Op</docset:Signatory>
+    </docset:Valediction>
+  </docset:Blessing>
+  <docset:Blessing dg:structure="section" dg:origin="1 82 1150 1162 1238">
+    <dg:chunk dg:structure="header" dg:origin="1 800 1150 1156 1191" dg:style="text-transform: uppercase">FELIZ NAVIDAD</dg:chunk>
+    <docset:Blessing dg:structure="p" dg:origin="1 82 1182 671 1212; 1 797 1203 1162 1238" dg:style="text-transform: uppercase">AND THE DOMINICAN FRIARS OF <docset:DominicanHouseOrEntity dg:origin="1 487 1182 671 1212">SANTA SABINA</docset:DominicanHouseOrEntity> MERRY CHRISTMAS</docset:Blessing>
+  </docset:Blessing>
+</dg:chunk>

@@ -1,0 +1,427 @@
+# ==========================================================================
+# DGML docset schema — Letters of the Masters of the Order
+# RELAX NG Compact.  Data types observed in 5 .dgml.xml file(s):
+#   element text is the RAW page text; the normalized, typed value is
+#   carried by @dg:value, described by @xsi:type (XSD built-in names).
+# `# Field: value` comments are the LOSSLESS schema.json serialization;
+#   regenerate the JSON via dgml_core.generation.rnc.rnc_to_schema_dict.
+# ==========================================================================
+
+default namespace docset = "http://dgml.io/catholic-digital-commons/LettersOfTheMastersOfTheOrder"
+namespace dg = "http://dgml.io/ns/dg#"
+namespace xsi = "http://www.w3.org/2001/XMLSchema-instance"
+datatypes xsd = "http://www.w3.org/2001/XMLSchema-datatypes"
+
+start = dg.chunk
+
+# --- attributes common to every DGML element ------------------------
+# dg:origin  = boxes of the element's own printed text: "page x1 y1 x2 y2"
+# dg:itemprop / dg:href = semantic link (predicate + '#id' target(s))
+# dg:inputs  = elements the dg:value used ('#id' / 'fileid#id', '; '-joined)
+# dg:method  = how a value the page doesn't print was produced
+common.atts =
+  attribute dg:structure { text }?,
+  attribute dg:origin { text }?,
+  attribute xml:id { xsd:ID }?,
+  attribute dg:itemprop { text }?,
+  attribute dg:href { text }?,
+  attribute dg:inputs { text }?,
+  attribute dg:method { "calculated" | "inferred" | "defaulted" }?,
+  attribute dg:value { text }?,
+  attribute xsi:type { text }?
+
+# --- generic structural chunk (unlabeled scaffolding) ----------------
+dg.chunk = element dg:chunk { common.atts, mixed { any.docset* } }
+
+# a docset concept with no individual definition below — a rare/one-off
+# tag, or one coined during labeling that isn't in schema.json yet. It
+# stays in the docset vocabulary; nothing semantic is ever emitted in dg:.
+docset.other = element docset:* { common.atts, mixed { any.docset* } }
+
+# any docset element may appear where structure allows it
+any.docset = dg.chunk
+  | docset.other
+  | Addressees
+  | AnniversaryOrJubilee
+  | Blessing
+  | ChurchDocumentReference
+  | Conclusion
+  | ConstitutionsReference
+  | DominicanHouseOrEntity
+  | DominicanSourceQuotation
+  | Exhortation
+  | Footnote
+  | GeneralChapterReference
+  | Introduction
+  | LetterDate
+  | LetterTitle
+  | MagisterialQuotation
+  | PersonReference
+  | PlaceOfWriting
+  | Prayer
+  | ProtocolNumber
+  | ReflectivePassage
+  | ReflectiveQuestion
+  | SaintOrBlessed
+  | Salutation
+  | ScriptureQuotation
+  | ScriptureReference
+  | Signatory
+  | SignatoryOffice
+  | Thematic
+  | Valediction
+  | WebReference
+
+# ------------------------------------------------------------------
+# Description: "The people the letter is addressed to, such as the whole Order, the Dominican Family, the nuns, the laity, or brothers in formation"
+# Kind: inline
+Addressees = element Addressees {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "A centenary, jubilee, or anniversary the letter marks or mentions"
+# Kind: inline
+# Parent: ReflectivePassage
+# Examples: ["1511", "1875", "8th centenary of the dies natalis of St. Dominic"]
+# Observed: 3 occurrence(s)
+# Data type (from DGML): integer(2) of 3 occurrence(s)
+AnniversaryOrJubilee = element AnniversaryOrJubilee {
+  attribute dg:structure { text }?,
+  attribute dg:origin { text }?,
+  attribute xml:id { xsd:ID }?,
+  attribute dg:itemprop { text }?,
+  attribute dg:href { text }?,
+  attribute dg:inputs { text }?,
+  attribute dg:method { "calculated" | "inferred" | "defaulted" }?,
+  ((attribute xsi:type { "integer" },
+    attribute dg:value { xsd:integer })
+   | attribute dg:value { text })?,  # bare dg:value = link payload
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "A blessing the author gives to the readers"
+# Kind: inline
+Blessing = element Blessing {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "A citation of a papal, conciliar, synodal, or curial document, often with a paragraph number, such as Evangelii Nuntiandi 41"
+# Kind: inline
+# Parent: ReflectivePassage
+# Examples: ["Second Vatican Council"]
+# Observed: 4 occurrence(s)
+ChurchDocumentReference = element ChurchDocumentReference {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "The closing part of the letter that draws its themes together before the valediction"
+# Kind: section
+# Parent: Thematic
+# Examples: ["Conclusion"]
+# Observed: 5 occurrence(s); dg:structure: p(4), section(1)
+Conclusion = element Conclusion {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "A citation of the Book of Constitutions and Ordinations of the Order of Preachers, usually LCO with a number"
+# Kind: inline
+# Parent: ReflectivePassage
+# Examples: ["LMO 100 II", "LCO 77", "LCO 83"]
+# Observed: 4 occurrence(s)
+ConstitutionsReference = element ConstitutionsReference {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "A convent, monastery, province, vicariate, or other entity of the Order named in the letter"
+# Kind: inline
+# Parent: ReflectivePassage
+# Examples: ["AK'KUTAN", "Messengers of Hope", "Le Saulchoir"]
+# Observed: 6 occurrence(s)
+DominicanHouseOrEntity = element DominicanHouseOrEntity {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "Words quoted from a Dominican source, such as the Constitutions, the Acts of a General Chapter, Jordan of Saxony, or a Dominican saint"
+# Kind: inline
+# Parent: ReflectivePassage
+# Examples: ["Contemplare et contemplata aliis tradere", "When we get to the bottom of things, reaching their very essence with our minds,", "We can see neither our own dignity nor the defects which spoil the beauty of our"]
+# Observed: 17 occurrence(s); dg:structure: p(1), li(1)
+DominicanSourceQuotation = element DominicanSourceQuotation {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "A direct call to the readers to act, change, or persevere"
+# Kind: section
+# Parent: LetterTitle
+# Examples: ["Thus, the primary objective of preaching is to invite people to welcome this Pre", "St. Dominic had no doubt about his mission. He knew himself to be a preacher. We"]
+# Observed: 2 occurrence(s); dg:structure: p(2)
+Exhortation = element Exhortation {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "A note printed at the foot of a page or the end of the letter"
+# Kind: section
+# Parent: Thematic
+# Examples: ["Cecilia Miracula B Dominici IS Archivium Fratrum Praedicatorum XXXVII Rome 1967 ", "Process of Canonisation No 29", "Simone Weil, Attente de Dieu, Paris 1950 p 71"]
+# Observed: 84 occurrence(s); dg:structure: li(36), lim(36), p(7)
+# Data type (from DGML): integer(34) of 84 occurrence(s)
+# Children (from schema hierarchy): WebReference
+Footnote = element Footnote {
+  attribute dg:structure { text }?,
+  attribute dg:origin { text }?,
+  attribute xml:id { xsd:ID }?,
+  attribute dg:itemprop { text }?,
+  attribute dg:href { text }?,
+  attribute dg:inputs { text }?,
+  attribute dg:method { "calculated" | "inferred" | "defaulted" }?,
+  ((attribute xsi:type { "integer" },
+    attribute dg:value { xsd:integer })
+   | attribute dg:value { text })?,  # bare dg:value = link payload
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "A reference to a General Chapter of the Order or its Acts, usually by place and year, such as Bogota 2007"
+# Kind: inline
+# Parent: ReflectivePassage
+# Examples: ["20 5", "Bologna", "Caleruega"]
+# Observed: 4 occurrence(s)
+GeneralChapterReference = element GeneralChapterReference {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "The opening part of the letter that states its occasion and purpose"
+# Kind: section
+# Parent: LetterTitle
+# Examples: ["« I have seen wonders! ». This exclamation of Blessed John-Joseph Lataste follow", "When St Dominic wandered through the south of France, his life in danger, he use", "It is obvious that Francis Coll's beatification will be an inspiration and a sou"]
+# Observed: 9 occurrence(s); dg:structure: p(9)
+Introduction = element Introduction {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "The date the letter was issued or signed"
+# Kind: inline
+# Parent: ReflectivePassage
+# Examples: ["October 9, 2012", "3rd December 1975"]
+# Observed: 9 occurrence(s)
+# Data type (from DGML): date(4) of 9 occurrence(s)
+LetterDate = element LetterDate {
+  attribute dg:structure { text }?,
+  attribute dg:origin { text }?,
+  attribute xml:id { xsd:ID }?,
+  attribute dg:itemprop { text }?,
+  attribute dg:href { text }?,
+  attribute dg:inputs { text }?,
+  attribute dg:method { "calculated" | "inferred" | "defaulted" }?,
+  ((attribute xsi:type { "date" },
+    attribute dg:value { xsd:date })
+   | attribute dg:value { text })?,  # bare dg:value = link payload
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "The title of the letter as printed at its head"
+# Kind: section
+# Examples: ["\"May it be done to me according to your word\" (Lk 1, 38)\nMary: Contemplation and", "The Wellspring of Hope", "A plea for Itinerant Preaching"]
+# Observed: 5 occurrence(s); dg:structure: header(4), section(1)
+# Children (from schema hierarchy): Exhortation, Introduction, ReflectivePassage, ScriptureQuotation, ScriptureReference
+LetterTitle = element LetterTitle {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "Words quoted from a pope, council, synod, or Vatican office"
+# Kind: inline
+# Parent: ReflectivePassage
+# Examples: ["I think that we ought to read only the kind of books that wound and stab us ... ", "It is extremely suggestive to draw attention to the encounter between the specul", "History does more than any other discipline to free the mind from the tyranny of"]
+# Observed: 6 occurrence(s); dg:structure: p(1)
+MagisterialQuotation = element MagisterialQuotation {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "A named person who is not a saint or blessed, such as a pope, theologian, or friar"
+# Kind: inline
+# Parent: ReflectivePassage
+# Examples: ["Benedict XVI", "Rowan Williams", "Oshida"]
+# Observed: 51 occurrence(s)
+PersonReference = element PersonReference {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "The city or house where the letter was written, such as Rome or Santa Sabina"
+# Kind: inline
+# Parent: ReflectivePassage
+# Examples: ["Coban", "Takamori", "Mount Fuji"]
+# Observed: 19 occurrence(s)
+PlaceOfWriting = element PlaceOfWriting {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "The text of a prayer offered or proposed in the letter"
+# Kind: inline
+# Parent: Thematic
+# Examples: ["History says, Don 't hope\non this side of the grave.\nBut then, once in a lifetim"]
+# Observed: 1 occurrence(s)
+Prayer = element Prayer {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "The protocol number the General Curia assigned to the letter, such as Prot. 50/24/443"
+# Kind: inline
+# Observed: 1 occurrence(s)
+ProtocolNumber = element ProtocolNumber {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "Extended narrative or scriptural meditation that illustrates the letter's teaching"
+# Kind: section
+# Parent: LetterTitle
+# Examples: ["During this year of the novena, how can we be guided by the exclamation of the a", "This evocation clearly illustrates that contemplation and preaching of the Word ", "I borrow this expression from the Archbishop of Canterbury who, in his address t"]
+# Observed: 119 occurrence(s); dg:structure: p(118), li(1)
+# Children (from schema hierarchy): AnniversaryOrJubilee, ChurchDocumentReference, ConstitutionsReference, DominicanHouseOrEntity, DominicanSourceQuotation, GeneralChapterReference, LetterDate, MagisterialQuotation, PersonReference, PlaceOfWriting, SaintOrBlessed
+ReflectivePassage = element ReflectivePassage {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "A direct question posed to readers for self-examination or spiritual discernment"
+# Kind: section
+# Parent: Thematic
+# Examples: ["In our houses and provinces how many full time itinerant preachers are there, co", "What place has preaching in the plan for the future which our Constitutions ask ", "In practice how do we rate religious who specializes in preaching in comparison "]
+# Observed: 12 occurrence(s); dg:structure: li(10), p(2)
+ReflectiveQuestion = element ReflectiveQuestion {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "A saint or blessed named in the letter, such as Saint Dominic or Saint Catherine of Siena"
+# Kind: inline
+# Parent: ReflectivePassage
+# Examples: ["Saint Luke", "Saint Edith Stein", "Thomas of Aquinas"]
+# Observed: 29 occurrence(s)
+SaintOrBlessed = element SaintOrBlessed {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "The opening greeting to the readers, such as Dear Brothers and Sisters"
+# Kind: section
+# Examples: ["Dear Brothers and Sisters,"]
+# Observed: 1 occurrence(s); dg:structure: p(1)
+Salutation = element Salutation {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "Words of Sacred Scripture quoted in the letter"
+# Kind: inline
+# Parent: LetterTitle
+# Examples: ["May it be done to me according to your word", "How can this be, since I am a virgin?", "that divine love which first moved all beautiful things"]
+# Observed: 20 occurrence(s); dg:structure: p(1)
+ScriptureQuotation = element ScriptureQuotation {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "A citation of a biblical book, chapter, and verse, such as Lk 1:38"
+# Kind: inline
+# Parent: LetterTitle
+# Examples: ["Lk 1, 38", "Mt 1, 21", "Lk 2, 51"]
+# Observed: 38 occurrence(s)
+ScriptureReference = element ScriptureReference {
+  common.atts,
+  text
+}
+
+# ------------------------------------------------------------------
+# Description: "The name of the Master of the Order who signs the letter, as printed"
+# Kind: section
+# Parent: Thematic
+# Examples: ["fr. Gerard Francisco P. Timoner III, OP"]
+# Observed: 7 occurrence(s); dg:structure: p(1)
+Signatory = element Signatory {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "The office the signer holds, such as Master of the Order or Prior Provincial"
+# Kind: section
+# Parent: Thematic
+# Examples: ["Master of the Order"]
+# Observed: 3 occurrence(s); dg:structure: p(1)
+SignatoryOffice = element SignatoryOffice {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "A major topical division of the letter marked by a thematic heading"
+# Kind: section
+# Examples: ["Study and the Annunciation of the Good News", "The Annunciation", "Learning to Listen"]
+# Observed: 29 occurrence(s); dg:structure: section(29)
+# Children (from schema hierarchy): Conclusion, Footnote, Prayer, ReflectiveQuestion, Signatory, SignatoryOffice, Valediction
+Thematic = element Thematic {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "The closing phrase before the signature, such as Your brother in Saint Dominic"
+# Kind: section
+# Parent: Thematic
+# Examples: ["Your brother,"]
+# Observed: 1 occurrence(s); dg:structure: p(1)
+Valediction = element Valediction {
+  common.atts,
+  mixed { any.docset* }
+}
+
+# ------------------------------------------------------------------
+# Description: "A web address cited in the letter"
+# Kind: inline
+# Parent: Footnote
+# Examples: ["https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_201", "https://www.americamagazine.org/faith/2023/10/12/timothy-radcliffe-dominicans-sy"]
+# Observed: 3 occurrence(s)
+WebReference = element WebReference {
+  common.atts,
+  text
+}
+

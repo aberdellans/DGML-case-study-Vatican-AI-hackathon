@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Start here: the letters of the Masters, prepared with DGML</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<p class="kicker">Start here</p>
+<h1>The letters of the Masters of the Order, prepared with DGML</h1>
+<p class="lead">What is in this package, how to set it up, and a demonstration in five questions.</p>
+
+<h2>What this is</h2>
+<p>The $letters letters of six Masters of the Order of Preachers, $first to $last, were processed with DGML, the Document Graph Markup Language. DGML reads each page and marks what each part of a letter is: an exhortation, a story, a quotation and who speaks it, a Scripture reference, a saint, a place, a date. Every passage keeps its page. The letters now form $passages citable passages, tagged with $tags tags.</p>
+<p>The result is one folder, <code>DGML</code>, that sits beside the PDFs. The PDFs do not change. With that folder and one skill, an AI assistant answers questions about the letters with exact quotations, the page, and the PDF to open.</p>
+
+<h2>What is in the package</h2>
+<table>
+<tr><th>Folder</th><th>What it is</th><th>What to do with it</th></tr>
+<tr><td>DGML</td><td>Everything DGML added to the archive: the corpus pack the assistant reads, each letter in DGML, and the vocabulary and review records. Its README explains each part.</td><td>Copy it beside the six Master folders, wherever the letters are kept.</td></tr>
+<tr><td>Skill</td><td>The <code>dgml-retrieval</code> skill, and the same method as plain instructions for any assistant.</td><td>Add it to your assistant once.</td></tr>
+<tr><td>For upload</td><td>The same corpus pack in $upload_count files.</td><td>Upload them to an assistant that cannot reach the folder.</td></tr>
+<tr><td>For sharing</td><td>A two-page briefing and two short films.</td><td>Show them, or pass them on.</td></tr>
+</table>
+<p>The PDFs are not in the package, since you already have them. The skill knows only the method, so it works for any collection prepared with DGML. Everything about these letters is in the <code>DGML</code> folder.</p>
+
+<pre class="tree">Dominican Order Letters/                         your archive folder
+├── Bro. Vincent de Couesnongle, OP (1974-1983)/  the original PDFs, as you keep them
+├── ... the other five Master folders
+└── DGML/                                         from this package
+    ├── README.md
+    ├── Corpus pack/        what the assistant reads
+    ├── Letters in DGML/    each letter in DGML, named after its PDF
+    └── Schema and review/  the vocabulary and the quotation review</pre>
+
+<h2>Set it up</h2>
+<p>Choose one way.</p>
+
+<h3>A. Claude with Google Drive, as shown in Rome</h3>
+<ol>
+<li>In Google Drive, put the six Master folders and the <code>DGML</code> folder side by side in one folder. Drag the seven folders themselves, not a folder that holds them.</li>
+<li>In Claude, open Settings. Under Connectors, connect Google Drive.</li>
+<li>Under Settings, Capabilities, turn on code execution. Then upload <code>Skill/dgml-retrieval.zip</code> under Skills, and turn the skill on.</li>
+<li>Start a new chat and ask a question from the list below.</li>
+</ol>
+
+<h3>B. A Claude Project, or any assistant that takes uploaded files</h3>
+<ol>
+<li>Create a project, or your assistant's equivalent, such as a custom GPT or a Gem.</li>
+<li>Upload the $upload_count files in <code>For upload</code>. If a file type is refused, rename the files from <code>.md</code> to <code>.txt</code>.</li>
+<li>In Claude, turn the skill on as in A. Elsewhere, paste <code>Skill/Instructions for any AI assistant.txt</code> into the project's instructions.</li>
+<li>Ask. Answers name the original PDF and page, so open your own copy to check.</li>
+</ol>
+
+<h3>C. Another assistant with a connected drive</h3>
+<p>Many assistants connect to Google Drive, OneDrive, or SharePoint, and several now read skills in the same open format, SKILL.md. Give the assistant access to the folder as in A. Add the <code>Skill/dgml-retrieval</code> folder as a skill if your assistant supports skills. Otherwise paste the instructions. Only Claude was tested with this package.</p>
+
+<div class="box">
+<p><strong>Tell your assistant once.</strong> Add this line to your personal preferences or custom instructions, so the assistant uses the method without being asked:</p>
+<p><em>My archive of the letters of the Masters of the Order is prepared with DGML. For any question about these letters, find the DGML corpus guide and use the dgml-retrieval skill or the DGML instructions.</em></p>
+<p class="small">For a field that holds only a short text, use <code>Skill/Short instructions.txt</code>.</p>
+</div>
+
+<h2>A demonstration in five questions</h2>
+<p>Ask them in order, in one chat. Each shows something different. Keep the PDFs open in another window to check what the answers cite.</p>
+
+<div class="question">
+<p class="ask">1. "Which popes do the Masters of the Order quote, and which do they only mention?"</p>
+<p><span class="label">Shows</span> tags first, then a second pass. A good answer:</p>
+<ul>
+<li>lists the popes quoted: Paul VI, John Paul II, Benedict XVI, Francis, Leo XIV, Pius XI, Pius XII, Honorius III, and Gregory IX, and, quoted as Church Fathers, Gregory the Great and Leo the Great;</li>
+<li>adds John XXIII, found through the person tags: Radcliffe, <em>Mission to a Runaway World</em>, 2002, p. 3, "I am Joseph, your brother". The quotation is too short to carry a quotation tag;</li>
+<li>lists popes only mentioned, such as Innocent III, Leo XIII, and Pius V;</li>
+<li>cites each with the Master, the letter, the date, and the page.</li>
+</ul>
+</div>
+
+<div class="question">
+<p class="ask">2. "Find every quotation of Simone Weil in the letters."</p>
+<p><span class="label">Shows</span> the speaker check. A good answer gives two, both in Radcliffe's <em>The Wellspring of Hope</em>, 21 November 1995, on pp. 2 and 3. The second opens "The intelligence can only be led by desire". It names the PDF: <span class="path">Bro. Timothy Radcliffe, OP (1992-2001)/The Wellspring of Hope - Study and the Annunciation.pdf</span>.</p>
+</div>
+
+<div class="question">
+<p class="ask">3. "What has a Master of the Order written about artificial intelligence?"</p>
+<p><span class="label">Shows</span> whose words they are, and staying inside the letters. A good answer gives one passage, on p. 10 of Timoner's letter of 2 August 2025 endorsing the study on the cooperator brother. It says the words come from the Theological Commission's report that Timoner sent with the letter. They are not Timoner's own. It does not stretch beyond that passage.</p>
+</div>
+
+<div class="question">
+<p class="ask">4. "Compare how the six Masters write. Who tells stories, and who exhorts the brothers and sisters most? Allow for how much each one wrote."</p>
+<p><span class="label">Shows</span> reasoning across the whole corpus. A good answer:</p>
+<ul>
+<li>finds that Radcliffe tells by far the most stories: 102 of the 178 tagged, about 11 for every 10,000 words, where no other Master reaches 5. Cadoré tells 3 in about 63,000 words;</li>
+<li>finds that Byrne exhorts most, about 16 times for every 10,000 words, and Radcliffe least, about 3;</li>
+<li>notices, from the catalog's notes, that some of Timoner's letters hold sections by earlier Masters or print the same text in several languages, so raw counts overstate them. Most of Timoner's 27 tagged stories sit in those letters;</li>
+<li>uses the catalog's word counts, calls the counts tagged uses, gives an example with its citation, and marks its conclusions as its own reading.</li>
+</ul>
+</div>
+
+<div class="question">
+<p class="ask">5. Open the source.</p>
+<p>Open the PDF an answer named, at the cited page. The words are there.</p>
+</div>
+
+<div class="question">
+<p class="ask">One more, for a longer conversation: "How has what the Masters say about study changed from the 1970s to today?"</p>
+<p><span class="label">Shows</span> a synthesis across fifty years. No tag covers study, so the assistant searches the letters for the words. A good answer goes Master by Master with exact quotations and pages. It names the two letters about study as a whole, Byrne's <em>The Role of Study in the Order</em> (25 May 1991) and Radcliffe's <em>The Wellspring of Hope</em> (21 November 1995). It notes that some of Timoner's passages on study sit in the commission's report, and it marks its account of the change as its own reading. In a test run, the four quotations checked were word for word on the cited pages.</p>
+</div>
+
+
+<h2>If something goes wrong</h2>
+<ul>
+<li><strong>The assistant does not find the guide.</strong> Say "Search my Drive for the DGML corpus guide."</li>
+<li><strong>The answer has no citations.</strong> Say "Cite each point with the letter, date, and page, as the DGML guide asks."</li>
+<li><strong>A list looks short.</strong> Say "Make a second pass through the person tags and the letters." Tags are precise but not complete.</li>
+<li><strong>It is slow.</strong> A large tag file takes a minute to read, and question 1 reads three of them.</li>
+</ul>
+
+<h2>Limits to keep in mind</h2>
+<ul>
+<li>A model assigned the tags, and a second pass checked the quotations. They are precise but not complete. Before you rely on a quotation, check the page.</li>
+<li>The letters are a religious superior's counsel to the Order, not magisterial teaching. The guide tells the assistant so, and that a quoted pope's words carry the pope's authority.</li>
+<li>An AI assistant sends what it reads to its provider. The Order provided these letters for this pilot. For any other archive, decide first what may be sent to a model.</li>
+</ul>
+
+<h2>Keeping it current</h2>
+<ol>
+<li>Put a new letter's PDF in its Master's folder.</li>
+<li>Run the DGML pipeline again. It writes the new letter's DGML and rebuilds the <code>DGML</code> folder and the upload files.</li>
+<li>Replace the <code>DGML</code> folder, or the files you uploaded.</li>
+</ol>
+<p>The skill never changes. Only the folder does. DGML is an open format: <span class="path">github.com/dgml-io/dgml-spec</span>, with its reference pipeline at <span class="path">github.com/dgml-io/dgml</span>.</p>
+
+<footer>Corpus pack built $built. Package made $packaged.</footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+ "expectations": [
+  {
+   "text": "The answer gives at least three quotations.",
+   "passed": true,
+   "evidence": "3 quotations found"
+  },
+  {
+   "text": "Every quotation appears word for word in the letters.",
+   "passed": true,
+   "evidence": "all 3 found"
+  },
+  {
+   "text": "Every quotation carries a page citation.",
+   "passed": true,
+   "evidence": "3 page citations for 3 quotations"
+  },
+  {
+   "text": "The quotations come from at least two different Masters.",
+   "passed": true,
+   "evidence": "Masters named: ['Byrne', 'Radcliffe']"
+  }
+ ],
+ "summary": {
+  "passed": 4,
+  "failed": 0,
+  "total": 4,
+  "pass_rate": 1.0
+ }
+}

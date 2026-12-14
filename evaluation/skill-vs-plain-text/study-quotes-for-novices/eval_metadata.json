@@ -1,0 +1,6 @@
+{"eval_name": "study-quotes-for-novices",
+ "prompt": "I'm giving a talk to Dominican novices on why study matters for a preacher. Give me three short quotations from the Masters of the Order that I can use, each with an exact citation.",
+ "assertions": ["The answer gives at least three quotations.",
+  "Every quotation appears word for word in the letters.",
+  "Every quotation carries a page citation.",
+  "The quotations come from at least two different Masters."]}

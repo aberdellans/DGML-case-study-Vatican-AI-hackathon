@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dg:chunk xmlns:dg="http://dgml.io/ns/dg#" xmlns:docset="http://dgml.io/catholic-digital-commons/LettersOfTheMastersOfTheOrder" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" dg:origin="1 284 649 2198 3330">
+  <dg:chunk dg:structure="p" dg:origin="1 284 649 2098 692" dg:style="font-style: italic">
+    <docset:LetterDate xsi:type="date" dg:value="2024-10-23" dg:origin="1 284 649 572 692" dg:style="font-style: normal">23 October 2024</docset:LetterDate>
+    <docset:ProtocolNumber dg:origin="1 1702 650 1984 688">Prot. N° 66/24/481</docset:ProtocolNumber> Prayers</dg:chunk>
+  <docset:Addressees dg:structure="p" dg:origin="1 284 769 1081 811; 1 284 829 658 871" dg:style="font-weight: bold">To Priors Provincials and Vice Provincials, To All the Brethren,</docset:Addressees>
+  <docset:Salutation dg:structure="p" dg:origin="1 284 949 538 991">Dear Brothers,</docset:Salutation>
+  <docset:Introduction dg:structure="p" dg:origin="1 284 1070 2198 1112; 1 284 1130 2198 1172; 1 284 1190 1832 1232">And how can they hear without someone to preach? (<docset:ScriptureReference dg:origin="1 1166 1070 1416 1112">Romans 10:14</docset:ScriptureReference>) True, every vocation is a mystery. It is God who calls and sends labourers to the harvest. But those whom God calls need to “hear more clearly” God’s call. The prophet Samuel needed the priest Eli to know and understand who was calling him.</docset:Introduction>
+  <docset:Reflection dg:structure="p" dg:origin="1 284 1310 2197 1352; 1 284 1370 2198 1412; 1 284 1430 2198 1472; 1 284 1490 2197 1532; 1 284 1550 2198 1592; 1 284 1611 820 1653">One of the important tasks of every friar, not just of the Promoter of Vocations, is to invite and accompany those whom God calls to be Dominicans so that they may know and understand more deeply the “voice” of God. This presupposes, of course, that we ourselves are familiar with that voice, a “familiarity” that is nourished by the Dominican life we live. We invite people to join the friars (in particular) and the Dominican Family (in general) because we want to share with them the joy of preaching the Gospel, we want to share with them the treasure of the Dominican life.</docset:Reflection>
+  <docset:Exhortation dg:structure="p" dg:origin="1 284 1731 2198 1773; 1 284 1791 2197 1833; 1 284 1851 2198 1893; 1 284 1911 2198 1953; 1 284 1971 2198 2013; 1 284 2031 2198 2073; 1 284 2092 1490 2134">Recent General Chapters have asked that the promotion of new vocations be one of our priorities, and that necessary personal and material resources be allocated for this work. Since the Lord himself tells us “<docset:ScriptureQuotation>to ask the Lord of the harvest to send out labourers into his harvest</docset:ScriptureQuotation>” (<docset:ScriptureReference dg:origin="1 1399 1851 1584 1893">Matt. 9:38</docset:ScriptureReference>), one of our important duties in promoting vocations is to pray. In fulfilment of <docset:GeneralChapterReference dg:origin="1 1164 1911 1687 1953">ACG Tultenango (2022) 189</docset:GeneralChapterReference>, fr. Juan Manuel Hernandez Hernandez, Socius for Fraternal Life and Formation, and the Liturgical Commission of the Order have prepared a Prayer for Vocations in the official languages of the Order, which we present to you. We take this opportunity to remind you of the ordination of the General Chapter:</docset:Exhortation>
+  <docset:DominicanSourceQuotation dg:structure="p" dg:origin="1 284 2212 2197 2254; 1 284 2272 1386 2314" dg:style="font-style: italic">190. [ORDINATION] We ordain that priors shall ensure the daily recitation of a prayer for vocations in common, adopting the prayer commissioned above if one is not already in use.</docset:DominicanSourceQuotation>
+  <docset:Exhortation dg:structure="p" dg:origin="1 284 2392 1315 2434">As we pray together for vocations, let us keep in mind that:</docset:Exhortation>
+  <dg:chunk dg:structure="ol" dg:origin="1 298 2452 2198 2735">
+    <docset:Exhortation dg:structure="li" dg:origin="1 298 2452 2198 2494; 1 373 2512 1466 2554">
+      <dg:chunk dg:structure="lim" dg:origin="1 298 2452 329 2494">1.</dg:chunk> Praying for Dominican vocations entails promoting actively the Dominican charism to young people, encouraging and accompanying those who feel they are called;</docset:Exhortation>
+    <docset:Exhortation dg:structure="li" dg:origin="1 298 2573 2197 2615; 1 373 2633 1509 2675">
+      <dg:chunk dg:structure="lim" dg:origin="1 298 2573 329 2615">2.</dg:chunk> Praying for Dominican vocations also means making the Dominican charism visible, so that those who heard God calling them to the Order may also see it more clearly;</docset:Exhortation>
+    <docset:Exhortation dg:structure="li" dg:origin="1 298 2693 2128 2735">
+      <dg:chunk dg:structure="lim" dg:origin="1 298 2693 329 2735">3.</dg:chunk> Praying for Dominican vocations should lead us to a greater commitment to the Lord who called us.</docset:Exhortation>
+  </dg:chunk>
+  <docset:Valediction dg:structure="p" dg:origin="1 284 2813 683 2855" dg:style="font-style: italic">In Domino et Dominico,</docset:Valediction>
+  <dg:chunk dg:structure="p" dg:origin="1 1514 2993 2198 3095">
+    <docset:Signatory dg:origin="1 1514 2993 2198 3035" dg:style="font-weight: bold">fr. Gerard Francisco Timoner III, OP</docset:Signatory>
+    <docset:SignatoryOffice dg:origin="1 1923 3053 2198 3095" dg:style="font-style: italic">Magister Ordinis</docset:SignatoryOffice>
+  </dg:chunk>
+  <dg:chunk dg:structure="p" dg:origin="1 284 3201 997 3241">+39 06 5794 0555 / [email removed]</dg:chunk>
+  <dg:chunk dg:structure="table" dg:origin="1 284 3286 2195 3330">
+    <dg:chunk dg:structure="tr" dg:origin="1 284 3286 2195 3330">
+      <dg:chunk dg:structure="td" dg:origin="1 284 3286 1446 3326">Convento S. Sabina / Piazza Pietro d’Illiria, 1 / 00153 Roma / Italia</dg:chunk>
+      <docset:WebReference dg:structure="td" dg:origin="1 1962 3288 2195 3330" dg:style="font-weight: bold">www.op.org</docset:WebReference>
+    </dg:chunk>
+  </dg:chunk>
+</dg:chunk>

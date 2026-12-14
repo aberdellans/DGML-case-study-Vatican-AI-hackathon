@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dg:chunk xmlns:dg="http://dgml.io/ns/dg#" xmlns:docset="http://dgml.io/catholic-digital-commons/LettersOfTheMastersOfTheOrder" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" dg:origin="1 237 413 2280 3086; 2 239 442 2277 3102; 3 238 418 2280 3055">
+  <dg:chunk dg:structure="p" dg:origin="1 1208 413 1322 572" dg:style="font-size: 2em">U</dg:chunk>
+  <docset:Signatory dg:structure="p" dg:origin="1 1216 663 1311 707; 1 1018 727 1501 772; 1 860 787 1660 838; 1 882 849 1644 903" xml:id="signatory">NOS FR. BRTJNO CADORÉ, TOTruS ORDIMS PRÆDICATORUM HUMILIS MAGISTER ET SERVUS</docset:Signatory>
+  <docset:LetterTitle dg:structure="section" dg:origin="1 237 1140 2280 3086; 2 239 442 2277 3102; 3 238 418 2280 3055">
+    <dg:chunk dg:structure="header" dg:origin="1 474 1140 2043 1201" dg:style="font-size: 1.25em; text-transform: uppercase">LITTER,1[, CONVOCATIONIS AD CAPITULUM GENERALE</dg:chunk>
+    <docset:Addressees dg:structure="p" dg:origin="1 848 1440 1674 1489; 1 712 1507 1813 1553; 1 785 1570 1737 1618">Prioribus provincialibus et conventualibus Omnibusque singulis Fratribus, Monialibus et Sororibus una cum omnibus membris Familiæ S. Dominici</docset:Addressees>
+    <docset:Salutation dg:structure="p" dg:origin="1 903 1745 1616 1794" dg:style="text-transform: uppercase">SALUTEM ET BENEDICTIONEM</docset:Salutation>
+    <docset:Introduction dg:structure="p" dg:origin="1 389 2014 2271 2077; 1 240 2078 2280 2132; 1 241 2136 2280 2188; 1 239 2192 1179 2255">Capitulum Generale Priorum Provincialium anno <docset:GeneralChapterReference dg:origin="1 1445 2021 1629 2075" dg:style="font-size: 1.25em; text-transform: uppercase">MI\D(VI</docset:GeneralChapterReference> in Conventu Sancti Dominici, <docset:PlaceMentioned dg:origin="1 240 2081 561 2128">Bononiæ (Italia)</docset:PlaceMentioned> celebratum, statuit sub n. 381'. "<docset:DominicanSourceQuotation>We declare that the next General Chapter, which will be an elective chapter, will be celebrated in the convent of Ho Chi Minh City (Saigon) Vietnam, in July - August 2019, the exact date to be fixed later.</docset:DominicanSourceQuotation>"</docset:Introduction>
+    <docset:ConstitutionsReference dg:structure="p" dg:origin="1 388 2297 2273 2363; 1 241 2364 949 2411">Cum igitur ad nos pertineat Capitulum Generale convocare (cf LCO 413, $ tr), præsentibus litteris ipsum convocare decemimus.</docset:ConstitutionsReference>
+    <docset:Exhortation dg:structure="p" dg:origin="1 385 2474 2274 2526; 1 239 2531 2275 2580; 1 238 2586 2272 2637; 1 237 2646 697 2691">Itaque, auctoritate officii nostri, Capitulum Generale Electivum indicimus a die D( mensis Iulii a. D. MI\¿D(D(, in Seminario Sancti Josephi in civitate Long Khanh,43 Iti4qc Ðînh Chi, Xuân Hoà, Long Khánh, Ðông Nai, Vietnam (quod in regione sacræ prædicationis Conventus Sancti Martini de Porres de Biên Hòa invenitur).</docset:Exhortation>
+    <dg:chunk dg:structure="ol" dg:origin="1 239 2741 2273 2862">
+      <dg:chunk dg:structure="li" dg:origin="1 388 2741 2273 2809; 1 239 2816 1629 2862">
+        <dg:chunk dg:structure="lim" dg:origin="1 388 2741 425 2808" dg:style="font-size: 1.5em">1.</dg:chunk> 1 Omnes fratres capitulares a die VII mensis Iulii in dicta sede adsint. De hora adventus Secretarium generalem capituli moneant et litteras testimoniales ferant.</dg:chunk>
+    </dg:chunk>
+    <docset:Introduction dg:structure="p" dg:origin="1 384 2923 2272 2975; 1 382 2982 564 3030" xml:id="introduction" dg:itemprop="describes" dg:href="#thematicsection">Ad maiorem claritatem circa vocales proximi Capituli generalis electivi celebrandi, referimus <docset:ConstitutionsReference dg:origin="1 382 2982 564 3030">LCO 407</docset:ConstitutionsReference>
+    </docset:Introduction>
+    <docset:ThematicSection dg:structure="p" dg:origin="1 383 3032 1552 3086" xml:id="thematicsection">"In capitulo generali electivo coadunantur et vocem habent:</docset:ThematicSection>
+    <docset:ThematicSection dg:structure="p" dg:origin="2 540 442 1217 503">$ I. - In electione magistri Ordinis:</docset:ThematicSection>
+    <dg:chunk dg:structure="ol" dg:origin="1 676 1144 736 1198; 2 239 488 2277 2778; 3 326 819 374 1382">
+      <dg:chunk dg:structure="li" dg:origin="1 676 1144 736 1198; 2 688 488 1134 544">
+        <dg:chunk dg:structure="lim" dg:origin="1 676 1144 736 1198" dg:style="font-size: 1.25em">1°</dg:chunk> I o ex-magistri Ordinis;</dg:chunk>
+      <dg:chunk dg:structure="li" dg:origin="2 683 551 1277 599; 2 239 2721 270 2778">
+        <dg:chunk dg:structure="lim" dg:origin="2 239 2721 270 2778" dg:style="font-size: 1.25em">2°</dg:chunk> 2" singuli priores provinciales,</dg:chunk>
+      <dg:chunk dg:structure="li" dg:origin="2 684 606 1790 656">
+        <dg:chunk dg:structure="lim" dg:origin="2 684 610 726 655">3°</dg:chunk> 3" ex quacumque provincia,l diffinitor capituli generalis;</dg:chunk>
+      <dg:chunk dg:structure="li" dg:origin="2 683 665 1222 711">
+        <dg:chunk dg:structure="lim" dg:origin="2 683 665 725 710">4°</dg:chunk> 4" priores vice-provinciales;</dg:chunk>
+      <dg:chunk dg:structure="li" dg:origin="2 685 721 2272 768; 2 538 761 2274 828; 2 537 832 2068 880">
+        <dg:chunk dg:structure="lim">5°</dg:chunk> 5o ex provinciis saltem centum religiosos professos habentibus, exclusis autem iis in conventibus vicariatuum assignatis, iisque directe assignatis conventibus sub immediata iurisdictione magistri Ordinis,2 socius diffinitoris capituli generalis,</dg:chunk>
+      <dg:chunk dg:structure="li" dg:origin="2 684 886 2274 936; 2 536 946 2273 993; 2 537 996 2273 1048; 2 537 1061 919 1106; 3 327 819 374 876">
+        <dg:chunk dg:structure="lim" dg:origin="3 327 819 374 876" dg:style="font-size: 1.25em">6°</dg:chunk> 6o ex provinciis saltem quadringentos religiosos professos habentibus, exclusis autem iis in conventibus vicariatuum assignatis, iisque directe assignatis conventibus sub immediata iurisdictione magistri Ordinis,3 etiam socius prioris provincialis euntis ad capitulum generale;</dg:chunk>
+      <dg:chunk dg:structure="li" dg:origin="2 684 1112 2264 1160; 2 537 1160 2273 1221; 2 536 1222 2274 1273; 2 535 1279 2271 1331; 2 536 1341 1053 1385">
+        <dg:chunk dg:structure="lim" dg:origin="2 684 1115 709 1160">7°</dg:chunk> 7" ex provincia habente saltem viginti quinque usque ad centum fratres assignatos in conventibus vicariatuum assignatis vel conventibus ipsius provinciæ extra fines provinciæ, delegatus electus ex iis et ab iis, secundum statutum provinciæ; ex provincia vero habente a 101 ad 20O fratres in conventibus vicariatuum assignatos, alter eligatur delegatus; et sic deinceps,a</dg:chunk>
+      <dg:chunk dg:structure="li" dg:origin="2 684 1393 2269 1441; 2 536 1448 2277 1497; 2 536 1506 1461 1553; 3 326 1325 373 1382">
+        <dg:chunk dg:structure="lim" dg:origin="3 326 1325 373 1382" dg:style="font-size: 1.25em">8°</dg:chunk> 8o ex fratribus directe assignatis conventibus sub immediata iurisdictione magistri Ordinis, duo delegati si cuncti fratres professi sint minus quam centum, tres vero si sint centum vel plus, selecti ad normam n. 407-bis.5</dg:chunk>
+    </dg:chunk>
+    <docset:ThematicSection dg:structure="p" dg:origin="2 538 1605 1577 1681">$ II - In negotiis tractandis, post electionem magistri</docset:ThematicSection>
+    <dg:chunk dg:structure="ol" dg:origin="2 241 610 2275 2227">
+      <docset:Exhortation dg:structure="li" dg:origin="2 686 1676 1347 1721">
+        <dg:chunk dg:structure="lim" dg:origin="2 686 1679 709 1721">1°</dg:chunk> 1" magister Ordinis nuper electus;</docset:Exhortation>
+      <docset:Exhortation dg:structure="li" dg:origin="2 682 1730 1133 1778">
+        <dg:chunk dg:structure="lim" dg:origin="2 682 1730 709 1778">2°</dg:chunk> 2" ex-magistri Ordinis;</docset:Exhortation>
+      <docset:Exhortation dg:structure="li" dg:origin="2 684 610 726 655; 2 682 1785 1466 1840">
+        <dg:chunk dg:structure="lim" dg:origin="2 684 610 726 655">3°</dg:chunk> 3o omnes de quibus supra in $ I, 2o-8o."</docset:Exhortation>
+      <docset:Exhortation dg:structure="li" dg:origin="2 310 1883 2275 1950; 2 242 1952 1926 2007">
+        <dg:chunk dg:structure="lim" dg:origin="2 310 1883 366 1950" dg:style="font-size: 1.5em">2.</dg:chunk> Priores provinciales Secretarium generalem Capituli moneant, quattuor saltem menses ante inceptionem Capituli, de nominibus delegatorum electorum, ad normam <docset:ConstitutionsReference dg:origin="2 1666 1952 1926 2007" dg:style="text-transform: uppercase">LCO 4O7 ,7"</docset:ConstitutionsReference>.</docset:Exhortation>
+      <docset:Exhortation dg:structure="li" dg:origin="2 300 2059 2274 2117; 2 241 2120 2272 2178; 2 241 2179 2030 2227">
+        <dg:chunk dg:structure="lim" dg:origin="2 300 2059 349 2117" dg:style="font-size: 1.25em">3.</dg:chunk> Die D( mensis Iulii, Capitulum incipiet cum celebratione missae de Spiritu Sancto. Suffragio lato de modo procedendi (<docset:ConstitutionsReference dg:origin="2 682 2120 1008 2178">LCO 417 , ç tr, 1</docset:ConstitutionsReference>) fratres capitulares, ante initium laboris commissionum, statuant de calendario (speciali modo de tempore sessionibus informalibus tribuendo), et de horario.</docset:Exhortation>
+    </dg:chunk>
+    <docset:Reflection dg:structure="p" dg:origin="2 386 2225 2275 2282; 2 242 2292 914 2340">Valde desiderabile est Capitulum exitum suum attingere possit die IV Augusti, in qua festum S.P.N. Dominici anticipata poterit.</docset:Reflection>
+    <dg:chunk dg:structure="p" dg:origin="2 244 2581 2274 2639; 2 309 2636 2271 2681; 2 308 2689 621 2727" dg:style="font-size: 0.75em">I Iis exceptis de quibus in LCO <dg:chunk dg:structure="span" xsi:type="decimal" dg:value="258" dg:origin="2 805 2596 896 2639">258 $</dg:chunk> I, scilicet: Romanæ S. Catharinæ Senensis, Neerlandiæ, S. Alberti magni Getmantæ superioris et Austriæ, Fratris Bartolomæi de las Casas in Brasilia, Annuntiationis BMV in Helvetia, S. Vincentii Ferrer in Cenlro-America.</dg:chunk>
+    <dg:chunk dg:structure="p" dg:origin="2 310 2728 2273 2774; 2 307 2779 2276 2821; 2 309 2828 1525 2867" dg:style="font-size: 0.75em">2 Scilicet: Hispaniæ, Tolosana, Franciæ, S. Domrrici in ltalia, Poloniæ, Hiberniæ, S. Iacobi in Mexico, S. Ludovici Bertrandi de Colombia, S. Ioseph in SFAS, SS. Nominis Iesu in SFAS, S. Alberti Magni in SFAS, Reginæ Martyrum in Viet-Nam, Philippinarum, S. Ioseph Opificis in Nigeria et Ghana, et Indiæ.</dg:chunk>
+    <dg:chunk dg:structure="p" dg:origin="2 307 2875 982 2915" dg:style="font-size: 0.75em">3 Nulla provincia has conditiones adimplet.</dg:chunk>
+    <dg:chunk dg:structure="p" dg:origin="2 309 2919 2273 2962; 2 306 2963 2275 3009; 2 306 3015 1653 3055" dg:style="font-size: 0.75em">4 Scilicet, tres delegati ex provincia Dominæ Nostræ de Rosario; et unus delegatus ex provinciis Hispaniæ" Franciæ, Poloniæ, Portugalliæ, S. Ioseph in SFAS, S. Dominici Canadensis, Assumptionis BMV Australiæ et Novæ Zelandíæ, Reginæ Mart),rum in Viet-Nam, et Vice-Provinciæ S. Thomæ Aquinatis in Belgio.</dg:chunk>
+    <dg:chunk dg:structure="p" dg:origin="2 307 3061 1735 3102" dg:style="font-size: 0.75em">5 In die convocationis, 89 fratres hoc modo assignati sunt; delegati eorum igitur sunt due.</dg:chunk>
+    <dg:chunk dg:structure="ol" dg:origin="3 243 418 2280 1940">
+      <docset:Exhortation dg:structure="li" dg:origin="3 319 418 2277 485; 3 246 485 2274 539; 3 246 545 1162 592">
+        <dg:chunk dg:structure="lim" dg:origin="3 319 418 375 485" dg:style="font-size: 1.5em">4.</dg:chunk> Sicut iam in præcedentibus Capitulis generalibus factum est, eo præsertim fine ut expensis parcatur, socios Priorum Provincialium et Diffinitorum, quatenus vocem non gaudeant, libenter dispensamus quominus ad Capitulum accedant.</docset:Exhortation>
+      <docset:Reflection dg:structure="li" dg:origin="3 320 645 2279 709; 3 245 714 1039 763">
+        <dg:chunk dg:structure="lim" dg:origin="3 320 645 374 709" dg:style="font-size: 1.5em">5.</dg:chunk> Secretarius generalis Capituli, ad normam <docset:ConstitutionsReference dg:origin="3 1243 656 1445 706">LCO 414</docset:ConstitutionsReference>, institutus est fr. Joseph Nco SIDINH, ex provincia Reginæ Martyrum in Vieûnam.</docset:Reflection>
+      <docset:Reflection dg:structure="li" dg:origin="3 327 819 2279 877; 3 245 886 430 928">
+        <dg:chunk dg:structure="lim" dg:origin="3 327 819 358 876" dg:style="font-size: 1.25em">6.</dg:chunk> Fratres capitulares uti valent lingua latina, anglica (English), gallica (français) aut hispanica (español).</docset:Reflection>
+      <docset:Exhortation dg:structure="li" dg:origin="3 327 988 2278 1051; 3 243 1048 2274 1107; 3 246 1095 2276 1163; 3 244 1163 2274 1212; 3 246 1215 379 1275">
+        <dg:chunk dg:structure="lim" dg:origin="3 327 988 374 1045" dg:style="font-size: 1.25em">7.</dg:chunk> Quorum est petitiones vel quæstiones Capitulo proponere (cf. LCO 415, $$ II et TII), ante diem IX mensis Ianuarii a.D. MI\D(D( (LCO 415, $ fV, 1o) et quidem forma in LCO præscripta (LCO,415, $ fV, 2) eas ad Curiam generalitiam mittang ita ut quam primum singulis vocalibus Capituli communicentur et Magister Ordinis opporLunas commissiones pro diversa materia instituat (LCO, 415, $ V,I).</docset:Exhortation>
+      <docset:Exhortation dg:structure="li" dg:origin="3 326 1325 2280 1382; 3 243 1390 1489 1435">
+        <dg:chunk dg:structure="lim" dg:origin="3 326 1325 357 1382" dg:style="font-size: 1.25em">8.</dg:chunk> Omnibus fratribus, monialibus, sororibus nostris et laicis commendamus ut preces pro bono exitu Capituli ad Deum fundant, nostræ liturgiæ facultatibus fruentes,</docset:Exhortation>
+      <dg:chunk dg:structure="li" dg:origin="3 388 1493 2278 1548; 3 417 1555 2276 1605; 3 416 1611 2269 1660; 3 416 1670 587 1715">
+        <dg:chunk dg:structure="lim" dg:origin="3 388 1493 406 1547" dg:style="font-size: 1.25em">-</dg:chunk> in missa conventuali: missæ pro variis necessitatibus ex Proprio Ordinis (Pro Capitulo vel Concilio, Pro Conventu spiritali vel pastorali) vel ex Missali Romano (Pro evangelizatione populorum); missæ votivæ (De Spiritu Sancto, De Sancto Patre nostro Dominico); orationes fidelium;</dg:chunk>
+      <dg:chunk dg:structure="li" dg:origin="3 389 1782 1773 1829">
+        <dg:chunk dg:structure="lim" dg:origin="3 389 1784 403 1826">-</dg:chunk> in officio divino'. intentio specialis in precibus ad Laudes et Vesperas;</dg:chunk>
+      <dg:chunk dg:structure="li" dg:origin="3 388 1894 988 1940">
+        <dg:chunk dg:structure="lim" dg:origin="3 388 1895 403 1939">-</dg:chunk> in orationís coadunationibus.</dg:chunk>
+    </dg:chunk>
+    <docset:Blessing dg:structure="p" dg:origin="3 386 2057 2278 2109; 3 240 2117 2037 2165" xml:id="blessing" dg:itemprop="signatoryOf" dg:href="#signatory">Valete in Domino. Peramanter benedictionem S. P. Dominici vobis impertimus, atque nos et socios nostros una cum cæteris Curiæ Generalitiæ membris vestris precibus commendamus.</docset:Blessing>
+    <docset:Valediction dg:structure="p" dg:origin="3 385 2224 2262 2278; 3 238 2285 1317 2333">Datum <docset:PlaceOfWriting dg:origin="3 535 2231 701 2276" dg:style="text-transform: uppercase">ROMÆ</docset:PlaceOfWriting>, ex Curia Generalitia, apud Sanctam Sabinam, die VII mensis novembris a. D MND(VItr in Festo Omnium Sanctorum Ordinis nostri.</docset:Valediction>
+    <docset:SignatoryOffice dg:structure="p" dg:origin="3 1358 2488 1801 2554; 3 1151 2560 1859 2681; 3 1181 2665 1217 2796; 3 1182 2665 1420 2883; 3 1092 2668 1119 2716; 3 325 2733 1015 2858; 3 1078 2738 1094 2795; 3 1114 2841 1123 2874" dg:style="font-size: 1.5em" xml:id="signatoryoffice" dg:itemprop="signatoryOf" dg:href="#signatory">l. ß^un. e¿(¿v'ef L. B"ut'o CanonÉ, O.P' t rrit ' :n¡¿.. "'Irð 1,,{ Magister Ordinis [ wl2WJ g 6)*,^-¡A^t^q* t</docset:SignatoryOffice>
+    <dg:chunk dg:structure="p" dg:origin="3 305 2845 1061 2897; 3 1176 2869 1382 2938; 3 591 2908 772 2950" dg:style="font-size: 1.25em">fr. Jean-Arieì Bluzr-SALn\AS, O.P. ,rr,, a secretis c¡nos$</dg:chunk>
+    <docset:ProtocolNumber dg:structure="p" dg:origin="3 1698 3013 2273 3055" dg:style="font-size: 0.75em">Prot. n. 50/18/71I Bien Hoa 2019</docset:ProtocolNumber>
+  </docset:LetterTitle>
+</dg:chunk>

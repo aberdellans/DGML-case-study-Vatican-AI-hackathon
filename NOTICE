@@ -1,0 +1,10 @@
+DGML case study: Letters of the Masters of the Order
+
+The code, the retrieval skill, and the documentation in this repository are
+licensed under the Apache License, Version 2.0. See LICENSE.
+
+The letters of the Masters of the Order of Preachers are not covered by that
+license. Their text appears in this repository, in DGML and in the files built
+from it, because the Order provided the letters for this pilot. No rights in
+their text are granted. This applies to the letters' text wherever it appears,
+which is mainly in letters/, try-it/For upload/, data/index/, and evaluation/.

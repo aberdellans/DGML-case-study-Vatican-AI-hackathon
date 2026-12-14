@@ -1,0 +1,170 @@
+# Letters of the Masters of the Order of Preachers (DGML corpus)
+
+> 98 letters by Masters of the Dominican Order, encoded in DGML (Document Graph Markup Language, https://github.com/dgml-io/dgml-spec) and split into 4470 citable passages.
+
+## How to read this corpus
+
+- Each letter is a DGML XML tree. Tags in the `docset:` namespace name what a piece of text is (a salutation, a Scripture reference, an exhortation). `dg:chunk` marks structure with no domain name.
+- `dg:value` holds a normalized value next to the printed text, for example an ISO date.
+- `dg:itemprop` and `dg:href` link one element to another by `xml:id`.
+- Every passage has an id `<file_id>:<seq>` and the source page numbers. Cite passages by id and page.
+- The full DGML keeps `dg:origin` page boxes for verification. The model copies drop them to save tokens.
+- Paraphrase the letters. Quote only short phrases. Name the letter, its Master, and its date.
+
+Namespaces: dg = http://dgml.io/ns/dg#, docset = http://dgml.io/catholic-digital-commons/LettersOfTheMastersOfTheOrder
+
+## Masters represented
+
+- Vincent de Couesnongle (1974-1983): 9 letters
+- Damian Byrne (1983-1992): 13 letters
+- Timothy Radcliffe (1992-2001): 13 letters
+- Carlos A. Azpiroz Costa (2001-2010): 14 letters
+- Bruno Cadoré (2010-2019): 21 letters
+- Gerard Francisco Timoner III (2019-): 28 letters
+
+## Letters
+
+- [ehapmv0ph9zy] undated, Vincent de Couesnongle: Who are my Cumans (2 pp., en)
+- [cvqae3azr1ll] 1975, Vincent de Couesnongle: Some Aspects of Dominican Life (2 pp., en)
+- [qhzz85l7wi3j] 1975-01-06, Vincent de Couesnongle: Confidence in the Future (6 pp., en)
+- [1o7rye43kw4d] 1975-09, Vincent de Couesnongle: The Social Message Of John Macias (3 pp., en)
+- [yr5dsssh7yk7] 1976-04-23, Vincent de Couesnongle: How Young People are to be Received and Trained in our Commun (8 pp., en)
+- [8pdc5sfncfcr] 1976-05, Vincent de Couesnongle: The Rosary Apostolate (2 pp., en)
+- [pagmhb3bynr5] 1978-09, Vincent de Couesnongle: A plea for Itinerant Preaching (3 pp., en)
+- [btaq3iwondn2] 1980, Vincent de Couesnongle: Authority Promoting Fraternal Unity as the Universal Mission (4 pp., en)
+- [j2eahncf7qer] 1982-06-30, Vincent de Couesnongle: The Contemplative Dimension of our Dominican Life (8 pp., en)
+- [cn87siaq4zjq] 1984-09, Damian Byrne: On the 750th Anniversary of the Canonization of St. Dom (3 pp., en)
+- [a25e2ewmc5nx] 1985-09, Damian Byrne: The Rosary (4 pp., en)
+- [436zjf2863az] 1987-09, Damian Byrne: Pre-Novitiate Formation (4 pp., en)
+- [3mw35j6l0iok] 1987-11, Damian Byrne: The Laity and the Mission of the Order (4 pp., en)
+- [40jos27rfva6] 1988-10, Damian Byrne: The Challenge of Evangelization Today (7 pp., en)
+- [rwon7eixwbf2] 1988-11, Damian Byrne: On Common Life (6 pp., en)
+- [q8uuphcycszm] 1989-09, Damian Byrne: The Ministry of Preaching (5 pp., en)
+- [bjj8ovqqptrb] 1990-05, Damian Byrne: First Assignations (4 pp., en)
+- [x9c39znmx5uu] 1990-11, Damian Byrne: In Mission Together (6 pp., en)
+- [o8q3bpy6hwaa] 1991-05, Damian Byrne: Letter from The M.O. On Collaboration In The Dominican Family. May 1991 (4 pp., en)
+- [msdsheffb95z] 1991-05-25, Damian Byrne: The Role of Study in the Order (6 pp., en)
+- [052azooeyj03] 1992-05, Damian Byrne: Letter to the Order s Contemplative Nuns (16 pp., en)
+- [45j1t3w87wkj] 1992-12-04, Damian Byrne: Letter on Formation (7 pp., en)
+- [whilj0johwkv] 1994-06, Timothy Radcliffe: Jurassic Park and the Last Supper (9 pp., en)
+- [jdklbjyqlbvx] 1995-11-21, Timothy Radcliffe: The Wellspring of Hope - Study and the Annunciation (12 pp., en)
+- [ud6ntosten5n] 1996-08-08, Timothy Radcliffe: The Identity of Religious Today (9 pp., en)
+- [lsdno9v8guzq] 1998-02-25, Timothy Radcliffe: The Promise of Life (18 pp., en)
+- [6c18mvpmbvpv] 1998-10, Timothy Radcliffe: The Bear and the Nun What is the Sense of Religious Life Today (9 pp., en)
+- [l9wjs49fzqil] 1998-10, Timothy Radcliffe: The Rosary (7 pp., en)
+- [nb8628382469] 1999, Timothy Radcliffe: Letter to our brothers and sisters in initial formation (12 pp., en)
+- [jfffn2wr4s33] 2000, Timothy Radcliffe: St Catherine of Siena (1347-1380) Patroness of Europe (3 pp., en)
+- [8rvh8qewcu0f] 2000, Timothy Radcliffe: The Mission of the Dominican Family (9 pp., en)
+- [8ny57z1lkj9c] 2000-09, Timothy Radcliffe: The throne of God (8 pp., en)
+- [3lb1xsow1uof] 2001, Timothy Radcliffe: A Contemplative Life (13 pp., en)
+- [dm2ie9ro6lvj] 2001-06-30, Timothy Radcliffe: The Parable of the Good Samaritan (5 pp., en)
+- [qn3mei55a3kl] 2002, Timothy Radcliffe: Mission to a Runaway World Future Citizens of the Kingdom (9 pp., en)
+- [vpxaazdbykrx] 2002-11-07, Carlos A. Azpiroz Costa: Proclaiming the Gospel in the Order of Preachers (6 pp., en)
+- [2y7s6yr6b2vz] 2003-05-24, Carlos A. Azpiroz Costa: Letter on Itinerancy (26 pp., en)
+- [oxvk2womc2pl] 2006, Carlos A. Azpiroz Costa: Sainte-Marie de Prouilhe, 800y of Dom Hist (2 pp., en)
+- [i098vor32ki1] 2006-04-29, Carlos A. Azpiroz Costa: Let us walk faithful to the love we had at first (3 pp., en)
+- [o9gmw2x91usy] 2008, Carlos A. Azpiroz Costa: Message of the Master (Advent 2008) (3 pp., en)
+- [fj1h4wkqzoxx] 2008-01-01, Carlos A. Azpiroz Costa: Letter on the Rosary (Jan. 2008) (5 pp., en)
+- [dhg0qarfmt92] 2008-10-07, Carlos A. Azpiroz Costa: Synod of Bishops: Intervention of 3rd General Congregation, 7‐X‐2008 (1 pp., en)
+- [gliktuhedw0o] 2009-02-25, Carlos A. Azpiroz Costa: Letter of the Master to Pope Benedict XVI (1 pp., en)
+- [m40isron8waw] 2009-05-24, Carlos A. Azpiroz Costa: Decree of Erection of the Vice-Prov. of St.Aug. in W Afr (3 pp., en)
+- [you-are-all-brothers] 2009-08-08, Carlos A. Azpiroz Costa: Letter to the brothers of the Order of Preachers (15 pp., en)
+- [btlhr2mxx1u4] 2009-11-04, Carlos A. Azpiroz Costa: Letter of the Master 50y of Dom presence in India (3 pp., en)
+- [wohrwju0dhfd] 2009-11-29, Carlos A. Azpiroz Costa: A message for Christmas and the New Year 2010 (8 pp., en)
+- [0qxdp31ozzgj] 2010-02-11, Carlos A. Azpiroz Costa: Evangelization of those close to us a Grace, Rosary Teams (4 pp., en)
+- [pk60vwqfbc0z] 2010-08-28, Carlos A. Azpiroz Costa: Intent upon God in oneness of mind and heart (5 pp., en)
+- [2acpngeepzzj] 2010-11-25, Bruno Cadoré: FRATRES ORDINIS PREDICATORUM CURIA GENERALITIA (1 pp., en)
+- [qzt4tog9hxst] 2010-12-24, Bruno Cadoré: The Master of the Order’s homily on Christmas Eve - 2010 (2 pp., en)
+- [j0kxxc7n4w4z] undated, Bruno Cadoré: The Master’s address on the opening of a museum in Santa Sabina (1 pp., en)
+- [mhvm35cnmbce] 2011-01-12, Bruno Cadoré: Homily on the occasion of the Master’s visit to Soriano Calabro (2 pp., en)
+- [2qzme7k4hjul] 2011-04-20, Bruno Cadoré: An Easter meditation (2 pp., en)
+- [30i65zxcti0a] 2012-01-13, Bruno Cadoré: Dominican women and evangelisation (4 pp., en)
+- [xhasduel7j1l] 2012-05-31, Bruno Cadoré: MO Letter on the Liturgical Celebration of the Hours (5 pp., en)
+- [k4xbwjc88ags] 2012-11-07, Bruno Cadoré: Dominican Family Day - 7 November (1 pp., en)
+- [ajwas6rrm2yn] 2013-02, Bruno Cadoré: Mary Contemplation and Preaching of the Word (3 pp., en)
+- [nzjcv9i6v43g] 2013-02-22, Bruno Cadoré: The Dominican Laity and Preaching (7 pp., en)
+- [k402ny03c975] 2014-05-24, Bruno Cadoré: Mendicants and being in solidarity with others (8 pp., en)
+- [wnq2t5tx0v5x] 2015-02-23, Bruno Cadoré: Dominic Government, Spirituality and Freedom (7 pp., en)
+- [kduv13aeoz7w] 2015-05-31, Bruno Cadoré: Letter on the Liturgical Celebration of the Hours (5 pp., en)
+- [qoildfyra1jq] 2015-09-21, Bruno Cadoré: From the Propositum conventual project of apostolic life (12 pp., en)
+- [o8xpyphjg6we] 2015-09-21, Bruno Cadoré: On the Opening of the Jubilee (5 pp., en)
+- [d9aufa1roxw3] 2016-01-01, Bruno Cadoré: Letter for the Jubilee year of the Order of Preachers (4 pp., en)
+- [howlkuu8vefl] 2017-03-25, Bruno Cadoré: Sent to preach the gospel after the Congress for the mission (9 pp., en)
+- [7auywvhmkbcv] 2017-06-20, Bruno Cadoré: Letter of invitation to engage in the preparatory dynamic of the Synod convened by Pope Francis on the theme «young people,the faith and vocational discernments (4 pp., en)
+- [sbbrj12u4wdh] 2018-08-06, Bruno Cadoré: The holiness of Dominic, a light for the Order of Preachers (9 pp., en)
+- [1wegdnz6uko5] 2018-11-09, Bruno Cadoré: Litterae Convocationis Ad Capitulum Generale Bien Hoa (3 pp., la)
+- [32teuz8e1p5k] 2019-03-26, Bruno Cadoré: Letter to the Dominican Family Fr Bruno Cadoré (7 pp., en)
+- [7l2w1km24vbn] 2019-12-22, Gerard Francisco Timoner III: Christmas Message 2019 (2 pp., en)
+- [uumzolggee1d] 2020, Gerard Francisco Timoner III: EASTER Master of the Order (20 pp., es, fr, en)
+- [dn8ob9y1lfp1] 2020-03-15, Gerard Francisco Timoner III: Letter to the Dominican Family - Communion and COVID 19 (2 pp., en)
+- [1svnm1c8kzpx] 2020-08-08, Gerard Francisco Timoner III: SOLLEMNITAS S.P. DOMINICI (6 pp., es, fr, en)
+- [i4t4spxr0p2y] 2020-12-21, Gerard Francisco Timoner III: CHRISTMAS LETTER Master of the Order (7 pp., fr, en, es)
+- [b9p2ojsset6r] 2021-04-24, Gerard Francisco Timoner III: LETTER MO Margaret of Città di Castello with Biography (10 pp., en, it, es, fr)
+- [jidjnxhc8ul7] 2021-05-13, Gerard Francisco Timoner III: In Commemoration of the 8th Centenary of the First General Chapters of the Order (12 pp., en)
+- [ik6yrc7m564z] 2021-11-03, Gerard Francisco Timoner III: LITTERAE CONVOCATIONIS AD PROXIMUM CAPITULUM GENERALE (Tultenango) (2 pp., en, la)
+- [drdf51zirz69] 2022-03-02, Gerard Francisco Timoner III: MO Call to Prayer for Peace (1 pp., en)
+- [mx7e9lri4h4p] 2023-01-25, Gerard Francisco Timoner III: Jubilee St. Thomas Aquinas (1 pp., en)
+- [ps7ue41h3n5p] 2023-02-25, Gerard Francisco Timoner III: Letter MO IDYM 2023 (2 pp., en)
+- [rquz0rjzz9u8] 2023-09-01, Gerard Francisco Timoner III: Letter on the Dominican Month of Peace 2023 (2 pp., en, es)
+- [8w63qxniensn] 2024, Gerard Francisco Timoner III: Christmas Card from the MO to the whole Order (1 pp., fr, es, en)
+- [oejpze324v0u] 2024-06-13, Gerard Francisco Timoner III: Message to Vocation Promoters (2 pp., fr, es, en)
+- [4k89a0mkdnnt] 2024-09-01, Gerard Francisco Timoner III: Publication-Letter-Dominican-Month-for-Peace.Haiti (2 pp., en)
+- [uaxkj9yr7bqk] 2024-10-08, Gerard Francisco Timoner III: MO Letter to the Order Eucharist Source and Paradigm of Synodality (9 pp., en)
+- [2gfly1yt44a2] 2024-10-23, Gerard Francisco Timoner III: MO Letter Prayer for Vocations (1 pp., en)
+- [cf4ethp32ll8] 2024-11-08, Gerard Francisco Timoner III: Litteræ convocationis Capitulum Generale Krakow 2025 (2 pp., la)
+- [lt77kgxui2z7] 2024-11-21, Gerard Francisco Timoner III: Letter-to-the-Order-on-the-Canonization-of- Pier-Giorgio-Frassati (1 pp., en)
+- [sy9g86pjfn4n] 2024-11-21, Gerard Francisco Timoner III: Lettera-del-Maestro-dell-Ordine-sulla-canonizzazione-di-Pier-Giorgio-Frassati (1 pp., it)
+- [yu82jusre56b] 2025-05-08, Gerard Francisco Timoner III: Relatio MO Krakow 2025 (27 pp., en)
+- [wldv50pv9vax] 2025-05-20, Gerard Francisco Timoner III: Invitation to Preach the Gospel in the Amazon (7 pp., en)
+- [k0qtl962wupo] 2025-05-24, Gerard Francisco Timoner III: Letter to the Order Propositum Ordinis and the Publics of our Preaching (10 pp., en)
+- [k9l7qs803okw] 2025-08-02, Gerard Francisco Timoner III: Letter to the Dominican Family endorsing the study on Cooperator Brother (25 pp., en)
+- [i8iymuzcold4] 2025-09-01, Gerard Francisco Timoner III: Dominican Month for Peace Letter of the MO (2 pp., en)
+- [9z1d5ifd5cpw] 2025-10-19, Gerard Francisco Timoner III: Letters to the Order (1 pp., en)
+- [eb9zaoi9sff8] 2025-11-04, Gerard Francisco Timoner III: MO s letter In memoriam Card. Duka s death (2 pp., en)
+- [fjtnz4ag5gb7] 2026, Gerard Francisco Timoner III: EN Letter to the Order As Fishers and Shepherds Dominican Journey to Pentecost 2033 (21 pp., en)
+
+## Vocabulary (most used concepts)
+
+- `docset:Reflection` (2004 uses in 94 letters): An ordinary body paragraph of the author's own teaching, reflection, or argument, when it is not an introduction, conclusion, exhortation, anecdote, historical narrative, or prayer
+- `docset:PersonReference` (483 uses in 71 letters): A named person who is not a saint or blessed, such as a pope, theologian, writer, or friar
+- `docset:Footnote` (434 uses in 35 letters): A note printed at the foot of a page or the end of the letter
+- `docset:ScriptureReference` (422 uses in 63 letters): A citation of a biblical book, chapter, and verse, such as Lk 1:38
+- `docset:DominicanSourceQuotation` (421 uses in 66 letters): Words quoted from a Dominican source: the Constitutions, the Acts of a General Chapter, or a Dominican saint, friar, nun, or theologian, such as Jordan of Saxony, Catherine of Siena, or Yves Congar
+- `docset:SaintOrBlessed` (339 uses in 66 letters): A saint or blessed named in the letter, such as Saint Dominic or Saint Catherine of Siena
+- `docset:PlaceMentioned` (331 uses in 66 letters): A city, country, region, or site the letter talks about, such as Rwanda, Calcutta, or Fanjeaux. Not the place where the letter was written
+- `docset:Exhortation` (300 uses in 78 letters): A direct call to the readers to act, change, or persevere
+- `docset:ScriptureQuotation` (282 uses in 57 letters): Words of Sacred Scripture quoted in the letter
+- `docset:HistoricalNarrative` (277 uses in 65 letters): A passage that recounts the history of the Order, the Church, or a person, such as how Saint Dominic founded the first community
+- `docset:MentionedDate` (257 uses in 69 letters): A date or year the body of the letter talks about, such as the year of an event or a General Chapter. Not the letter's own date
+- `docset:GeneralChapterReference` (179 uses in 37 letters): A reference to a General Chapter of the Order or its Acts, named by its place and usually its year, including a citation of its Acts by number, such as Bogota 2007, the Chapter of Providence, or Oakland 109. Not a city or house mentioned for another reason
+- `docset:Anecdote` (178 uses in 38 letters): A short story from the author's own experience or a particular encounter, such as a visit to a community or a conversation with a brother
+- `docset:Introduction` (176 uses in 92 letters): The opening part of the letter that states its occasion and purpose
+- `docset:OtherAuthorQuotation` (176 uses in 45 letters): Words quoted from an author who is not Scripture, the Magisterium, or a Dominican, such as a Church Father, a non-Dominican theologian, a leader of another Church, a poet, or a novelist
+- `docset:ChurchDocumentReference` (160 uses in 48 letters): A citation of a papal, conciliar, synodal, or curial document, often with a paragraph number, including abbreviated forms, such as Evangelii Nuntiandi 41, E.N. 41, LG 12, or GS 22. Not the Acts of a General Chapter
+- `docset:ConstitutionsReference` (141 uses in 35 letters): A citation of the Book of Constitutions and Ordinations of the Order of Preachers, usually LCO with a number
+- `docset:MagisterialQuotation` (133 uses in 41 letters): Words quoted from the Magisterium of the Catholic Church only: a pope, an ecumenical council, a synod of bishops, a Vatican dicastery or congregation, or a Catholic bishop or bishops' conference teaching as such. Never a Church Father, theologian, Dominican, writer, leader of another Church, or other author
+- `docset:Conclusion` (130 uses in 80 letters): The closing part of the letter that draws its themes together before the valediction
+- `docset:Signatory` (92 uses in 87 letters): The name of the Master of the Order who signs the letter, as printed
+- `docset:LetterDate` (86 uses in 80 letters): The date of the letter itself, printed at its head or beside the signature. Never a date the body of the letter talks about
+- `docset:ReflectionQuestion` (82 uses in 24 letters): A question the letter puts to its readers for reflection or community discussion, often in a list
+- `docset:DominicanHouseOrEntity` (62 uses in 27 letters): A convent, monastery, province, vicariate, or other entity of the Order named in the letter
+- `docset:SignatoryOffice` (56 uses in 53 letters): The office the signer holds, such as Master of the Order or Prior Provincial
+- `docset:Salutation` (53 uses in 45 letters): The opening greeting to the readers, such as Dear Brothers and Sisters
+- `docset:PlaceOfWriting` (52 uses in 50 letters): Only the place where the letter itself was written or signed, printed beside its date, such as Santa Sabina, Rome. Never a place the letter talks about
+- `docset:Prayer` (46 uses in 16 letters): The text of a prayer offered or proposed in the letter
+- `docset:ProtocolNumber` (39 uses in 39 letters): The protocol number the General Curia assigned to the letter, such as Prot. 50/24/443
+- `docset:ThematicSection` (39 uses in 7 letters): A major division of the letter under its own heading: the heading and everything below it until the next heading of the same level
+- `docset:Valediction` (35 uses in 35 letters): The closing phrase before the signature, such as Your brother in Saint Dominic
+- `docset:WebReference` (34 uses in 20 letters): A web address cited in the letter
+- `docset:Addressees` (33 uses in 29 letters): The people the letter is addressed to, such as the whole Order, the Dominican Family, the nuns, the laity, or brothers in formation
+- `docset:AnniversaryOrJubilee` (31 uses in 19 letters): A centenary, jubilee, or anniversary the letter marks or mentions
+- `docset:UnattributedQuotation` (26 uses in 16 letters): Words quoted in the letter when neither the text nor its footnotes say whose they are
+- `docset:Blessing` (23 uses in 18 letters): A blessing the author gives to the readers
+- `docset:LetterTitle` (8 uses in 8 letters): The title of the letter as printed at its head
+
+## Querying
+
+- Full-text search: `python3 src/letters/query.py search "study and preaching"`
+- Context pack for any LLM: `python3 src/letters/query.py context "question"`
+- Structured lookup: `python3 src/letters/query.py concept ScriptureReference`
+- Ask Claude with citations: `python3 src/letters/query.py ask "question"`

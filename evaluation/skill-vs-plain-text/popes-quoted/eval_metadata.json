@@ -1,0 +1,5 @@
+{"eval_name": "popes-quoted",
+ "prompt": "Which popes do the Masters of the Order quote in their letters, and on what subjects? Give me a list with a citation for each.",
+ "assertions": ["The answer names at least 7 of the 10 popes whose words the letters quote.",
+  "Every quotation given appears word for word in the letters.",
+  "Every pope listed has a citation with a page number."]}

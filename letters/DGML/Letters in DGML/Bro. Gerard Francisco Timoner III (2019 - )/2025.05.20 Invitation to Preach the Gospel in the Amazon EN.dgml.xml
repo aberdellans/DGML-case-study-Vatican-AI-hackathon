@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dg:chunk xmlns:dg="http://dgml.io/ns/dg#" xmlns:docset="http://dgml.io/catholic-digital-commons/LettersOfTheMastersOfTheOrder" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" dg:origin="1 284 889 2198 3335; 2 284 303 2198 3040; 3 284 303 2208 1887; 4 284 982 2198 3041; 5 284 303 2198 3335; 6 285 416 2116 3060; 7 284 483 2198 3012">
+  <docset:LetterTitle dg:structure="section" dg:origin="1 284 889 2198 3335; 2 284 303 2198 3040; 3 284 303 2208 1887">
+    <dg:chunk dg:structure="header" dg:origin="1 784 889 1697 933" dg:style="font-weight: bold">Invitation to Preach the Gospel in the Amazon</dg:chunk>
+    <docset:Addressees dg:structure="p" dg:origin="1 739 953 1743 997" dg:style="font-weight: bold; font-style: italic">Letter to the Provinces and Vice-Provinces of the Order</docset:Addressees>
+    <dg:chunk dg:structure="p" dg:origin="1 1720 1077 2198 1180">
+      <docset:LetterDate xsi:type="date" dg:value="2025-05-20" dg:origin="1 1999 1077 2198 1115" dg:style="font-style: italic; font-size: 0.75em">20 May 2025</docset:LetterDate>
+      <docset:ProtocolNumber dg:origin="1 1720 1147 2197 1180" dg:style="font-style: italic; font-size: 0.75em">Prot. n. 50/25/081 Mission_Amazon</docset:ProtocolNumber>
+    </dg:chunk>
+    <docset:Salutation dg:structure="p" dg:origin="1 284 1262 551 1306">Dear Brothers,</docset:Salutation>
+    <docset:HistoricalNarrative dg:structure="p" dg:origin="1 284 1388 2198 1432; 1 284 1452 2197 1496; 1 284 1515 2198 1559; 1 284 1578 2198 1622; 1 284 1641 2197 1685; 1 284 1705 1671 1749">The Holy See entrusted to our Order the Apostolic Vicariate of Puerto Maldonado in the Peruvian Amazon more than a hundred years ago. In <docset:MentionedDate xsi:type="gYear" dg:value="1906" dg:origin="1 1200 1452 1298 1496">1906</docset:MentionedDate>, <docset:SaintOrBlessed dg:origin="1 1323 1452 2009 1496" dg:style="font-weight: bold">Blessed Hyacinthe-Marie Cormier</docset:SaintOrBlessed> gave the responsibility for this mission to the <docset:DominicanHouseOrEntity dg:origin="1 945 1515 1277 1559">Province of Spain</docset:DominicanHouseOrEntity>. In order to carry out the commission, the province established the <docset:DominicanHouseOrEntity dg:origin="1 567 1578 1342 1622">Regional Vicariate of Santa Rosa de Lima</docset:DominicanHouseOrEntity>. In <docset:MentionedDate xsi:type="gYear" dg:value="2017" dg:origin="1 1417 1578 1516 1622">2017</docset:MentionedDate>, as a result of the restructuring of the Order launched in <docset:MentionedDate xsi:type="gYear" dg:value="2010" dg:origin="1 658 1641 757 1685">2010</docset:MentionedDate>, the Order suppressed the <docset:DominicanHouseOrEntity dg:origin="1 1276 1641 1841 1685">Vicariate of St. Rose of Lima</docset:DominicanHouseOrEntity> and entrusted the communities in the Amazon to the <docset:DominicanHouseOrEntity dg:origin="1 939 1705 1671 1749">Province of St. John the Baptist of Peru</docset:DominicanHouseOrEntity>.</docset:HistoricalNarrative>
+    <docset:Reflection dg:structure="p" dg:origin="1 284 1817 2198 1861; 1 284 1880 2197 1924; 1 284 1943 2198 1987; 1 284 2007 2197 2051; 1 284 2070 2197 2114; 1 284 2134 1976 2178">For more than a hundred years, the Order has been a beacon of hope and transformation in the Amazon region, inspired by the commission “to preach the Gospel to all nations” <docset:ScriptureReference dg:origin="1 1596 1880 1843 1924">(Mark 16:15)</docset:ScriptureReference>. Since its inception, it has infused these principles, promoting the integral development of people and strengthening the spiritual life of native communities. With an unwavering commitment to the education and well-being of the most vulnerable, the Order has worked tirelessly to improve their faith and quality of life, always respecting the cultural richness and natural environment that surrounds these communities.</docset:Reflection>
+    <docset:MagisterialQuotation dg:structure="p" dg:origin="1 284 2246 2198 2290; 1 284 2309 2198 2353; 1 284 2372 2197 2416; 1 284 2435 2198 2479; 1 284 2498 2197 2542; 1 284 2563 1672 2607">Two years after making an unprecedented Apostolic Visit to Puerto Maldonado, Pope Francis reminded us that the peoples of the Amazon "... have the right to the proclamation of the Gospel, especially to that first proclamation which is called kerygma and which "is the main proclamation, the one that must always be heard again in various ways and that which must always be proclaimed again in one way or another" It is the proclamation of a God who loves every human being infinitely, who has fully manifested that love in Christ crucified for us and risen in our lives" <docset:ChurchDocumentReference dg:origin="1 1247 2563 1672 2607" dg:style="font-style: italic">(Querida Amazonia 64)</docset:ChurchDocumentReference>.</docset:MagisterialQuotation>
+    <docset:Reflection dg:structure="p" dg:origin="1 284 2675 2198 2719; 1 284 2738 2198 2782; 1 284 2795 2197 2845; 1 284 2864 2197 2908; 1 284 2927 2197 2971; 1 284 2991 1275 3035">Pope Leo XIV, aware of the ecclesial reality in Peru as a missionary, and then as bishop of Chiclayo, will continue, as Pope Francis did, to promote a Church in the Amazon with an Amazonian face in line with the principles established in the Synod. The Holy Father, in his first message after his election on the <docset:MentionedDate dg:origin="1 2149 2795 2197 2845; 1 284 2864 417 2908" dg:style="font-size: 0.75em">8th of May</docset:MentionedDate> expressed his missionary commitment: “<docset:MagisterialQuotation>to walk together with you as a Church, united, ever pursuing peace and justice, ever seeking to act as men and women faithful to Jesus Christ, in order to proclaim the Gospel without fear, to be missionaries</docset:MagisterialQuotation>”.</docset:Reflection>
+    <dg:chunk dg:structure="table" dg:origin="1 284 3212 2195 3335">
+      <dg:chunk dg:structure="tr" dg:origin="1 284 3212 1019 3252">
+        <dg:chunk dg:structure="td" dg:origin="1 284 3212 495 3252">+39 06 5794 0</dg:chunk>
+        <dg:chunk dg:structure="td" dg:origin="1 566 3212 1019 3252">555 [email removed]</dg:chunk>
+      </dg:chunk>
+      <dg:chunk dg:structure="tr" dg:origin="1 284 3293 2195 3335">
+        <dg:chunk dg:structure="td" dg:origin="1 284 3293 1263 3333">Convento S. Sabina Piazza Pietro d'Illiria, 1 00153 Rome Italy</dg:chunk>
+        <docset:WebReference dg:structure="td" dg:origin="1 1987 3293 2195 3335">www.op.org</docset:WebReference>
+      </dg:chunk>
+    </dg:chunk>
+    <docset:ThematicSection dg:structure="section" dg:origin="2 284 303 2198 1092">
+      <dg:chunk dg:structure="header" dg:origin="2 284 303 2198 347; 2 284 367 466 411" dg:style="font-weight: bold">The Order’s mission in the Amazon is currently at risk due to a lack of human and material resources</dg:chunk>
+      <docset:HistoricalNarrative dg:structure="p" dg:origin="2 284 479 2197 523; 2 284 542 2197 586; 2 284 605 2197 649; 2 284 668 2197 712; 2 284 731 2197 775; 2 284 794 2198 838; 2 284 858 2197 902; 2 284 921 2198 965; 2 284 984 2197 1028; 2 284 1048 1890 1092" xml:id="historicalnarrative" dg:itemprop="references" dg:href="#reflection">In order to continue this important mission, the General Chapter of Tultenango <docset:GeneralChapterReference dg:origin="2 1755 479 2150 523">(ACG 2022, 141-143)</docset:GeneralChapterReference>, in continuity with the General Chapter of Biên Hòa, has exhorted the entire Order to collaborate with human and financial resources; and entrusted the Socius for Apostolic Life and the Socius for Latin America and the Caribbean to help promote the Order's mission in the Amazon. The socii visited the communities within the mission territory and promoted the first Amazonian Missions Meeting in Puerto Maldonado, with the active participation of the bishop of Puerto Maldonado, the provincial of the <docset:DominicanHouseOrEntity dg:origin="2 1791 794 2198 838; 2 284 858 612 902" xml:id="dominicanhouseorentity">Province of San Juan Bautista del Perú</docset:DominicanHouseOrEntity>, and members of the Dominican Family involved in the missionary territory and the Latin American region. This meeting resulted in a project with a vision until 2030, when we hope that, with the participation of the Dominican Family, we will have reinforced the missionary presence of the Order in the Amazon and strengthened the local church of the Apostolic Vicariate of Puerto Maldonado.</docset:HistoricalNarrative>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="2 284 1161 2198 1873">
+      <dg:chunk dg:structure="header" dg:origin="2 284 1161 1589 1205" dg:style="font-weight: bold">The support of the entire Order is necessary to develop the mission</dg:chunk>
+      <docset:Exhortation dg:structure="p" dg:origin="2 284 1273 2197 1317; 2 284 1336 2197 1380; 2 284 1399 2198 1443; 2 284 1463 2197 1507; 2 284 1527 2197 1571">To our brothers of the Latin American and Caribbean region, organized through CIDALC - the collaborative organization of all the entities, I ask you to find concrete ways to support the project presented. As members of CIDALC, you have proven capable of carrying out common projects e.g., formation. I am confident that you will find creative and effective ways on how to respond to this call to preach in the Amazon, even in promoting the collaboration of brothers from other regions of the Order.</docset:Exhortation>
+      <docset:Exhortation dg:structure="p" dg:origin="2 284 1639 2197 1683; 2 284 1702 2197 1746; 2 284 1765 2198 1809; 2 284 1829 930 1873">To our brothers in the regions of Europe-Canada, Asia Pacific, Africa, and the United States of America, I invite you to consider the mission of the Order in the Peruvian Amazon. I ask the regional socii to promote the attached project for the preaching of the Gospel in the Amazon to all the brothers and members of the Dominican family.</docset:Exhortation>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="2 284 1941 2198 3040; 3 284 303 2208 1887">
+      <dg:chunk dg:structure="header" dg:origin="2 284 1941 1568 1985" dg:style="font-weight: bold">The specific support we hope to find in the Order for this mission</dg:chunk>
+      <docset:ThematicSection dg:structure="section" dg:origin="2 284 2062 2198 2611">
+        <dg:chunk dg:structure="header" dg:origin="2 359 2062 729 2106">
+          <dg:chunk dg:structure="lim" dg:origin="2 359 2062 382 2106">1.</dg:chunk> Human resources</dg:chunk>
+        <docset:Reflection dg:structure="p" dg:origin="2 284 2188 2198 2232; 2 284 2251 2197 2295; 2 284 2314 2198 2358; 2 284 2377 2198 2421; 2 284 2440 2197 2484; 2 284 2503 2197 2547; 2 284 2567 443 2611">The Order has charted a clear path with a project that has a well-defined vision until the year 2030. This vision focuses on the consolidation of the local church in the Apostolic Vicariate of Puerto Maldonado, on the strengthening of native communities, through evangelization, education, sustainable development and the care of creation. The presence of missionaries and volunteers will be key to achieving the objectives set. With an eye to the future, we remain committed to training local leaders, preserving natural resources, and respecting their rich cultural diversity, to ensure a legacy of hope and life for generations to come.</docset:Reflection>
+      </docset:ThematicSection>
+      <docset:ThematicSection dg:structure="section" dg:origin="2 284 2687 2198 3040; 3 284 303 2208 1887">
+        <dg:chunk dg:structure="header" dg:origin="2 359 2687 763 2731">
+          <dg:chunk dg:structure="lim" dg:origin="2 359 2687 388 2731">2.</dg:chunk> Economic resources</dg:chunk>
+        <docset:Exhortation dg:structure="p" dg:origin="2 284 2807 2198 2851; 2 284 2870 2197 2914; 2 284 2933 2197 2977; 2 284 2996 2197 3040; 3 284 303 2197 347; 3 284 366 1528 410">While the Order makes a special call for sending volunteers to serve directly in the missions, we also recognize that not everyone can participate in this way. For this reason, we extend the invitation to those who wish to join the mission from other fronts, to consider supporting this project with economic resources. Their contribution will be instrumental in ensuring that the mission continues to thrive by funding educational programs, such as boarding schools, seminary, radio stations, transportation expenses for volunteer, and health care for all missionary personnel.</docset:Exhortation>
+        <docset:Reflection dg:structure="p" dg:origin="3 284 492 2198 536; 3 284 555 2197 599; 3 284 618 1322 662" xml:id="reflection-2" dg:itemprop="governedBy" dg:href="#dominicanhouseorentity">Financial and other forms of donations will be handled by the Province of San Juan Bautista del Perú. In the spirit of co-responsibility and transparency, a report on how the funds are used to advance the mission will be sent to donors and benefactors on a regular basis.</docset:Reflection>
+        <docset:Reflection dg:structure="p" dg:origin="3 284 744 2198 788; 3 284 808 2198 852; 3 284 871 2107 915" xml:id="reflection">Attached is the document “Preaching Project in the Peruvian Amazon”, product of the collaboration among the representatives of our General Curia in Rome, the Apostolic Vicar of Puerto Maldonado, the Province of St. John the Baptist of Peru and some members of the Dominican Family in the region.</docset:Reflection>
+        <docset:Conclusion dg:structure="p" dg:origin="3 284 997 2198 1041; 3 284 1060 2197 1104; 3 284 1123 2198 1167; 3 284 1186 2197 1230; 3 284 1249 2197 1293; 3 284 1313 616 1357">I would like to express in advance my gratitude to you for listening to this urgent call and for your generous commitment, both in sending human resources and in providing financial resources. The people of the Amazon cry out for our help. And let us remember that one of our confreres who responded to the call for missionaries in the Amazon was the Servant of God fray <docset:PersonReference dg:origin="3 1593 1186 2056 1230" dg:style="font-weight: bold">José Álvarez Fernández</docset:PersonReference>, OP (<docset:MentionedDate dg:origin="3 2154 1186 2197 1230; 3 284 1249 811 1293">16 May 1890 – 19 October 1970</docset:MentionedDate>), the Apaktone, whom the people deeply esteem for his dedication, pastoral zeal, and holiness.</docset:Conclusion>
+        <docset:Valediction dg:structure="p" dg:origin="3 1663 1565 2197 1609">Your brother in St. Dominic,</docset:Valediction>
+        <dg:chunk dg:structure="p" dg:origin="3 1569 1785 2208 1887">
+          <docset:Signatory dg:origin="3 1569 1785 2198 1829">Fr. Gerard Francisco Timoner III, OP</docset:Signatory>
+          <docset:SignatoryOffice dg:origin="3 1860 1843 2208 1887">Master of the Order</docset:SignatoryOffice>
+        </dg:chunk>
+      </docset:ThematicSection>
+    </docset:ThematicSection>
+  </docset:LetterTitle>
+  <docset:ThematicSection dg:structure="section" dg:origin="4 284 982 2198 3041; 5 284 303 2198 3335; 6 285 416 2116 3060; 7 284 483 2198 3012">
+    <dg:chunk dg:structure="header" dg:origin="4 690 982 1792 1026" dg:style="font-weight: bold; text-transform: uppercase">PREACHING PROJECT IN THE PERUVIAN AMAZON</dg:chunk>
+    <docset:ThematicSection dg:structure="section" dg:origin="4 284 1095 2198 1379">
+      <dg:chunk dg:structure="header" dg:origin="4 284 1095 473 1139" dg:style="font-weight: bold; text-transform: uppercase">MISSION</dg:chunk>
+      <docset:Reflection dg:structure="p" dg:origin="4 284 1208 2198 1252; 4 284 1271 2198 1315; 4 284 1335 848 1379">We are the Order of Preachers made up of friars, nuns, sisters of active life, priestly and lay fraternities and youth movements that embody the commitment entrusted by the Holy See to build an Amazonian church of missionary disciples.</docset:Reflection>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="4 284 1448 2198 1731">
+      <dg:chunk dg:structure="header" dg:origin="4 284 1448 440 1492" dg:style="font-weight: bold; text-transform: uppercase">VISION</dg:chunk>
+      <docset:Reflection dg:structure="p" dg:origin="4 284 1560 2198 1604; 4 284 1623 2197 1667; 4 284 1687 863 1731">By 2030, with the participation of the entire Dominican family, we will have strengthened the missionary presence of the Order of Preachers in the Amazon and consolidated the local Church of the Apostolic Vicariate of Puerto Maldonado.</docset:Reflection>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="4 284 1800 2198 2335">
+      <dg:chunk dg:structure="header" dg:origin="4 284 1800 487 1844" dg:style="font-weight: bold">Objectives</dg:chunk>
+      <dg:chunk dg:structure="ol" dg:origin="4 359 1913 2198 2335">
+        <dg:chunk dg:structure="li" dg:origin="4 359 1913 1805 1957">
+          <dg:chunk dg:structure="lim" dg:origin="4 359 1913 392 1957">1.</dg:chunk> To participate actively in the formation of pastoral agents and seminarians.</dg:chunk>
+        <dg:chunk dg:structure="li" dg:origin="4 359 1976 2198 2020; 4 434 2039 1286 2083">
+          <dg:chunk dg:structure="lim" dg:origin="4 359 1976 392 2020">2.</dg:chunk> To work actively in evangelization and accompaniment of Amazonian, urban, peasant and particularly indigenous ecclesial communities.</dg:chunk>
+        <dg:chunk dg:structure="li" dg:origin="4 359 2102 2093 2146">
+          <dg:chunk dg:structure="lim" dg:origin="4 359 2102 392 2146">3.</dg:chunk> Lead the preaching on the Amazon through the media and new information technologies.</dg:chunk>
+        <dg:chunk dg:structure="li" dg:origin="4 359 2165 2041 2209">
+          <dg:chunk dg:structure="lim" dg:origin="4 359 2165 392 2209">4.</dg:chunk> Promote the defense of Human Rights, indigenous peoples and the Amazon ecosystem.</dg:chunk>
+        <dg:chunk dg:structure="li" dg:origin="4 359 2228 2198 2272; 4 434 2291 694 2335">
+          <dg:chunk dg:structure="lim" dg:origin="4 359 2228 392 2272">5.</dg:chunk> To achieve the economic sustainability of the communities of the Amazon and the projects that support them.</dg:chunk>
+      </dg:chunk>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="4 284 2469 2126 2914">
+      <dg:chunk dg:structure="header" dg:origin="4 284 2469 554 2513" dg:style="font-weight: bold; text-transform: uppercase">STRATEGIES</dg:chunk>
+      <dg:chunk dg:structure="p" dg:origin="4 284 2582 1949 2626">OBJECTIVE 1: To participate actively in the formation of pastoral agents and seminarians.</dg:chunk>
+      <docset:ThematicSection dg:structure="section" dg:origin="4 284 2695 2126 2914">
+        <dg:chunk dg:structure="header" dg:origin="4 284 2695 1310 2739" dg:style="font-weight: bold; text-transform: uppercase">LINE OF ACTION: ADVERTISEMENT - KERYGMA</dg:chunk>
+        <dg:chunk dg:structure="ol" dg:origin="4 359 2807 2126 2914">
+          <dg:chunk dg:structure="li" dg:origin="4 359 2807 1906 2851">
+            <dg:chunk dg:structure="lim" dg:origin="4 359 2807 392 2851">1.</dg:chunk> A training program for pastoral workers (indigenous, Quechua and Amazonian)</dg:chunk>
+          <dg:chunk dg:structure="li" dg:origin="4 359 2870 2126 2914">
+            <dg:chunk dg:structure="lim" dg:origin="4 359 2870 392 2914">2.</dg:chunk> A semester/annual collaboration with the seminar of 1 or 2 professors in charge of CIDALC.</dg:chunk>
+        </dg:chunk>
+      </docset:ThematicSection>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="4 284 2997 554 3041; 5 284 303 2198 1457">
+      <dg:chunk dg:structure="header" dg:origin="4 284 2997 554 3041" dg:style="font-weight: bold; text-transform: uppercase">STRATEGIES</dg:chunk>
+      <dg:chunk dg:structure="p" dg:origin="5 284 303 2197 347; 5 284 367 1215 411">OBJECTIVE 2: To work actively in the evangelization and accompaniment of Amazonian, urban, peasant and particularly indigenous ecclesial communities.</dg:chunk>
+      <docset:ThematicSection dg:structure="section" dg:origin="5 284 480 2198 1457">
+        <dg:chunk dg:structure="header" dg:origin="5 284 480 1251 524" dg:style="font-weight: bold; text-transform: uppercase">LINE OF ACTION: KOINONIA – COMMUNION</dg:chunk>
+        <dg:chunk dg:structure="ol" dg:origin="5 359 592 2198 1457">
+          <dg:chunk dg:structure="li" dg:origin="5 359 592 2197 636">
+            <dg:chunk dg:structure="lim" dg:origin="5 359 592 392 636">1.</dg:chunk> Maintain the following mission posts, three parishes: Puerto Maldonado, Quillabamba, Sepahua.</dg:chunk>
+          <dg:chunk dg:structure="li" dg:origin="5 359 655 2198 699; 5 434 718 1210 762">
+            <dg:chunk dg:structure="lim" dg:origin="5 359 655 392 699">2.</dg:chunk> Two missionary, itinerant mixed communities in charge of the Province of St. John the Baptist of Peru and the Federation of Dominicans</dg:chunk>
+          <dg:chunk dg:structure="li" dg:origin="5 359 781 2198 825; 5 434 844 2197 888; 5 434 908 2197 952; 5 434 971 1523 1015">
+            <dg:chunk dg:structure="lim" dg:origin="5 359 781 392 825">3.</dg:chunk> A missionary community supported by the FRATERNITIES of the Council of Dominican Lay Fraternities of Latin America and the Caribbean (COFALC). To create a lay missionary fraternity for the Amazon that can welcome members of the entire Dominican Family with the possibility of participating temporarily or permanently in the mission.</dg:chunk>
+          <dg:chunk dg:structure="li" dg:origin="5 359 1034 2197 1078; 5 434 1097 1152 1141">
+            <dg:chunk dg:structure="lim" dg:origin="5 359 1034 392 1078">4.</dg:chunk> An annual program for PROFESSIONAL volunteers in charge of Pío Aza or/and in charge of a renewed 'MISEMA'. (Lay Missionaries)</dg:chunk>
+          <dg:chunk dg:structure="li" dg:origin="5 359 1160 1941 1204">
+            <dg:chunk dg:structure="lim" dg:origin="5 359 1160 392 1204">5.</dg:chunk> A volunteer program in the summer months and winter holidays run by the MJD.</dg:chunk>
+          <dg:chunk dg:structure="li" dg:origin="5 359 1223 2198 1267; 5 434 1286 1751 1330">
+            <dg:chunk dg:structure="lim" dg:origin="5 359 1223 392 1267">6.</dg:chunk> A volunteer program in the summer months and winter vacations run by Dominican student friars and juniors (Federation – Province of St. John the Baptist of Peru)</dg:chunk>
+          <dg:chunk dg:structure="li" dg:origin="5 359 1349 2197 1393; 5 434 1413 1619 1457">
+            <dg:chunk dg:structure="lim" dg:origin="5 359 1349 392 1393">7.</dg:chunk> Volunteer Program of friars and sisters of active life developed as an interprovincial collaboration (CIDALC – CODALC – ANOTHER ENTITY OF THE ORDER)</dg:chunk>
+        </dg:chunk>
+      </docset:ThematicSection>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="5 284 1590 2197 2099">
+      <dg:chunk dg:structure="header" dg:origin="5 284 1590 554 1634" dg:style="font-weight: bold; text-transform: uppercase">STRATEGIES</dg:chunk>
+      <dg:chunk dg:structure="p" dg:origin="5 284 1702 2197 1746; 5 284 1766 527 1810">OBJECTIVE 3: To lead the preaching on the Amazon through the media and new information technologies.</dg:chunk>
+      <docset:ThematicSection dg:structure="section" dg:origin="5 284 1879 2197 2099">
+        <dg:chunk dg:structure="header" dg:origin="5 284 1879 906 1923" dg:style="font-weight: bold; text-transform: uppercase">LINE OF ACTION: KOINONIA</dg:chunk>
+        <dg:chunk dg:structure="p" dg:origin="5 284 1991 2197 2035; 5 284 2055 1191 2099">Maintain our radios and expand their presence through social networks and streaming services run by SODOMCO (Dominican Society of Mass Media).</dg:chunk>
+      </docset:ThematicSection>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="5 284 2169 2197 2615">
+      <dg:chunk dg:structure="header" dg:origin="5 284 2169 554 2213" dg:style="font-weight: bold; text-transform: uppercase">STRATEGIES</dg:chunk>
+      <dg:chunk dg:structure="p" dg:origin="5 284 2281 2197 2325; 5 284 2345 480 2389">OBJECTIVE 4: Promote the defense of Human Rights, indigenous peoples and the Amazonian ecosystem.</dg:chunk>
+      <docset:ThematicSection dg:structure="section" dg:origin="5 284 2458 1732 2615">
+        <dg:chunk dg:structure="header" dg:origin="5 284 2458 902 2502" dg:style="font-weight: bold; text-transform: uppercase">LINE OF ACTION: DIAKONIA</dg:chunk>
+        <dg:chunk dg:structure="p" dg:origin="5 284 2571 1732 2615">Consolidate the Quillabamba Human Rights Center (in charge of JPIC – Peru)</dg:chunk>
+      </docset:ThematicSection>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="5 284 2684 2198 3335">
+      <dg:chunk dg:structure="header" dg:origin="5 284 2684 554 2728" dg:style="font-weight: bold; text-transform: uppercase">STRATEGIES</dg:chunk>
+      <dg:chunk dg:structure="p" dg:origin="5 284 2796 2197 2840; 5 284 2860 628 2904">OBJECTIVE 5: Achieve the economic sustainability of the communities of the Amazon and the projects that support them.</dg:chunk>
+      <dg:chunk dg:structure="p" dg:origin="5 284 2973 2198 3017; 5 284 3037 1173 3081; 5 2180 3295 2195 3335">That a Sunday be declared in which a collection is made for the Amazon (that a mission day be declared).
+Communication strategies for awareness-raising.</dg:chunk>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="6 285 416 2116 3060; 7 786 483 1515 591">
+      <dg:chunk dg:structure="header" dg:origin="6 390 416 2092 460; 6 744 480 1738 524" dg:style="font-weight: bold; text-transform: uppercase">NEEDS OF VOLUNTEERS AND MISSIONARIES REQUESTED BY THE DOMINICAN PROVINCE OF SAN JUAN BAUTISTA DEL PERU</dg:chunk>
+      <dg:chunk dg:structure="table" dg:origin="6 285 707 2116 3060; 7 786 483 1515 591">
+        <dg:chunk dg:structure="tr" dg:origin="6 413 707 1987 815">
+          <dg:chunk dg:structure="td" dg:origin="6 413 708 610 752" dg:style="font-weight: bold; text-transform: uppercase">PROJECT</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 942 708 1358 752" dg:style="font-weight: bold; text-transform: uppercase">MISSIONARY NEED</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 1714 707 1964 751; 6 1691 771 1987 815" dg:style="font-weight: bold; text-transform: uppercase">WEATHER / POPULATION</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="6 285 885 2116 1057">
+          <dg:chunk dg:structure="td" dg:origin="6 285 885 444 929; 6 285 949 536 993; 6 285 1013 605 1057">Convent in Quillabamba. Alto Urubamba River.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 786 885 1514 929; 6 786 949 1515 993; 6 786 1013 1435 1057">There are seven friars. They ask for 3 lay people (2 social communicators for the radio and 1 catechist for the parish)</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 1562 885 2116 929; 6 1972 949 2116 993; 6 2006 1012 2116 1056">6 months min. Parish of mestizo and Andean population and Radio Quillabamba.</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="6 285 1190 2116 1664">
+          <dg:chunk dg:structure="td" dg:origin="6 285 1240 738 1284; 6 285 1304 605 1348; 6 285 1416 619 1460; 6 285 1480 591 1524">House in Koribeni. Alto Urubamba River.
+
+Pangoa Home &amp; Boarding School</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 786 1190 1515 1234; 6 786 1253 1515 1297; 6 786 1316 1333 1360; 6 285 1480 1514 1537; 6 786 1556 1515 1600; 6 786 1620 918 1664">There are three friars, 1 friar is required to strengthen the community/mission and 1 married couple for the boarding school
+
+Requires 2 nuns for boarding school There is currently a laywoman in charge.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 1562 1190 2116 1234; 6 1562 1253 2116 1297; 6 1562 1316 2116 1360; 6 1562 1380 2022 1424">One year min. Mission post 20 native communities: (Matsigenkas), 20 Andean communities (Quechua).
+
+Educate and Evangelize.</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="6 285 1734 2116 2032">
+          <dg:chunk dg:structure="td" dg:origin="6 285 1734 738 1778; 6 285 1798 733 1842">House in Sepahua. Lower Urubamba River.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 786 1734 1514 1778; 6 786 1797 1514 1841; 6 786 1860 1514 1904; 6 786 1923 1514 1967; 6 786 1988 1401 2032">There are two friars and 1 friar is required to strengthen the community/mission They ask for 2 religious or 1 lay person 1/2 time for boarding school and 1/2 for radio</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 1562 1734 2116 1778; 6 1562 1797 2116 1841; 6 1562 1861 1777 1905; 6 1562 1974 1947 2018">1 year min. Parish and radio: mestizo and native population.
+
+6 months minimum.</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="6 285 2102 2116 2273">
+          <dg:chunk dg:structure="td" dg:origin="6 285 2102 738 2146; 6 285 2166 722 2210">House in Kirigueti. Lower Urubamba River</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 786 2102 1514 2146; 6 786 2165 1514 2209; 6 786 2229 1019 2273">There is a mixed itinerant team (a friar and two Dominican nuns) 2 more friars are required.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 1562 2102 2116 2146; 6 1562 2166 1927 2210">One year min. Mission post 12 native communities</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="6 285 2343 2116 2578">
+          <dg:chunk dg:structure="td" dg:origin="6 285 2343 738 2387; 6 285 2407 594 2451">House in Timpía. Lower Urubamba River</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 786 2343 1515 2387; 6 786 2406 1515 2450; 6 786 2469 1515 2513; 6 786 2534 956 2578">There are two volunteers who coordinate with the itinerant team. They require 1 OP fraternity or 2 religious.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 1562 2343 2116 2387; 6 1562 2407 1938 2451">One year min. Mission post 8 native communities.</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="6 285 2648 2116 2819">
+          <dg:chunk dg:structure="td" dg:origin="6 285 2648 738 2692; 6 285 2712 675 2756">House in Shintuya. Alto Madre de Dios River.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 786 2648 1515 2692; 6 786 2711 1514 2755; 6 786 2775 1168 2819">There are two friars and 2 more friars are required to strengthen the community/mission.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 1562 2648 2116 2692; 6 1562 2711 2116 2755; 6 1562 2775 1804 2819">One year min. Mission post. Mainly native Masco communities</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="6 285 2889 2116 3060">
+          <dg:chunk dg:structure="td" dg:origin="6 285 2889 738 2933; 6 285 2952 738 2996">House in Puerto Maldonado. Capital of the Department of Madre de Dios.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 786 2889 1514 2933; 6 786 2952 1515 2996; 6 786 3016 899 3060">There are three friars and 2 more friars are required. One of them for parish priest.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="6 1562 2889 2056 2933; 6 1974 2952 2116 2996">One year min. Parish / Cathedral: mestizo population.</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="7 786 483 1515 591">
+          <dg:chunk dg:structure="td" />
+          <dg:chunk dg:structure="td" dg:origin="7 786 483 1515 527; 7 786 547 1379 591">REQUIRED: 8 friars, 5 or 6 lay people, 1 OP Fraternity, 2 or 6 religious.</dg:chunk>
+          <dg:chunk dg:structure="td" />
+        </dg:chunk>
+      </dg:chunk>
+    </docset:ThematicSection>
+    <docset:ThematicSection dg:structure="section" dg:origin="7 284 888 2198 3012">
+      <dg:chunk dg:structure="header" dg:origin="7 284 888 2198 932; 7 284 952 1240 996" dg:style="font-weight: bold; text-transform: uppercase">NEEDS OF VOLUNTEERS AND MISSIONARIES REQUESTED BY THE BISHOP OF THE VICARIATE OF PUERTO MALDONADO PERU</dg:chunk>
+      <dg:chunk dg:structure="table" dg:origin="7 285 1179 2116 3012">
+        <dg:chunk dg:structure="tr" dg:origin="7 413 1179 1987 1287">
+          <dg:chunk dg:structure="td" dg:origin="7 413 1180 610 1224" dg:style="font-weight: bold; text-transform: uppercase">PROJECT</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 942 1180 1358 1224" dg:style="font-weight: bold; text-transform: uppercase">MISSIONARY NEED</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 1714 1179 1964 1223; 7 1691 1243 1987 1287" dg:style="font-weight: bold; text-transform: uppercase">WEATHER / POPULATION</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="7 285 1357 1980 1592">
+          <dg:chunk dg:structure="td" dg:origin="7 285 1357 738 1401; 7 285 1420 738 1464; 7 285 1484 738 1528; 7 285 1548 381 1592">Puerto Maldonado. Capital of the Department of Madre de Dios.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 786 1420 1514 1464; 7 786 1485 1187 1529">VAPM Communications Office and Radio Madre de Dios.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 1562 1421 1980 1465">Six months minimum.</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="7 285 1662 2016 2009">
+          <dg:chunk dg:structure="td" dg:origin="7 285 1662 738 1706; 7 285 1725 738 1769; 7 285 1788 738 1832; 7 285 1852 381 1896">Puerto Maldonado. Capital of the Department of Madre de Dios.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 786 1775 1514 1819; 7 786 1838 1514 1882; 7 786 1901 1515 1945; 7 786 1965 1070 2009">Animator of the pastoral care of children, adolescents and youth. Promoter of catechetical activities and youth ministry.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 1562 1776 2016 1820">A minimum of one year.</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="7 285 2080 1886 2188">
+          <dg:chunk dg:structure="td" dg:origin="7 285 2080 536 2124; 7 285 2144 641 2188">Quillabamba, La Convention, Cusco</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 786 2081 1415 2125">Animator of Caritas Quillabamba.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 1562 2081 1886 2125">2 years minimum</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="7 285 2258 1870 2366">
+          <dg:chunk dg:structure="td" dg:origin="7 285 2258 536 2302; 7 285 2322 641 2366">Quillabamba, La Convention, Cusco</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 786 2258 1514 2302; 7 786 2322 1043 2366">Religious, laity, priests to attend to new pastoral areas.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 1562 2259 1870 2303">1 year minimum</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="7 786 2436 2116 2771">
+          <dg:chunk dg:structure="td">Intervicarial Amazon Seminar of Peru</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 786 2436 1515 2480; 7 786 2499 1514 2543; 7 786 2563 1515 2607; 7 786 2626 1515 2670; 7 786 2690 1387 2734">Professors of philosophy and theology for the formation of future priests, deacons and lay ministries (according to the list of needs presented by the person in charge of regents of CIDALC)</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 1562 2663 2116 2707; 7 1562 2727 2003 2771">3 months minimum (depending on subjects)</dg:chunk>
+        </dg:chunk>
+        <dg:chunk dg:structure="tr" dg:origin="7 285 2841 1870 3012">
+          <dg:chunk dg:structure="td" dg:origin="7 285 2955 441 2999" dg:style="text-transform: uppercase">VRAEM</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 786 2841 1515 2885; 7 786 2904 1515 2948; 7 786 2968 1325 3012">Lay people, religious, priests to attend to new pastoral mission areas in Quechua and Ashaninka communities.</dg:chunk>
+          <dg:chunk dg:structure="td" dg:origin="7 1562 2955 1870 2999">1 year minimum</dg:chunk>
+        </dg:chunk>
+      </dg:chunk>
+    </docset:ThematicSection>
+  </docset:ThematicSection>
+</dg:chunk>

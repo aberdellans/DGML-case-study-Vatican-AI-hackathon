@@ -1,0 +1,11 @@
+run,operation,model,calls,failed_calls,prompt_tokens,completion_tokens,cost_usd
+1 pilot (5 letters),label,anthropic/claude-haiku-4-5,3,0,58395,16287,0.14
+1 pilot (5 letters),links,anthropic/claude-haiku-4-5,5,0,28178,9840,0.08
+1 pilot (5 letters),transcribe,anthropic/claude-haiku-4-5,10,5,160516,42270,0.41
+"2 full run (93 letters, and relabel of the pilot)",label,anthropic/claude-sonnet-5-5,16,0,1423430,201009,3.61
+"2 full run (93 letters, and relabel of the pilot)",links,anthropic/claude-sonnet-5-5,103,0,650023,126591,2.46
+"2 full run (93 letters, and relabel of the pilot)",transcribe,anthropic/claude-haiku-5-5,91,91,0,0,0.00
+"2 full run (93 letters, and relabel of the pilot)",transcribe,anthropic/claude-sonnet-5-5,93,0,2787834,47665,7.06
+3 regeneration of 27 letters in text mode,label,anthropic/claude-sonnet-5-5,6,0,501166,72603,1.32
+3 regeneration of 27 letters in text mode,links,anthropic/claude-sonnet-5-5,27,0,232041,45709,0.89
+3 regeneration of 27 letters in text mode,transcribe,anthropic/claude-sonnet-5-5,27,0,837993,296225,4.95
